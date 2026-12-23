@@ -1,10 +1,9 @@
-# Offline evaluation
+# Blind test
 
-Read the fixed test split in `data/videos.json`, word transcripts, real picks and
-usage records, owner-exported marks, and local video audio. Match picks to marks
-one to one at temporal IoU >= 0.5. Compare against 200 fixed-seed random draws and
-loudest sentence-aligned windows, with the same clip count as the real picks.
+Reads the catalogue, transcripts, saved picks and local videos. `python -m evals.blind build`
+mixes model picks with random clips from the test videos, renders them in random order and
+writes `data/blind/key.json`. It refuses to replace an existing key. Do not show the key to
+the person voting.
 
-`clip-finder eval` prints and writes the result to `out/evaluation.json`. It stops
-before scoring if marks are missing or invalid. `uv run check` tests matching and
-both baselines without videos, keys or model downloads.
+Votes go in `data/blind/votes.json` (clip number to true or false). `python -m evals.blind
+score` stops unless every clip has one vote. `uv run check` tests the selection and scoring.

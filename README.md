@@ -11,9 +11,9 @@ flowchart LR
     S --> P[GPT-6 Luna suggests sentence ranges]
     P --> C[Code checks ranges and budget]
     C --> R[ffmpeg crop and captions]
-    S --> M[Owner marks moments before seeing picks]
-    M --> E[Offline evaluation]
-    C --> E
+    S --> N[Random clips, same videos]
+    R --> B[Blind test: would you post it?]
+    N --> B
 ```
 
 ## Setup
@@ -35,11 +35,10 @@ size, waits between downloads, honours server retry instructions, and refuses to
 exceed 4 GB. The catalogue records download times and hashes. If a download leaves
 a `.part` file, inspect it and remove it before retrying. No media is committed.
 
-## Transcribe and mark first
+## Transcribe
 
 ```sh
 uv run clip-finder transcribe all
-uv run clip-finder mark wozniak
 ```
 
 Transcription runs one video at a time on CPU with int8 and `small.en`. The first
@@ -47,14 +46,6 @@ run downloads the public Whisper model. Use `--whisper-model tiny.en` for a fast
 less accurate pass. Each cache name contains the video hash and Whisper model.
 Small word transcripts with their source credits live in `data/transcripts/`.
 They retain the video's licence and are not covered by the code's MIT licence.
-
-`mark` writes `out/marks/<video>.html`. Open it locally in a browser. Click a
-sentence, set the start, click the last sentence and set the end. Add a reason and
-save the moment. Export when finished. Move the downloaded JSON file into
-`data/marks/<video>.json`. Refreshing the page clears unsaved marks.
-
-Mark all seven test videos before making or opening their automated picks. The
-marking page contains no picks. Only the owner creates these annotations.
 
 ## Pick and render
 
@@ -99,37 +90,39 @@ follows the speaker's face within each shot and jumps at camera cuts. Shots with
 face, such as slides, use the centre. `--x-offset` fixes the crop instead, in source
 pixels from the centre; positive moves right.
 
-This reproducible render check needs no model API call and creates no owner marks:
+This reproducible render check needs no model API call:
 
 ```sh
 uv run clip-finder render wozniak --sentences 30 36 --x-offset 220
 ```
 
-## Evaluate
+## Results
 
-After the owner saves all test marks, run `pick` on each test video, then:
+An editor who runs a short-form channel watched 20 clips without knowing which were
+picked by the model: 10 model picks and 10 random clips from the same seven videos.
+Random clips also start and end on full sentences and last 20-75 seconds.
+The question was "would you post this?"
 
-```sh
-uv run clip-finder eval
-```
+| Method | Would post | If unclear votes count as yes |
+| --- | --- | --- |
+| GPT-6 Luna | 6 of 10 | 7 of 10 |
+| Random clips | 4 of 10 | 6 of 10 |
 
-Evaluation refuses missing marks. It uses maximum one-to-one matching at temporal
-intersection over union of at least 0.5. It prints JSON and saves
-`out/evaluation.json`: recall, precision, each missed mark, dollars and elapsed
-time. It compares the real picks with 200 fixed-seed random draws and loudest
-valid windows, using the same clip count and sentence boundaries. Random misses
-include the fraction of draws that miss each mark. Shared transcription time is
-reported separately. Dollars cover the model API, not local electricity or hardware.
+**The model did slightly better, but this does not show that it beats random.** A gap this
+size or larger would appear by chance about one time in three (Fisher's exact test,
+one-sided, p = 0.33). It is one person and 20 clips. Three votes were unclear and
+count as no in the main column.
 
-| Method | Recall | Precision | Cost | Time |
-| --- | --- | --- | --- | --- |
-| GPT-6 Luna | Pending owner marks and API run | Pending | Pending | Pending |
-| Random valid windows | Pending same marks | Pending | $0 API | Pending |
-| Loudest valid windows | Pending same marks | Pending | $0 API | Pending |
+What the notes showed:
 
-No model picks or scores are fabricated. Unit tests use explicitly named fake
-replies. API selection quality and end-to-end `make` remain unverified without an
-API run. The demo, publication approval and public CI run remain pending.
+- The speaker mattered a lot. All six clips from one strong speaker got a yes, and three of
+  those were random. Without that video the model has 3 of 7 and random has 1 of 7.
+- Several rejected clips had picture problems: slides cut off at the sides, or an opening
+  without the speaker. The picker reads only the transcript, so it cannot see these.
+- Weak openings and late endings came up in both groups.
+
+Finding picks for all seven videos cost under $0.01. The answer key, votes and notes are
+in `data/blind/`. `uv run python -m evals.blind score` prints the main column.
 
 ## Video credits
 

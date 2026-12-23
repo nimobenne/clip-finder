@@ -1,0 +1,205 @@
+{
+  "seed": 20261223,
+  "clips": [
+    {
+      "number": 1,
+      "video": "music-education",
+      "group": "random",
+      "start_sentence": 60,
+      "end_sentence": 70,
+      "start": 524.25,
+      "end": 581.04,
+      "file": "out/music-education/ac03e165cfab/clip-03.mp4"
+    },
+    {
+      "number": 2,
+      "video": "children-divorce",
+      "group": "model",
+      "start_sentence": 208,
+      "end_sentence": 210,
+      "start": 1139.1,
+      "end": 1160.04,
+      "file": "out/children-divorce/52afafc011e6/clip-01.mp4"
+    },
+    {
+      "number": 3,
+      "video": "music-education",
+      "group": "model",
+      "start_sentence": 101,
+      "end_sentence": 105,
+      "start": 749.04,
+      "end": 779.46,
+      "file": "out/music-education/ac03e165cfab/clip-01.mp4"
+    },
+    {
+      "number": 4,
+      "video": "children-divorce",
+      "group": "random",
+      "start_sentence": 22,
+      "end_sentence": 32,
+      "start": 125.12,
+      "end": 185.62,
+      "file": "out/children-divorce/52afafc011e6/clip-04.mp4"
+    },
+    {
+      "number": 5,
+      "video": "climate",
+      "group": "random",
+      "start_sentence": 66,
+      "end_sentence": 71,
+      "start": 528.72,
+      "end": 569.2,
+      "file": "out/climate/c1175a5fde6c/clip-02.mp4"
+    },
+    {
+      "number": 6,
+      "video": "cancer-detection",
+      "group": "random",
+      "start_sentence": 9,
+      "end_sentence": 10,
+      "start": 47.92,
+      "end": 97.18,
+      "file": "out/cancer-detection/b89785f530b7/clip-02.mp4"
+    },
+    {
+      "number": 7,
+      "video": "children-divorce",
+      "group": "random",
+      "start_sentence": 130,
+      "end_sentence": 142,
+      "start": 801.3,
+      "end": 854.12,
+      "file": "out/children-divorce/52afafc011e6/clip-06.mp4"
+    },
+    {
+      "number": 8,
+      "video": "climate",
+      "group": "model",
+      "start_sentence": 18,
+      "end_sentence": 24,
+      "start": 137.2,
+      "end": 198.42,
+      "file": "out/climate/c1175a5fde6c/clip-01.mp4"
+    },
+    {
+      "number": 9,
+      "video": "music-education",
+      "group": "random",
+      "start_sentence": 26,
+      "end_sentence": 32,
+      "start": 291.63,
+      "end": 333.88,
+      "file": "out/music-education/ac03e165cfab/clip-04.mp4"
+    },
+    {
+      "number": 10,
+      "video": "children-divorce",
+      "group": "random",
+      "start_sentence": 53,
+      "end_sentence": 62,
+      "start": 325.32,
+      "end": 373.04,
+      "file": "out/children-divorce/52afafc011e6/clip-05.mp4"
+    },
+    {
+      "number": 11,
+      "video": "children-divorce",
+      "group": "model",
+      "start_sentence": 68,
+      "end_sentence": 74,
+      "start": 407.34,
+      "end": 454.62,
+      "file": "out/children-divorce/52afafc011e6/clip-02.mp4"
+    },
+    {
+      "number": 12,
+      "video": "happiness",
+      "group": "model",
+      "start_sentence": 49,
+      "end_sentence": 53,
+      "start": 514.27,
+      "end": 568.86,
+      "file": "out/happiness/24074e21072e/clip-01.mp4"
+    },
+    {
+      "number": 13,
+      "video": "cancer-detection",
+      "group": "model",
+      "start_sentence": 29,
+      "end_sentence": 36,
+      "start": 210.5,
+      "end": 269.08,
+      "file": "out/cancer-detection/b89785f530b7/clip-01.mp4"
+    },
+    {
+      "number": 14,
+      "video": "free-software",
+      "group": "model",
+      "start_sentence": 90,
+      "end_sentence": 99,
+      "start": 608.35,
+      "end": 660.93,
+      "file": "out/free-software/581bc74e55e3/clip-01.mp4"
+    },
+    {
+      "number": 15,
+      "video": "children-divorce",
+      "group": "model",
+      "start_sentence": 86,
+      "end_sentence": 92,
+      "start": 516.66,
+      "end": 569.8,
+      "file": "out/children-divorce/52afafc011e6/clip-03.mp4"
+    },
+    {
+      "number": 16,
+      "video": "free-software",
+      "group": "random",
+      "start_sentence": 73,
+      "end_sentence": 82,
+      "start": 518.83,
+      "end": 586.67,
+      "file": "out/free-software/581bc74e55e3/clip-02.mp4"
+    },
+    {
+      "number": 17,
+      "video": "music-education",
+      "group": "model",
+      "start_sentence": 8,
+      "end_sentence": 9,
+      "start": 133.83,
+      "end": 161.85,
+      "file": "out/music-education/ac03e165cfab/clip-02.mp4"
+    },
+    {
+      "number": 18,
+      "video": "happiness",
+      "group": "random",
+      "start_sentence": 18,
+      "end_sentence": 25,
+      "start": 119.16,
+      "end": 156.48,
+      "file": "out/happiness/24074e21072e/clip-02.mp4"
+    },
+    {
+      "number": 19,
+      "video": "theatre",
+      "group": "random",
+      "start_sentence": 21,
+      "end_sentence": 31,
+      "start": 135.98,
+      "end": 192.43,
+      "file": "out/theatre/08a71ca8c867/clip-02.mp4"
+    },
+    {
+      "number": 20,
+      "video": "theatre",
+      "group": "model",
+      "start_sentence": 42,
+      "end_sentence": 60,
+      "start": 241.54,
+      "end": 308.19,
+      "file": "out/theatre/08a71ca8c867/clip-01.mp4"
+    }
+  ]
+}
