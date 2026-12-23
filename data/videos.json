@@ -24,6 +24,15 @@
       "completed_at": "2026-12-23T18:07:07.403175+00:00",
       "sha1": "eaf9793bedde499eb4700ed5729c554e828d1251",
       "bytes": 167884645
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T18:40:53.521621+00:00",
+      "transcript": "data/transcripts/eaf9793bedde499eb4700ed5729c554e828d1251.small.en.json",
+      "language": "English",
+      "word_count": 2863,
+      "largest_internal_gap_seconds": 2.24,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with brief pauses."
     }
   },
   {
@@ -51,6 +60,15 @@
       "completed_at": "2026-12-23T18:29:21.478638+00:00",
       "sha1": "90f1ded3cf34321bf44e72c872606b5dc250fcb3",
       "bytes": 70331548
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T20:55:27.789466+00:00",
+      "transcript": "data/transcripts/90f1ded3cf34321bf44e72c872606b5dc250fcb3.small.en.json",
+      "language": "English",
+      "word_count": 1046,
+      "largest_internal_gap_seconds": 9.02,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with brief pauses."
     }
   },
   {
@@ -78,6 +96,15 @@
       "completed_at": "2026-12-23T18:07:26.536081+00:00",
       "sha1": "2aacce82ffbb646abe7abf0fe9eafb88f7310dfd",
       "bytes": 279694965
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T18:40:53.538531+00:00",
+      "transcript": "data/transcripts/2aacce82ffbb646abe7abf0fe9eafb88f7310dfd.small.en.json",
+      "language": "English",
+      "word_count": 2755,
+      "largest_internal_gap_seconds": 5.57,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with brief pauses."
     }
   },
   {
@@ -105,6 +132,15 @@
       "completed_at": "2026-12-23T18:07:35.985823+00:00",
       "sha1": "d57f97f373fc8912b597c7d46174db5f74894994",
       "bytes": 213340654
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T18:44:37.853624+00:00",
+      "transcript": "data/transcripts/d57f97f373fc8912b597c7d46174db5f74894994.small.en.json",
+      "language": "English",
+      "word_count": 2565,
+      "largest_internal_gap_seconds": 3.28,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with brief pauses."
     }
   },
   {
@@ -132,6 +168,15 @@
       "completed_at": "2026-12-23T18:07:40.753989+00:00",
       "sha1": "b97189ef635fe38655cdcbf30abae3492ad6d35b",
       "bytes": 75641261
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T18:47:11.342857+00:00",
+      "transcript": "data/transcripts/b97189ef635fe38655cdcbf30abae3492ad6d35b.small.en.json",
+      "language": "English",
+      "word_count": 2001,
+      "largest_internal_gap_seconds": 4.0,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with brief pauses."
     }
   },
   {
@@ -159,6 +204,15 @@
       "completed_at": "2026-12-23T18:07:48.717543+00:00",
       "sha1": "8f6a2e3da22ccf03e5f6bb14a53a67c3b1939d07",
       "bytes": 165920507
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T18:53:19.315928+00:00",
+      "transcript": "data/transcripts/8f6a2e3da22ccf03e5f6bb14a53a67c3b1939d07.small.en.json",
+      "language": "English",
+      "word_count": 1408,
+      "largest_internal_gap_seconds": 19.52,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English talk followed by guided meditation with pauses up to about 20 seconds."
     }
   },
   {
@@ -186,6 +240,15 @@
       "completed_at": "2026-12-23T18:07:52.601330+00:00",
       "sha1": "5ab2a87703c03cda017a9cf2a4e214555d3bc16f",
       "bytes": 42780790
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T19:07:05.246260+00:00",
+      "transcript": "data/transcripts/5ab2a87703c03cda017a9cf2a4e214555d3bc16f.small.en.json",
+      "language": "English",
+      "word_count": 1090,
+      "largest_internal_gap_seconds": 9.47,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with a short presentation pause."
     }
   },
   {
@@ -213,6 +276,15 @@
       "completed_at": "2026-12-23T18:08:03.640669+00:00",
       "sha1": "095deef7b8014facde8525e59cf68d840e447f99",
       "bytes": 110856279
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T20:55:27.793925+00:00",
+      "transcript": "data/transcripts/095deef7b8014facde8525e59cf68d840e447f99.small.en.json",
+      "language": "English",
+      "word_count": 3484,
+      "largest_internal_gap_seconds": 3.7,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. Continuous English speech with brief pauses."
     }
   },
   {
@@ -240,6 +312,15 @@
       "completed_at": "2026-12-23T18:08:08.201027+00:00",
       "sha1": "3d4be9987e2257b118d84d2c49124dfa671a28e8",
       "bytes": 69735678
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T20:55:27.793925+00:00",
+      "transcript": "data/transcripts/3d4be9987e2257b118d84d2c49124dfa671a28e8.small.en.json",
+      "language": "English",
+      "word_count": 1562,
+      "largest_internal_gap_seconds": 8.23,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. English talk with class exercises; some early sentences are long because punctuation is sparse."
     }
   },
   {
@@ -267,6 +348,15 @@
       "completed_at": "2026-12-23T18:18:32.600205+00:00",
       "sha1": "1fc4290c456a6c7696b13cea6c92fd0d54bf8b90",
       "bytes": 30331352
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-23T20:55:27.798950+00:00",
+      "transcript": "data/transcripts/1fc4290c456a6c7696b13cea6c92fd0d54bf8b90.small.en.json",
+      "language": "English",
+      "word_count": 996,
+      "largest_internal_gap_seconds": 41.8,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and checked all word gaps. English talk with audience exchanges and one 42-second stretch without speech."
     }
   }
 ]

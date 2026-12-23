@@ -1,0 +1,5840 @@
+{
+  "version": 1,
+  "media_sha1": "5ab2a87703c03cda017a9cf2a4e214555d3bc16f",
+  "video_id": "cancer-detection",
+  "model": "small.en",
+  "language": "en",
+  "duration": 400.182875,
+  "credits": {
+    "title": "Jack Andraka - Detecting pancreatic cancer at 15.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Jack_Andraka_-_Detecting_pancreatic_cancer_at_15.webm",
+    "author": "TEDTalentSearch",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "TEDTalentSearch",
+    "changes": "Automatic English speech transcription."
+  },
+  "processing_seconds": 753.549,
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.38,
+      "text": "I'm"
+    },
+    {
+      "start": 0.38,
+      "end": 0.54,
+      "text": "here"
+    },
+    {
+      "start": 0.54,
+      "end": 0.72,
+      "text": "to"
+    },
+    {
+      "start": 0.72,
+      "end": 0.96,
+      "text": "talk"
+    },
+    {
+      "start": 0.96,
+      "end": 1.36,
+      "text": "about"
+    },
+    {
+      "start": 1.36,
+      "end": 1.54,
+      "text": "a"
+    },
+    {
+      "start": 1.54,
+      "end": 1.74,
+      "text": "really"
+    },
+    {
+      "start": 1.74,
+      "end": 2.26,
+      "text": "devastating"
+    },
+    {
+      "start": 2.26,
+      "end": 2.7,
+      "text": "disease."
+    },
+    {
+      "start": 3.24,
+      "end": 3.68,
+      "text": "It's"
+    },
+    {
+      "start": 3.68,
+      "end": 4.66,
+      "text": "created"
+    },
+    {
+      "start": 4.66,
+      "end": 5.04,
+      "text": "a"
+    },
+    {
+      "start": 5.04,
+      "end": 5.4,
+      "text": "huge"
+    },
+    {
+      "start": 5.4,
+      "end": 5.92,
+      "text": "impact"
+    },
+    {
+      "start": 5.92,
+      "end": 6.12,
+      "text": "on"
+    },
+    {
+      "start": 6.12,
+      "end": 6.44,
+      "text": "basically"
+    },
+    {
+      "start": 6.44,
+      "end": 6.98,
+      "text": "everyone's"
+    },
+    {
+      "start": 6.98,
+      "end": 7.22,
+      "text": "lives."
+    },
+    {
+      "start": 7.38,
+      "end": 7.46,
+      "text": "It's"
+    },
+    {
+      "start": 7.46,
+      "end": 7.64,
+      "text": "killed"
+    },
+    {
+      "start": 7.64,
+      "end": 8.2,
+      "text": "some"
+    },
+    {
+      "start": 8.2,
+      "end": 8.36,
+      "text": "of"
+    },
+    {
+      "start": 8.36,
+      "end": 8.52,
+      "text": "the"
+    },
+    {
+      "start": 8.52,
+      "end": 8.92,
+      "text": "most"
+    },
+    {
+      "start": 8.92,
+      "end": 9.22,
+      "text": "well"
+    },
+    {
+      "start": 9.22,
+      "end": 9.46,
+      "text": "-known"
+    },
+    {
+      "start": 9.46,
+      "end": 9.94,
+      "text": "celebrities,"
+    },
+    {
+      "start": 10.1,
+      "end": 10.16,
+      "text": "the"
+    },
+    {
+      "start": 10.16,
+      "end": 10.3,
+      "text": "most"
+    },
+    {
+      "start": 10.3,
+      "end": 10.76,
+      "text": "knowable"
+    },
+    {
+      "start": 10.76,
+      "end": 11.1,
+      "text": "Steve"
+    },
+    {
+      "start": 11.1,
+      "end": 11.42,
+      "text": "Jobs"
+    },
+    {
+      "start": 11.42,
+      "end": 11.96,
+      "text": "recently."
+    },
+    {
+      "start": 12.86,
+      "end": 13.16,
+      "text": "It's"
+    },
+    {
+      "start": 13.16,
+      "end": 13.36,
+      "text": "called"
+    },
+    {
+      "start": 13.36,
+      "end": 14.12,
+      "text": "pancreatic"
+    },
+    {
+      "start": 14.12,
+      "end": 14.62,
+      "text": "cancer."
+    },
+    {
+      "start": 15.38,
+      "end": 15.54,
+      "text": "And"
+    },
+    {
+      "start": 15.54,
+      "end": 16.32,
+      "text": "pancreatic"
+    },
+    {
+      "start": 16.32,
+      "end": 16.56,
+      "text": "cancer"
+    },
+    {
+      "start": 16.56,
+      "end": 16.72,
+      "text": "is"
+    },
+    {
+      "start": 16.72,
+      "end": 16.84,
+      "text": "a"
+    },
+    {
+      "start": 16.84,
+      "end": 17.24,
+      "text": "devastating"
+    },
+    {
+      "start": 17.24,
+      "end": 17.68,
+      "text": "disease."
+    },
+    {
+      "start": 18.28,
+      "end": 18.52,
+      "text": "Only"
+    },
+    {
+      "start": 18.52,
+      "end": 18.9,
+      "text": "5"
+    },
+    {
+      "start": 18.9,
+      "end": 19.46,
+      "text": ".5"
+    },
+    {
+      "start": 19.46,
+      "end": 19.58,
+      "text": "%"
+    },
+    {
+      "start": 19.58,
+      "end": 19.58,
+      "text": "of"
+    },
+    {
+      "start": 19.58,
+      "end": 20.14,
+      "text": "people"
+    },
+    {
+      "start": 20.14,
+      "end": 20.38,
+      "text": "who"
+    },
+    {
+      "start": 20.38,
+      "end": 20.5,
+      "text": "are"
+    },
+    {
+      "start": 20.5,
+      "end": 20.88,
+      "text": "initially"
+    },
+    {
+      "start": 20.88,
+      "end": 21.42,
+      "text": "diagnosed"
+    },
+    {
+      "start": 21.42,
+      "end": 21.72,
+      "text": "will"
+    },
+    {
+      "start": 21.72,
+      "end": 22.12,
+      "text": "survive"
+    },
+    {
+      "start": 22.12,
+      "end": 22.46,
+      "text": "after"
+    },
+    {
+      "start": 22.46,
+      "end": 22.8,
+      "text": "five"
+    },
+    {
+      "start": 22.8,
+      "end": 23.2,
+      "text": "years."
+    },
+    {
+      "start": 24.0,
+      "end": 24.24,
+      "text": "And"
+    },
+    {
+      "start": 24.24,
+      "end": 24.56,
+      "text": "one"
+    },
+    {
+      "start": 24.56,
+      "end": 24.66,
+      "text": "of"
+    },
+    {
+      "start": 24.66,
+      "end": 24.76,
+      "text": "the"
+    },
+    {
+      "start": 24.76,
+      "end": 24.98,
+      "text": "main"
+    },
+    {
+      "start": 24.98,
+      "end": 25.32,
+      "text": "reasons"
+    },
+    {
+      "start": 25.32,
+      "end": 25.62,
+      "text": "due"
+    },
+    {
+      "start": 25.62,
+      "end": 25.78,
+      "text": "to"
+    },
+    {
+      "start": 25.78,
+      "end": 26.04,
+      "text": "this"
+    },
+    {
+      "start": 26.04,
+      "end": 26.36,
+      "text": "is"
+    },
+    {
+      "start": 26.36,
+      "end": 26.6,
+      "text": "that"
+    },
+    {
+      "start": 26.6,
+      "end": 27.32,
+      "text": "usually"
+    },
+    {
+      "start": 27.32,
+      "end": 27.72,
+      "text": "once"
+    },
+    {
+      "start": 27.72,
+      "end": 27.96,
+      "text": "it's"
+    },
+    {
+      "start": 27.96,
+      "end": 28.4,
+      "text": "diagnosed,"
+    },
+    {
+      "start": 28.4,
+      "end": 28.66,
+      "text": "the"
+    },
+    {
+      "start": 28.66,
+      "end": 28.92,
+      "text": "cancer"
+    },
+    {
+      "start": 28.92,
+      "end": 29.14,
+      "text": "is"
+    },
+    {
+      "start": 29.14,
+      "end": 29.42,
+      "text": "spread"
+    },
+    {
+      "start": 29.42,
+      "end": 29.68,
+      "text": "around"
+    },
+    {
+      "start": 29.68,
+      "end": 29.84,
+      "text": "the"
+    },
+    {
+      "start": 29.84,
+      "end": 30.22,
+      "text": "body"
+    },
+    {
+      "start": 30.22,
+      "end": 30.74,
+      "text": "when"
+    },
+    {
+      "start": 30.74,
+      "end": 30.88,
+      "text": "the"
+    },
+    {
+      "start": 30.88,
+      "end": 31.08,
+      "text": "patient"
+    },
+    {
+      "start": 31.08,
+      "end": 31.3,
+      "text": "has"
+    },
+    {
+      "start": 31.3,
+      "end": 31.44,
+      "text": "a"
+    },
+    {
+      "start": 31.44,
+      "end": 31.66,
+      "text": "very"
+    },
+    {
+      "start": 31.66,
+      "end": 32.0,
+      "text": "small"
+    },
+    {
+      "start": 32.0,
+      "end": 32.28,
+      "text": "chance"
+    },
+    {
+      "start": 32.28,
+      "end": 32.48,
+      "text": "of"
+    },
+    {
+      "start": 32.48,
+      "end": 32.94,
+      "text": "survival."
+    },
+    {
+      "start": 33.74,
+      "end": 33.84,
+      "text": "And"
+    },
+    {
+      "start": 33.84,
+      "end": 33.96,
+      "text": "in"
+    },
+    {
+      "start": 33.96,
+      "end": 34.16,
+      "text": "order"
+    },
+    {
+      "start": 34.16,
+      "end": 34.44,
+      "text": "to"
+    },
+    {
+      "start": 34.44,
+      "end": 34.78,
+      "text": "prevent"
+    },
+    {
+      "start": 34.78,
+      "end": 35.08,
+      "text": "this"
+    },
+    {
+      "start": 35.08,
+      "end": 35.38,
+      "text": "late"
+    },
+    {
+      "start": 35.38,
+      "end": 36.02,
+      "text": "detection,"
+    },
+    {
+      "start": 36.36,
+      "end": 36.54,
+      "text": "we"
+    },
+    {
+      "start": 36.54,
+      "end": 36.76,
+      "text": "needed"
+    },
+    {
+      "start": 36.76,
+      "end": 36.9,
+      "text": "a"
+    },
+    {
+      "start": 36.9,
+      "end": 37.16,
+      "text": "method"
+    },
+    {
+      "start": 37.16,
+      "end": 37.42,
+      "text": "for"
+    },
+    {
+      "start": 37.42,
+      "end": 37.64,
+      "text": "early"
+    },
+    {
+      "start": 37.64,
+      "end": 38.18,
+      "text": "detection,"
+    },
+    {
+      "start": 38.48,
+      "end": 38.74,
+      "text": "meaning"
+    },
+    {
+      "start": 38.74,
+      "end": 39.0,
+      "text": "a"
+    },
+    {
+      "start": 39.0,
+      "end": 39.44,
+      "text": "simple,"
+    },
+    {
+      "start": 39.64,
+      "end": 40.18,
+      "text": "rapid,"
+    },
+    {
+      "start": 40.44,
+      "end": 41.06,
+      "text": "sensitive,"
+    },
+    {
+      "start": 41.36,
+      "end": 41.94,
+      "text": "versatile,"
+    },
+    {
+      "start": 42.32,
+      "end": 42.54,
+      "text": "and"
+    },
+    {
+      "start": 42.54,
+      "end": 42.96,
+      "text": "minimally"
+    },
+    {
+      "start": 42.96,
+      "end": 43.36,
+      "text": "invasive"
+    },
+    {
+      "start": 43.36,
+      "end": 43.98,
+      "text": "sensor"
+    },
+    {
+      "start": 43.98,
+      "end": 44.44,
+      "text": "for"
+    },
+    {
+      "start": 44.44,
+      "end": 44.6,
+      "text": "the"
+    },
+    {
+      "start": 44.6,
+      "end": 44.88,
+      "text": "early"
+    },
+    {
+      "start": 44.88,
+      "end": 45.4,
+      "text": "detection"
+    },
+    {
+      "start": 45.4,
+      "end": 45.72,
+      "text": "of"
+    },
+    {
+      "start": 45.72,
+      "end": 46.32,
+      "text": "pancreatic"
+    },
+    {
+      "start": 46.32,
+      "end": 46.78,
+      "text": "cancer."
+    },
+    {
+      "start": 47.92,
+      "end": 48.24,
+      "text": "And"
+    },
+    {
+      "start": 48.24,
+      "end": 48.5,
+      "text": "so"
+    },
+    {
+      "start": 48.5,
+      "end": 48.8,
+      "text": "there"
+    },
+    {
+      "start": 48.8,
+      "end": 48.9,
+      "text": "are"
+    },
+    {
+      "start": 48.9,
+      "end": 48.96,
+      "text": "a"
+    },
+    {
+      "start": 48.96,
+      "end": 49.34,
+      "text": "variety"
+    },
+    {
+      "start": 49.34,
+      "end": 49.88,
+      "text": "of"
+    },
+    {
+      "start": 49.88,
+      "end": 50.8,
+      "text": "proteins"
+    },
+    {
+      "start": 50.8,
+      "end": 51.06,
+      "text": "that"
+    },
+    {
+      "start": 51.06,
+      "end": 51.14,
+      "text": "are"
+    },
+    {
+      "start": 51.14,
+      "end": 51.4,
+      "text": "found"
+    },
+    {
+      "start": 51.4,
+      "end": 51.62,
+      "text": "in"
+    },
+    {
+      "start": 51.62,
+      "end": 51.72,
+      "text": "the"
+    },
+    {
+      "start": 51.72,
+      "end": 52.02,
+      "text": "blood"
+    },
+    {
+      "start": 52.02,
+      "end": 52.2,
+      "text": "of"
+    },
+    {
+      "start": 52.2,
+      "end": 52.56,
+      "text": "patients"
+    },
+    {
+      "start": 52.56,
+      "end": 53.06,
+      "text": "who"
+    },
+    {
+      "start": 53.06,
+      "end": 53.34,
+      "text": "have"
+    },
+    {
+      "start": 53.34,
+      "end": 53.96,
+      "text": "pancreatic"
+    },
+    {
+      "start": 53.96,
+      "end": 54.3,
+      "text": "cancer"
+    },
+    {
+      "start": 54.3,
+      "end": 54.58,
+      "text": "that"
+    },
+    {
+      "start": 54.58,
+      "end": 54.72,
+      "text": "are"
+    },
+    {
+      "start": 54.72,
+      "end": 55.16,
+      "text": "elevated"
+    },
+    {
+      "start": 55.16,
+      "end": 55.58,
+      "text": "levels."
+    },
+    {
+      "start": 55.58,
+      "end": 56.18,
+      "text": "I"
+    },
+    {
+      "start": 56.18,
+      "end": 56.48,
+      "text": "show"
+    },
+    {
+      "start": 56.48,
+      "end": 56.88,
+      "text": "society"
+    },
+    {
+      "start": 56.88,
+      "end": 57.16,
+      "text": "one"
+    },
+    {
+      "start": 57.16,
+      "end": 57.44,
+      "text": "called"
+    },
+    {
+      "start": 57.44,
+      "end": 58.36,
+      "text": "mesothelin"
+    },
+    {
+      "start": 58.36,
+      "end": 59.36,
+      "text": "mesothelin"
+    },
+    {
+      "start": 59.36,
+      "end": 59.78,
+      "text": "it's"
+    },
+    {
+      "start": 59.78,
+      "end": 60.18,
+      "text": "highly"
+    },
+    {
+      "start": 60.18,
+      "end": 60.5,
+      "text": "over"
+    },
+    {
+      "start": 60.5,
+      "end": 60.8,
+      "text": "-extressed"
+    },
+    {
+      "start": 60.8,
+      "end": 61.14,
+      "text": "by"
+    },
+    {
+      "start": 61.14,
+      "end": 61.92,
+      "text": "pancreatic"
+    },
+    {
+      "start": 61.92,
+      "end": 62.26,
+      "text": "cancer"
+    },
+    {
+      "start": 62.26,
+      "end": 62.74,
+      "text": "But"
+    },
+    {
+      "start": 62.74,
+      "end": 62.92,
+      "text": "not"
+    },
+    {
+      "start": 62.92,
+      "end": 63.12,
+      "text": "by"
+    },
+    {
+      "start": 63.12,
+      "end": 63.52,
+      "text": "healthy"
+    },
+    {
+      "start": 63.52,
+      "end": 63.94,
+      "text": "tissue,"
+    },
+    {
+      "start": 63.94,
+      "end": 64.44,
+      "text": "but"
+    },
+    {
+      "start": 64.44,
+      "end": 64.62,
+      "text": "in"
+    },
+    {
+      "start": 64.62,
+      "end": 65.04,
+      "text": "addition,"
+    },
+    {
+      "start": 65.04,
+      "end": 65.4,
+      "text": "it's"
+    },
+    {
+      "start": 65.4,
+      "end": 65.68,
+      "text": "highly"
+    },
+    {
+      "start": 65.68,
+      "end": 66.02,
+      "text": "over"
+    },
+    {
+      "start": 66.02,
+      "end": 66.34,
+      "text": "-extressed"
+    },
+    {
+      "start": 66.34,
+      "end": 66.58,
+      "text": "by"
+    },
+    {
+      "start": 66.58,
+      "end": 66.74,
+      "text": "these"
+    },
+    {
+      "start": 66.74,
+      "end": 67.0,
+      "text": "things"
+    },
+    {
+      "start": 67.0,
+      "end": 67.18,
+      "text": "We"
+    },
+    {
+      "start": 67.18,
+      "end": 67.42,
+      "text": "call"
+    },
+    {
+      "start": 67.42,
+      "end": 67.5,
+      "text": "it"
+    },
+    {
+      "start": 67.5,
+      "end": 67.76,
+      "text": "non"
+    },
+    {
+      "start": 67.76,
+      "end": 68.22,
+      "text": "-invasive"
+    },
+    {
+      "start": 68.22,
+      "end": 68.74,
+      "text": "precursor"
+    },
+    {
+      "start": 68.74,
+      "end": 69.28,
+      "text": "lesions"
+    },
+    {
+      "start": 69.28,
+      "end": 69.94,
+      "text": "meaning"
+    },
+    {
+      "start": 69.94,
+      "end": 70.14,
+      "text": "if"
+    },
+    {
+      "start": 70.14,
+      "end": 70.26,
+      "text": "you"
+    },
+    {
+      "start": 70.26,
+      "end": 70.4,
+      "text": "can"
+    },
+    {
+      "start": 70.4,
+      "end": 70.72,
+      "text": "detect"
+    },
+    {
+      "start": 70.72,
+      "end": 70.94,
+      "text": "this"
+    },
+    {
+      "start": 70.94,
+      "end": 71.38,
+      "text": "protein"
+    },
+    {
+      "start": 71.38,
+      "end": 71.8,
+      "text": "You"
+    },
+    {
+      "start": 71.8,
+      "end": 71.96,
+      "text": "can"
+    },
+    {
+      "start": 71.96,
+      "end": 72.3,
+      "text": "detect"
+    },
+    {
+      "start": 72.3,
+      "end": 72.94,
+      "text": "pancreatic"
+    },
+    {
+      "start": 72.94,
+      "end": 73.24,
+      "text": "cancer"
+    },
+    {
+      "start": 73.24,
+      "end": 73.6,
+      "text": "before"
+    },
+    {
+      "start": 73.6,
+      "end": 73.74,
+      "text": "it"
+    },
+    {
+      "start": 73.74,
+      "end": 74.04,
+      "text": "becomes"
+    },
+    {
+      "start": 74.04,
+      "end": 74.68,
+      "text": "invasive"
+    },
+    {
+      "start": 74.68,
+      "end": 75.38,
+      "text": "Possibly"
+    },
+    {
+      "start": 75.38,
+      "end": 75.72,
+      "text": "making"
+    },
+    {
+      "start": 75.72,
+      "end": 75.94,
+      "text": "the"
+    },
+    {
+      "start": 75.94,
+      "end": 76.28,
+      "text": "survival"
+    },
+    {
+      "start": 76.28,
+      "end": 76.56,
+      "text": "rate"
+    },
+    {
+      "start": 76.56,
+      "end": 76.78,
+      "text": "jump"
+    },
+    {
+      "start": 76.78,
+      "end": 77.08,
+      "text": "above"
+    },
+    {
+      "start": 77.08,
+      "end": 77.52,
+      "text": "50"
+    },
+    {
+      "start": 77.52,
+      "end": 77.9,
+      "text": "%"
+    },
+    {
+      "start": 77.9,
+      "end": 78.22,
+      "text": "rather"
+    },
+    {
+      "start": 78.22,
+      "end": 78.54,
+      "text": "than"
+    },
+    {
+      "start": 78.54,
+      "end": 78.74,
+      "text": "a"
+    },
+    {
+      "start": 78.74,
+      "end": 79.24,
+      "text": "measly"
+    },
+    {
+      "start": 79.24,
+      "end": 79.5,
+      "text": "5"
+    },
+    {
+      "start": 79.5,
+      "end": 80.28,
+      "text": ".5"
+    },
+    {
+      "start": 80.28,
+      "end": 80.66,
+      "text": "%"
+    },
+    {
+      "start": 80.66,
+      "end": 81.68,
+      "text": "So,"
+    },
+    {
+      "start": 81.68,
+      "end": 81.98,
+      "text": "in"
+    },
+    {
+      "start": 81.98,
+      "end": 82.14,
+      "text": "order"
+    },
+    {
+      "start": 82.14,
+      "end": 82.34,
+      "text": "to"
+    },
+    {
+      "start": 82.34,
+      "end": 82.58,
+      "text": "detect"
+    },
+    {
+      "start": 82.58,
+      "end": 82.78,
+      "text": "these"
+    },
+    {
+      "start": 82.78,
+      "end": 83.16,
+      "text": "ultra"
+    },
+    {
+      "start": 83.16,
+      "end": 83.36,
+      "text": "-low"
+    },
+    {
+      "start": 83.36,
+      "end": 84.02,
+      "text": "concentrations"
+    },
+    {
+      "start": 84.02,
+      "end": 84.42,
+      "text": "of"
+    },
+    {
+      "start": 84.42,
+      "end": 85.0,
+      "text": "mesothelion"
+    },
+    {
+      "start": 85.0,
+      "end": 85.14,
+      "text": "in"
+    },
+    {
+      "start": 85.14,
+      "end": 85.26,
+      "text": "your"
+    },
+    {
+      "start": 85.26,
+      "end": 85.56,
+      "text": "blood,"
+    },
+    {
+      "start": 85.9,
+      "end": 86.1,
+      "text": "I"
+    },
+    {
+      "start": 86.1,
+      "end": 86.44,
+      "text": "employed"
+    },
+    {
+      "start": 86.44,
+      "end": 86.8,
+      "text": "these"
+    },
+    {
+      "start": 86.8,
+      "end": 87.14,
+      "text": "carbon"
+    },
+    {
+      "start": 87.14,
+      "end": 87.68,
+      "text": "nanotubes,"
+    },
+    {
+      "start": 87.98,
+      "end": 88.14,
+      "text": "atom"
+    },
+    {
+      "start": 88.14,
+      "end": 88.34,
+      "text": "-thick"
+    },
+    {
+      "start": 88.34,
+      "end": 88.62,
+      "text": "tubes"
+    },
+    {
+      "start": 88.62,
+      "end": 88.8,
+      "text": "of"
+    },
+    {
+      "start": 88.8,
+      "end": 89.12,
+      "text": "carbon,"
+    },
+    {
+      "start": 89.38,
+      "end": 89.7,
+      "text": "and"
+    },
+    {
+      "start": 89.7,
+      "end": 89.88,
+      "text": "they're"
+    },
+    {
+      "start": 89.88,
+      "end": 90.08,
+      "text": "really"
+    },
+    {
+      "start": 90.08,
+      "end": 90.26,
+      "text": "the"
+    },
+    {
+      "start": 90.26,
+      "end": 90.8,
+      "text": "superheroes"
+    },
+    {
+      "start": 90.8,
+      "end": 91.26,
+      "text": "of"
+    },
+    {
+      "start": 91.26,
+      "end": 91.66,
+      "text": "science"
+    },
+    {
+      "start": 91.66,
+      "end": 92.22,
+      "text": "and"
+    },
+    {
+      "start": 92.22,
+      "end": 92.68,
+      "text": "material"
+    },
+    {
+      "start": 92.68,
+      "end": 93.0,
+      "text": "science"
+    },
+    {
+      "start": 93.0,
+      "end": 93.26,
+      "text": "because"
+    },
+    {
+      "start": 93.26,
+      "end": 93.46,
+      "text": "they"
+    },
+    {
+      "start": 93.46,
+      "end": 93.56,
+      "text": "have"
+    },
+    {
+      "start": 93.56,
+      "end": 93.76,
+      "text": "these"
+    },
+    {
+      "start": 93.76,
+      "end": 94.2,
+      "text": "broad"
+    },
+    {
+      "start": 94.2,
+      "end": 95.02,
+      "text": "applications"
+    },
+    {
+      "start": 95.02,
+      "end": 95.52,
+      "text": "which"
+    },
+    {
+      "start": 95.52,
+      "end": 95.78,
+      "text": "lead"
+    },
+    {
+      "start": 95.78,
+      "end": 95.96,
+      "text": "to"
+    },
+    {
+      "start": 95.96,
+      "end": 96.24,
+      "text": "incidence"
+    },
+    {
+      "start": 96.24,
+      "end": 96.52,
+      "text": "of"
+    },
+    {
+      "start": 96.52,
+      "end": 97.18,
+      "text": "biosensors."
+    },
+    {
+      "start": 97.46,
+      "end": 97.68,
+      "text": "In"
+    },
+    {
+      "start": 97.68,
+      "end": 97.9,
+      "text": "my"
+    },
+    {
+      "start": 97.9,
+      "end": 98.22,
+      "text": "case,"
+    },
+    {
+      "start": 98.5,
+      "end": 98.74,
+      "text": "I"
+    },
+    {
+      "start": 98.74,
+      "end": 98.88,
+      "text": "was"
+    },
+    {
+      "start": 98.88,
+      "end": 99.26,
+      "text": "looking"
+    },
+    {
+      "start": 99.26,
+      "end": 99.64,
+      "text": "at"
+    },
+    {
+      "start": 99.64,
+      "end": 100.5,
+      "text": "how"
+    },
+    {
+      "start": 100.5,
+      "end": 100.66,
+      "text": "the"
+    },
+    {
+      "start": 100.66,
+      "end": 100.98,
+      "text": "distance"
+    },
+    {
+      "start": 100.98,
+      "end": 101.3,
+      "text": "between"
+    },
+    {
+      "start": 101.3,
+      "end": 101.72,
+      "text": "neighboring"
+    },
+    {
+      "start": 101.72,
+      "end": 102.08,
+      "text": "carbon"
+    },
+    {
+      "start": 102.08,
+      "end": 102.7,
+      "text": "nanotubes"
+    },
+    {
+      "start": 102.7,
+      "end": 103.22,
+      "text": "highly"
+    },
+    {
+      "start": 103.22,
+      "end": 103.72,
+      "text": "impacts"
+    },
+    {
+      "start": 103.72,
+      "end": 103.96,
+      "text": "how"
+    },
+    {
+      "start": 103.96,
+      "end": 104.34,
+      "text": "electricity"
+    },
+    {
+      "start": 104.34,
+      "end": 104.62,
+      "text": "is"
+    },
+    {
+      "start": 104.62,
+      "end": 105.1,
+      "text": "transported"
+    },
+    {
+      "start": 105.1,
+      "end": 105.46,
+      "text": "along"
+    },
+    {
+      "start": 105.46,
+      "end": 105.72,
+      "text": "that."
+    },
+    {
+      "start": 105.72,
+      "end": 106.5,
+      "text": "And"
+    },
+    {
+      "start": 106.5,
+      "end": 106.82,
+      "text": "so"
+    },
+    {
+      "start": 106.82,
+      "end": 107.44,
+      "text": "I"
+    },
+    {
+      "start": 107.44,
+      "end": 107.84,
+      "text": "am"
+    },
+    {
+      "start": 107.84,
+      "end": 108.06,
+      "text": "really"
+    },
+    {
+      "start": 108.06,
+      "end": 108.44,
+      "text": "fascinated"
+    },
+    {
+      "start": 108.44,
+      "end": 108.66,
+      "text": "by"
+    },
+    {
+      "start": 108.66,
+      "end": 108.9,
+      "text": "carbon"
+    },
+    {
+      "start": 108.9,
+      "end": 109.28,
+      "text": "nanotubes."
+    },
+    {
+      "start": 109.48,
+      "end": 109.5,
+      "text": "I"
+    },
+    {
+      "start": 109.5,
+      "end": 109.58,
+      "text": "was"
+    },
+    {
+      "start": 109.58,
+      "end": 109.72,
+      "text": "reading"
+    },
+    {
+      "start": 109.72,
+      "end": 109.92,
+      "text": "this"
+    },
+    {
+      "start": 109.92,
+      "end": 110.24,
+      "text": "really"
+    },
+    {
+      "start": 110.24,
+      "end": 110.64,
+      "text": "interesting"
+    },
+    {
+      "start": 110.64,
+      "end": 111.1,
+      "text": "paper"
+    },
+    {
+      "start": 111.1,
+      "end": 111.3,
+      "text": "in"
+    },
+    {
+      "start": 111.3,
+      "end": 111.44,
+      "text": "my"
+    },
+    {
+      "start": 111.44,
+      "end": 111.86,
+      "text": "biology"
+    },
+    {
+      "start": 111.86,
+      "end": 112.34,
+      "text": "class."
+    },
+    {
+      "start": 112.7,
+      "end": 112.94,
+      "text": "And"
+    },
+    {
+      "start": 112.94,
+      "end": 113.16,
+      "text": "all"
+    },
+    {
+      "start": 113.16,
+      "end": 113.3,
+      "text": "of"
+    },
+    {
+      "start": 113.3,
+      "end": 113.4,
+      "text": "a"
+    },
+    {
+      "start": 113.4,
+      "end": 113.5,
+      "text": "sudden,"
+    },
+    {
+      "start": 113.5,
+      "end": 114.02,
+      "text": "we"
+    },
+    {
+      "start": 114.02,
+      "end": 114.1,
+      "text": "were"
+    },
+    {
+      "start": 114.1,
+      "end": 114.38,
+      "text": "learning"
+    },
+    {
+      "start": 114.38,
+      "end": 114.62,
+      "text": "about"
+    },
+    {
+      "start": 114.62,
+      "end": 114.82,
+      "text": "these"
+    },
+    {
+      "start": 114.82,
+      "end": 115.06,
+      "text": "new"
+    },
+    {
+      "start": 115.06,
+      "end": 115.32,
+      "text": "things"
+    },
+    {
+      "start": 115.32,
+      "end": 115.56,
+      "text": "called"
+    },
+    {
+      "start": 115.56,
+      "end": 116.08,
+      "text": "antibodies,"
+    },
+    {
+      "start": 116.34,
+      "end": 116.62,
+      "text": "organic"
+    },
+    {
+      "start": 116.62,
+      "end": 117.3,
+      "text": "molecules"
+    },
+    {
+      "start": 117.3,
+      "end": 117.8,
+      "text": "that"
+    },
+    {
+      "start": 117.8,
+      "end": 118.3,
+      "text": "actually"
+    },
+    {
+      "start": 118.3,
+      "end": 118.7,
+      "text": "bind"
+    },
+    {
+      "start": 118.7,
+      "end": 119.5,
+      "text": "specifically"
+    },
+    {
+      "start": 119.5,
+      "end": 119.88,
+      "text": "to"
+    },
+    {
+      "start": 119.88,
+      "end": 120.06,
+      "text": "one"
+    },
+    {
+      "start": 120.06,
+      "end": 120.48,
+      "text": "protein."
+    },
+    {
+      "start": 120.58,
+      "end": 120.7,
+      "text": "In"
+    },
+    {
+      "start": 120.7,
+      "end": 120.88,
+      "text": "my"
+    },
+    {
+      "start": 120.88,
+      "end": 121.1,
+      "text": "case,"
+    },
+    {
+      "start": 121.18,
+      "end": 121.24,
+      "text": "it"
+    },
+    {
+      "start": 121.24,
+      "end": 121.34,
+      "text": "would"
+    },
+    {
+      "start": 121.34,
+      "end": 121.5,
+      "text": "be"
+    },
+    {
+      "start": 121.5,
+      "end": 121.6,
+      "text": "to"
+    },
+    {
+      "start": 121.6,
+      "end": 122.32,
+      "text": "mesothelon,"
+    },
+    {
+      "start": 122.7,
+      "end": 122.9,
+      "text": "kind"
+    },
+    {
+      "start": 122.9,
+      "end": 123.06,
+      "text": "of"
+    },
+    {
+      "start": 123.06,
+      "end": 123.18,
+      "text": "like"
+    },
+    {
+      "start": 123.18,
+      "end": 123.32,
+      "text": "a"
+    },
+    {
+      "start": 123.32,
+      "end": 123.5,
+      "text": "lock"
+    },
+    {
+      "start": 123.5,
+      "end": 123.68,
+      "text": "and"
+    },
+    {
+      "start": 123.68,
+      "end": 123.94,
+      "text": "key."
+    },
+    {
+      "start": 124.84,
+      "end": 125.04,
+      "text": "And"
+    },
+    {
+      "start": 125.04,
+      "end": 125.32,
+      "text": "so"
+    },
+    {
+      "start": 125.32,
+      "end": 125.76,
+      "text": "then"
+    },
+    {
+      "start": 125.76,
+      "end": 125.96,
+      "text": "I"
+    },
+    {
+      "start": 125.96,
+      "end": 126.2,
+      "text": "thought,"
+    },
+    {
+      "start": 126.26,
+      "end": 126.54,
+      "text": "in"
+    },
+    {
+      "start": 126.54,
+      "end": 126.7,
+      "text": "my"
+    },
+    {
+      "start": 126.7,
+      "end": 127.1,
+      "text": "biology"
+    },
+    {
+      "start": 127.1,
+      "end": 127.48,
+      "text": "class,"
+    },
+    {
+      "start": 127.54,
+      "end": 127.62,
+      "text": "I"
+    },
+    {
+      "start": 127.62,
+      "end": 127.72,
+      "text": "was"
+    },
+    {
+      "start": 127.72,
+      "end": 127.84,
+      "text": "just"
+    },
+    {
+      "start": 127.84,
+      "end": 128.04,
+      "text": "sitting"
+    },
+    {
+      "start": 128.04,
+      "end": 128.22,
+      "text": "there"
+    },
+    {
+      "start": 128.22,
+      "end": 128.48,
+      "text": "behind"
+    },
+    {
+      "start": 128.48,
+      "end": 128.64,
+      "text": "my"
+    },
+    {
+      "start": 128.64,
+      "end": 128.86,
+      "text": "desk"
+    },
+    {
+      "start": 128.86,
+      "end": 129.24,
+      "text": "looking"
+    },
+    {
+      "start": 129.24,
+      "end": 129.5,
+      "text": "at"
+    },
+    {
+      "start": 129.5,
+      "end": 129.66,
+      "text": "this"
+    },
+    {
+      "start": 129.66,
+      "end": 129.88,
+      "text": "little"
+    },
+    {
+      "start": 129.88,
+      "end": 130.24,
+      "text": "paper,"
+    },
+    {
+      "start": 130.64,
+      "end": 130.8,
+      "text": "I"
+    },
+    {
+      "start": 130.8,
+      "end": 130.96,
+      "text": "thought,"
+    },
+    {
+      "start": 131.18,
+      "end": 131.2,
+      "text": "what"
+    },
+    {
+      "start": 131.2,
+      "end": 131.34,
+      "text": "if"
+    },
+    {
+      "start": 131.34,
+      "end": 131.46,
+      "text": "I"
+    },
+    {
+      "start": 131.46,
+      "end": 131.7,
+      "text": "put"
+    },
+    {
+      "start": 131.7,
+      "end": 131.96,
+      "text": "this"
+    },
+    {
+      "start": 131.96,
+      "end": 132.46,
+      "text": "antibody"
+    },
+    {
+      "start": 132.46,
+      "end": 132.9,
+      "text": "in"
+    },
+    {
+      "start": 132.9,
+      "end": 133.08,
+      "text": "a"
+    },
+    {
+      "start": 133.08,
+      "end": 133.28,
+      "text": "network"
+    },
+    {
+      "start": 133.28,
+      "end": 133.46,
+      "text": "of"
+    },
+    {
+      "start": 133.46,
+      "end": 133.7,
+      "text": "carbon"
+    },
+    {
+      "start": 133.7,
+      "end": 134.18,
+      "text": "nanotubes"
+    },
+    {
+      "start": 134.18,
+      "end": 134.44,
+      "text": "just"
+    },
+    {
+      "start": 134.44,
+      "end": 135.06,
+      "text": "wildly"
+    },
+    {
+      "start": 135.06,
+      "end": 135.44,
+      "text": "on"
+    },
+    {
+      "start": 135.44,
+      "end": 135.6,
+      "text": "a"
+    },
+    {
+      "start": 135.6,
+      "end": 135.8,
+      "text": "whim"
+    },
+    {
+      "start": 135.8,
+      "end": 136.56,
+      "text": "and"
+    },
+    {
+      "start": 136.56,
+      "end": 136.7,
+      "text": "that"
+    },
+    {
+      "start": 136.7,
+      "end": 136.92,
+      "text": "hit"
+    },
+    {
+      "start": 136.92,
+      "end": 137.18,
+      "text": "me."
+    },
+    {
+      "start": 137.66,
+      "end": 137.66,
+      "text": "Amazing."
+    },
+    {
+      "start": 138.82,
+      "end": 138.96,
+      "text": "I"
+    },
+    {
+      "start": 138.96,
+      "end": 139.2,
+      "text": "was"
+    },
+    {
+      "start": 139.2,
+      "end": 139.6,
+      "text": "very,"
+    },
+    {
+      "start": 139.76,
+      "end": 139.78,
+      "text": "very"
+    },
+    {
+      "start": 139.78,
+      "end": 140.22,
+      "text": "happy."
+    },
+    {
+      "start": 140.46,
+      "end": 140.58,
+      "text": "My"
+    },
+    {
+      "start": 140.58,
+      "end": 141.04,
+      "text": "biology"
+    },
+    {
+      "start": 141.04,
+      "end": 141.4,
+      "text": "teacher"
+    },
+    {
+      "start": 141.4,
+      "end": 141.72,
+      "text": "wasn't"
+    },
+    {
+      "start": 141.72,
+      "end": 141.9,
+      "text": "as"
+    },
+    {
+      "start": 141.9,
+      "end": 142.14,
+      "text": "happy"
+    },
+    {
+      "start": 142.14,
+      "end": 142.34,
+      "text": "when"
+    },
+    {
+      "start": 142.34,
+      "end": 142.5,
+      "text": "she"
+    },
+    {
+      "start": 142.5,
+      "end": 142.7,
+      "text": "found"
+    },
+    {
+      "start": 142.7,
+      "end": 142.88,
+      "text": "me"
+    },
+    {
+      "start": 142.88,
+      "end": 143.08,
+      "text": "reading"
+    },
+    {
+      "start": 143.08,
+      "end": 143.26,
+      "text": "a"
+    },
+    {
+      "start": 143.26,
+      "end": 143.5,
+      "text": "paper"
+    },
+    {
+      "start": 143.5,
+      "end": 143.82,
+      "text": "instead"
+    },
+    {
+      "start": 143.82,
+      "end": 144.02,
+      "text": "of"
+    },
+    {
+      "start": 144.02,
+      "end": 144.32,
+      "text": "writing"
+    },
+    {
+      "start": 144.32,
+      "end": 144.52,
+      "text": "an"
+    },
+    {
+      "start": 144.52,
+      "end": 144.72,
+      "text": "essay"
+    },
+    {
+      "start": 144.72,
+      "end": 144.9,
+      "text": "on"
+    },
+    {
+      "start": 144.9,
+      "end": 145.3,
+      "text": "biology"
+    },
+    {
+      "start": 145.3,
+      "end": 145.76,
+      "text": "class."
+    },
+    {
+      "start": 146.66,
+      "end": 146.96,
+      "text": "So"
+    },
+    {
+      "start": 146.96,
+      "end": 147.24,
+      "text": "then,"
+    },
+    {
+      "start": 147.72,
+      "end": 147.96,
+      "text": "what"
+    },
+    {
+      "start": 147.96,
+      "end": 148.08,
+      "text": "I"
+    },
+    {
+      "start": 148.08,
+      "end": 148.28,
+      "text": "had"
+    },
+    {
+      "start": 148.28,
+      "end": 148.38,
+      "text": "to"
+    },
+    {
+      "start": 148.38,
+      "end": 148.6,
+      "text": "have"
+    },
+    {
+      "start": 148.6,
+      "end": 148.84,
+      "text": "then"
+    },
+    {
+      "start": 148.84,
+      "end": 149.02,
+      "text": "is"
+    },
+    {
+      "start": 149.02,
+      "end": 149.16,
+      "text": "a"
+    },
+    {
+      "start": 149.16,
+      "end": 149.74,
+      "text": "substrate"
+    },
+    {
+      "start": 149.74,
+      "end": 150.32,
+      "text": "that"
+    },
+    {
+      "start": 150.32,
+      "end": 150.54,
+      "text": "you"
+    },
+    {
+      "start": 150.54,
+      "end": 150.7,
+      "text": "can"
+    },
+    {
+      "start": 150.7,
+      "end": 151.04,
+      "text": "basically"
+    },
+    {
+      "start": 151.04,
+      "end": 151.5,
+      "text": "support"
+    },
+    {
+      "start": 151.5,
+      "end": 151.7,
+      "text": "this"
+    },
+    {
+      "start": 151.7,
+      "end": 152.04,
+      "text": "network"
+    },
+    {
+      "start": 152.04,
+      "end": 152.22,
+      "text": "of"
+    },
+    {
+      "start": 152.22,
+      "end": 152.8,
+      "text": "antibodies"
+    },
+    {
+      "start": 152.8,
+      "end": 153.1,
+      "text": "and"
+    },
+    {
+      "start": 153.1,
+      "end": 153.42,
+      "text": "carbon"
+    },
+    {
+      "start": 153.42,
+      "end": 154.02,
+      "text": "nanotubes."
+    },
+    {
+      "start": 154.44,
+      "end": 154.56,
+      "text": "And"
+    },
+    {
+      "start": 154.56,
+      "end": 154.68,
+      "text": "I"
+    },
+    {
+      "start": 154.68,
+      "end": 154.88,
+      "text": "thought"
+    },
+    {
+      "start": 154.88,
+      "end": 155.24,
+      "text": "it"
+    },
+    {
+      "start": 155.24,
+      "end": 155.6,
+      "text": "had"
+    },
+    {
+      "start": 155.6,
+      "end": 155.76,
+      "text": "to"
+    },
+    {
+      "start": 155.76,
+      "end": 155.9,
+      "text": "be"
+    },
+    {
+      "start": 155.9,
+      "end": 156.28,
+      "text": "porous"
+    },
+    {
+      "start": 156.28,
+      "end": 156.56,
+      "text": "to"
+    },
+    {
+      "start": 156.56,
+      "end": 156.72,
+      "text": "take"
+    },
+    {
+      "start": 156.72,
+      "end": 156.86,
+      "text": "up"
+    },
+    {
+      "start": 156.86,
+      "end": 157.1,
+      "text": "this"
+    },
+    {
+      "start": 157.1,
+      "end": 157.54,
+      "text": "aqueous"
+    },
+    {
+      "start": 157.54,
+      "end": 158.08,
+      "text": "solution,"
+    },
+    {
+      "start": 158.1,
+      "end": 158.66,
+      "text": "but"
+    },
+    {
+      "start": 158.66,
+      "end": 159.08,
+      "text": "also"
+    },
+    {
+      "start": 159.08,
+      "end": 159.36,
+      "text": "it"
+    },
+    {
+      "start": 159.36,
+      "end": 159.54,
+      "text": "had"
+    },
+    {
+      "start": 159.54,
+      "end": 159.68,
+      "text": "to"
+    },
+    {
+      "start": 159.68,
+      "end": 159.78,
+      "text": "be"
+    },
+    {
+      "start": 159.78,
+      "end": 160.26,
+      "text": "inexpensive"
+    },
+    {
+      "start": 160.26,
+      "end": 160.64,
+      "text": "and"
+    },
+    {
+      "start": 160.64,
+      "end": 161.0,
+      "text": "readily"
+    },
+    {
+      "start": 161.0,
+      "end": 161.48,
+      "text": "available."
+    },
+    {
+      "start": 162.06,
+      "end": 162.06,
+      "text": "Filter"
+    },
+    {
+      "start": 162.06,
+      "end": 162.42,
+      "text": "paper,"
+    },
+    {
+      "start": 162.68,
+      "end": 162.72,
+      "text": "it"
+    },
+    {
+      "start": 162.72,
+      "end": 163.06,
+      "text": "fulfills"
+    },
+    {
+      "start": 163.06,
+      "end": 163.36,
+      "text": "all"
+    },
+    {
+      "start": 163.36,
+      "end": 163.46,
+      "text": "of"
+    },
+    {
+      "start": 163.46,
+      "end": 163.64,
+      "text": "these."
+    },
+    {
+      "start": 164.22,
+      "end": 164.22,
+      "text": "And"
+    },
+    {
+      "start": 164.22,
+      "end": 164.66,
+      "text": "basically"
+    },
+    {
+      "start": 164.66,
+      "end": 164.84,
+      "text": "all"
+    },
+    {
+      "start": 164.84,
+      "end": 164.96,
+      "text": "you"
+    },
+    {
+      "start": 164.96,
+      "end": 165.06,
+      "text": "have"
+    },
+    {
+      "start": 165.06,
+      "end": 165.18,
+      "text": "to"
+    },
+    {
+      "start": 165.18,
+      "end": 165.38,
+      "text": "do"
+    },
+    {
+      "start": 165.38,
+      "end": 165.52,
+      "text": "is"
+    },
+    {
+      "start": 165.52,
+      "end": 165.68,
+      "text": "create"
+    },
+    {
+      "start": 165.68,
+      "end": 165.86,
+      "text": "a"
+    },
+    {
+      "start": 165.86,
+      "end": 166.14,
+      "text": "uniform"
+    },
+    {
+      "start": 166.14,
+      "end": 166.82,
+      "text": "dispersion"
+    },
+    {
+      "start": 166.82,
+      "end": 167.5,
+      "text": "of"
+    },
+    {
+      "start": 167.5,
+      "end": 167.94,
+      "text": "these"
+    },
+    {
+      "start": 167.94,
+      "end": 168.52,
+      "text": "antibodies"
+    },
+    {
+      "start": 168.52,
+      "end": 168.76,
+      "text": "and"
+    },
+    {
+      "start": 168.76,
+      "end": 168.98,
+      "text": "carbon"
+    },
+    {
+      "start": 168.98,
+      "end": 169.36,
+      "text": "nanotubes"
+    },
+    {
+      "start": 169.36,
+      "end": 169.52,
+      "text": "that"
+    },
+    {
+      "start": 169.52,
+      "end": 169.56,
+      "text": "are"
+    },
+    {
+      "start": 169.56,
+      "end": 169.68,
+      "text": "just"
+    },
+    {
+      "start": 169.68,
+      "end": 170.06,
+      "text": "flowing"
+    },
+    {
+      "start": 170.06,
+      "end": 170.42,
+      "text": "around,"
+    },
+    {
+      "start": 170.54,
+      "end": 170.66,
+      "text": "chilling"
+    },
+    {
+      "start": 170.66,
+      "end": 171.02,
+      "text": "out."
+    },
+    {
+      "start": 171.5,
+      "end": 171.66,
+      "text": "And"
+    },
+    {
+      "start": 171.66,
+      "end": 171.86,
+      "text": "then"
+    },
+    {
+      "start": 171.86,
+      "end": 172.18,
+      "text": "you"
+    },
+    {
+      "start": 172.18,
+      "end": 172.6,
+      "text": "basically"
+    },
+    {
+      "start": 172.6,
+      "end": 172.88,
+      "text": "just"
+    },
+    {
+      "start": 172.88,
+      "end": 173.18,
+      "text": "dip"
+    },
+    {
+      "start": 173.18,
+      "end": 173.44,
+      "text": "coat"
+    },
+    {
+      "start": 173.44,
+      "end": 173.7,
+      "text": "your"
+    },
+    {
+      "start": 173.7,
+      "end": 174.04,
+      "text": "sensor,"
+    },
+    {
+      "start": 174.16,
+      "end": 174.34,
+      "text": "making"
+    },
+    {
+      "start": 174.34,
+      "end": 174.56,
+      "text": "it"
+    },
+    {
+      "start": 174.56,
+      "end": 174.78,
+      "text": "really"
+    },
+    {
+      "start": 174.78,
+      "end": 175.06,
+      "text": "easy"
+    },
+    {
+      "start": 175.06,
+      "end": 175.28,
+      "text": "to"
+    },
+    {
+      "start": 175.28,
+      "end": 175.56,
+      "text": "produce."
+    },
+    {
+      "start": 176.82,
+      "end": 177.04,
+      "text": "And"
+    },
+    {
+      "start": 177.04,
+      "end": 177.24,
+      "text": "so"
+    },
+    {
+      "start": 177.24,
+      "end": 177.46,
+      "text": "here's"
+    },
+    {
+      "start": 177.46,
+      "end": 177.58,
+      "text": "a"
+    },
+    {
+      "start": 177.58,
+      "end": 177.8,
+      "text": "visual"
+    },
+    {
+      "start": 177.8,
+      "end": 178.26,
+      "text": "depiction"
+    },
+    {
+      "start": 178.26,
+      "end": 178.92,
+      "text": "of"
+    },
+    {
+      "start": 178.92,
+      "end": 179.3,
+      "text": "the"
+    },
+    {
+      "start": 179.3,
+      "end": 179.74,
+      "text": "sensor"
+    },
+    {
+      "start": 179.74,
+      "end": 180.02,
+      "text": "being"
+    },
+    {
+      "start": 180.02,
+      "end": 180.58,
+      "text": "created"
+    },
+    {
+      "start": 180.58,
+      "end": 181.2,
+      "text": "and"
+    },
+    {
+      "start": 181.2,
+      "end": 181.46,
+      "text": "how"
+    },
+    {
+      "start": 181.46,
+      "end": 181.64,
+      "text": "you"
+    },
+    {
+      "start": 181.64,
+      "end": 181.82,
+      "text": "test"
+    },
+    {
+      "start": 181.82,
+      "end": 182.06,
+      "text": "it"
+    },
+    {
+      "start": 182.06,
+      "end": 182.38,
+      "text": "basically,"
+    },
+    {
+      "start": 182.54,
+      "end": 182.66,
+      "text": "it"
+    },
+    {
+      "start": 182.66,
+      "end": 182.86,
+      "text": "only"
+    },
+    {
+      "start": 182.86,
+      "end": 183.14,
+      "text": "requires"
+    },
+    {
+      "start": 183.14,
+      "end": 183.3,
+      "text": "a"
+    },
+    {
+      "start": 183.3,
+      "end": 183.6,
+      "text": "sixth"
+    },
+    {
+      "start": 183.6,
+      "end": 183.9,
+      "text": "of"
+    },
+    {
+      "start": 183.9,
+      "end": 184.02,
+      "text": "a"
+    },
+    {
+      "start": 184.02,
+      "end": 184.36,
+      "text": "drop."
+    },
+    {
+      "start": 184.88,
+      "end": 185.28,
+      "text": "And"
+    },
+    {
+      "start": 185.28,
+      "end": 185.44,
+      "text": "you"
+    },
+    {
+      "start": 185.44,
+      "end": 185.64,
+      "text": "just"
+    },
+    {
+      "start": 185.64,
+      "end": 185.84,
+      "text": "put"
+    },
+    {
+      "start": 185.84,
+      "end": 186.16,
+      "text": "on"
+    },
+    {
+      "start": 186.16,
+      "end": 186.4,
+      "text": "and"
+    },
+    {
+      "start": 186.4,
+      "end": 186.5,
+      "text": "then"
+    },
+    {
+      "start": 186.5,
+      "end": 186.64,
+      "text": "you"
+    },
+    {
+      "start": 186.64,
+      "end": 186.8,
+      "text": "just"
+    },
+    {
+      "start": 186.8,
+      "end": 187.06,
+      "text": "measure"
+    },
+    {
+      "start": 187.06,
+      "end": 187.26,
+      "text": "the"
+    },
+    {
+      "start": 187.26,
+      "end": 187.5,
+      "text": "change"
+    },
+    {
+      "start": 187.5,
+      "end": 187.72,
+      "text": "in"
+    },
+    {
+      "start": 187.72,
+      "end": 188.12,
+      "text": "electrical"
+    },
+    {
+      "start": 188.12,
+      "end": 188.72,
+      "text": "potential,"
+    },
+    {
+      "start": 189.14,
+      "end": 189.18,
+      "text": "just"
+    },
+    {
+      "start": 189.18,
+      "end": 189.38,
+      "text": "an"
+    },
+    {
+      "start": 189.38,
+      "end": 189.7,
+      "text": "electric"
+    },
+    {
+      "start": 189.7,
+      "end": 190.16,
+      "text": "parameter."
+    },
+    {
+      "start": 191.28,
+      "end": 191.3,
+      "text": "So"
+    },
+    {
+      "start": 191.3,
+      "end": 191.76,
+      "text": "then"
+    },
+    {
+      "start": 191.76,
+      "end": 192.18,
+      "text": "in"
+    },
+    {
+      "start": 192.18,
+      "end": 192.34,
+      "text": "order"
+    },
+    {
+      "start": 192.34,
+      "end": 192.5,
+      "text": "to"
+    },
+    {
+      "start": 192.5,
+      "end": 192.82,
+      "text": "detect"
+    },
+    {
+      "start": 192.82,
+      "end": 193.38,
+      "text": "pancreatic"
+    },
+    {
+      "start": 193.38,
+      "end": 193.64,
+      "text": "cancer"
+    },
+    {
+      "start": 193.64,
+      "end": 193.86,
+      "text": "from"
+    },
+    {
+      "start": 193.86,
+      "end": 194.02,
+      "text": "the"
+    },
+    {
+      "start": 194.02,
+      "end": 194.42,
+      "text": "detection"
+    },
+    {
+      "start": 194.42,
+      "end": 194.72,
+      "text": "of"
+    },
+    {
+      "start": 194.72,
+      "end": 194.9,
+      "text": "this"
+    },
+    {
+      "start": 194.9,
+      "end": 195.32,
+      "text": "protein,"
+    },
+    {
+      "start": 195.92,
+      "end": 196.34,
+      "text": "basically"
+    },
+    {
+      "start": 196.34,
+      "end": 196.6,
+      "text": "what"
+    },
+    {
+      "start": 196.6,
+      "end": 196.72,
+      "text": "you"
+    },
+    {
+      "start": 196.72,
+      "end": 196.84,
+      "text": "have"
+    },
+    {
+      "start": 196.84,
+      "end": 196.98,
+      "text": "to"
+    },
+    {
+      "start": 196.98,
+      "end": 197.16,
+      "text": "do"
+    },
+    {
+      "start": 197.16,
+      "end": 197.4,
+      "text": "is"
+    },
+    {
+      "start": 197.4,
+      "end": 197.48,
+      "text": "you"
+    },
+    {
+      "start": 197.48,
+      "end": 197.62,
+      "text": "have"
+    },
+    {
+      "start": 197.62,
+      "end": 197.74,
+      "text": "to"
+    },
+    {
+      "start": 197.74,
+      "end": 198.18,
+      "text": "establish"
+    },
+    {
+      "start": 198.18,
+      "end": 198.42,
+      "text": "what"
+    },
+    {
+      "start": 198.42,
+      "end": 198.54,
+      "text": "we"
+    },
+    {
+      "start": 198.54,
+      "end": 198.72,
+      "text": "call"
+    },
+    {
+      "start": 198.72,
+      "end": 199.0,
+      "text": "cut"
+    },
+    {
+      "start": 199.0,
+      "end": 199.18,
+      "text": "-off"
+    },
+    {
+      "start": 199.18,
+      "end": 199.52,
+      "text": "level,"
+    },
+    {
+      "start": 199.68,
+      "end": 199.98,
+      "text": "where"
+    },
+    {
+      "start": 199.98,
+      "end": 200.3,
+      "text": "anything"
+    },
+    {
+      "start": 200.3,
+      "end": 200.6,
+      "text": "above"
+    },
+    {
+      "start": 200.6,
+      "end": 200.8,
+      "text": "that"
+    },
+    {
+      "start": 200.8,
+      "end": 201.06,
+      "text": "level"
+    },
+    {
+      "start": 201.06,
+      "end": 201.24,
+      "text": "of"
+    },
+    {
+      "start": 201.24,
+      "end": 201.72,
+      "text": "mesothelion"
+    },
+    {
+      "start": 201.72,
+      "end": 201.9,
+      "text": "is"
+    },
+    {
+      "start": 201.9,
+      "end": 202.28,
+      "text": "considered"
+    },
+    {
+      "start": 202.28,
+      "end": 202.82,
+      "text": "positive,"
+    },
+    {
+      "start": 203.08,
+      "end": 203.4,
+      "text": "anything"
+    },
+    {
+      "start": 203.4,
+      "end": 203.82,
+      "text": "below"
+    },
+    {
+      "start": 203.82,
+      "end": 204.08,
+      "text": "we"
+    },
+    {
+      "start": 204.08,
+      "end": 204.46,
+      "text": "consider"
+    },
+    {
+      "start": 204.46,
+      "end": 204.9,
+      "text": "negative."
+    },
+    {
+      "start": 205.7,
+      "end": 205.76,
+      "text": "And"
+    },
+    {
+      "start": 205.76,
+      "end": 206.04,
+      "text": "so"
+    },
+    {
+      "start": 206.04,
+      "end": 206.64,
+      "text": "usually"
+    },
+    {
+      "start": 206.64,
+      "end": 207.0,
+      "text": "it's"
+    },
+    {
+      "start": 207.0,
+      "end": 207.2,
+      "text": "10"
+    },
+    {
+      "start": 207.2,
+      "end": 207.52,
+      "text": "nanograms"
+    },
+    {
+      "start": 207.52,
+      "end": 207.74,
+      "text": "for"
+    },
+    {
+      "start": 207.74,
+      "end": 208.02,
+      "text": "ML"
+    },
+    {
+      "start": 208.02,
+      "end": 208.24,
+      "text": "for"
+    },
+    {
+      "start": 208.24,
+      "end": 208.8,
+      "text": "mesothelion,"
+    },
+    {
+      "start": 208.86,
+      "end": 209.0,
+      "text": "so"
+    },
+    {
+      "start": 209.0,
+      "end": 209.18,
+      "text": "that's"
+    },
+    {
+      "start": 209.18,
+      "end": 209.32,
+      "text": "why"
+    },
+    {
+      "start": 209.32,
+      "end": 209.46,
+      "text": "I"
+    },
+    {
+      "start": 209.46,
+      "end": 209.66,
+      "text": "chose."
+    },
+    {
+      "start": 210.5,
+      "end": 210.72,
+      "text": "And"
+    },
+    {
+      "start": 210.72,
+      "end": 211.0,
+      "text": "so"
+    },
+    {
+      "start": 211.0,
+      "end": 211.26,
+      "text": "then"
+    },
+    {
+      "start": 211.26,
+      "end": 211.42,
+      "text": "I"
+    },
+    {
+      "start": 211.42,
+      "end": 211.7,
+      "text": "ran"
+    },
+    {
+      "start": 211.7,
+      "end": 211.92,
+      "text": "in"
+    },
+    {
+      "start": 211.92,
+      "end": 212.14,
+      "text": "vitro"
+    },
+    {
+      "start": 212.14,
+      "end": 212.44,
+      "text": "study"
+    },
+    {
+      "start": 212.44,
+      "end": 212.62,
+      "text": "just"
+    },
+    {
+      "start": 212.62,
+      "end": 212.8,
+      "text": "to"
+    },
+    {
+      "start": 212.8,
+      "end": 212.92,
+      "text": "make"
+    },
+    {
+      "start": 212.92,
+      "end": 213.12,
+      "text": "sure"
+    },
+    {
+      "start": 213.12,
+      "end": 213.24,
+      "text": "it"
+    },
+    {
+      "start": 213.24,
+      "end": 213.36,
+      "text": "was"
+    },
+    {
+      "start": 213.36,
+      "end": 213.68,
+      "text": "working"
+    },
+    {
+      "start": 213.68,
+      "end": 213.94,
+      "text": "pretty"
+    },
+    {
+      "start": 213.94,
+      "end": 214.28,
+      "text": "well"
+    },
+    {
+      "start": 214.28,
+      "end": 214.56,
+      "text": "and"
+    },
+    {
+      "start": 214.56,
+      "end": 214.82,
+      "text": "it"
+    },
+    {
+      "start": 214.82,
+      "end": 215.36,
+      "text": "worked"
+    },
+    {
+      "start": 215.36,
+      "end": 216.28,
+      "text": "spectacularly"
+    },
+    {
+      "start": 216.28,
+      "end": 216.62,
+      "text": "actually."
+    },
+    {
+      "start": 217.56,
+      "end": 217.68,
+      "text": "And"
+    },
+    {
+      "start": 217.68,
+      "end": 218.08,
+      "text": "then"
+    },
+    {
+      "start": 218.08,
+      "end": 218.4,
+      "text": "we"
+    },
+    {
+      "start": 218.4,
+      "end": 218.62,
+      "text": "went"
+    },
+    {
+      "start": 218.62,
+      "end": 219.24,
+      "text": "into"
+    },
+    {
+      "start": 219.24,
+      "end": 219.82,
+      "text": "actually"
+    },
+    {
+      "start": 219.82,
+      "end": 220.2,
+      "text": "testing"
+    },
+    {
+      "start": 220.2,
+      "end": 220.58,
+      "text": "human"
+    },
+    {
+      "start": 220.58,
+      "end": 221.14,
+      "text": "samples."
+    },
+    {
+      "start": 221.58,
+      "end": 221.84,
+      "text": "We"
+    },
+    {
+      "start": 221.84,
+      "end": 222.22,
+      "text": "had"
+    },
+    {
+      "start": 222.22,
+      "end": 222.64,
+      "text": "patients"
+    },
+    {
+      "start": 222.64,
+      "end": 222.92,
+      "text": "who"
+    },
+    {
+      "start": 222.92,
+      "end": 223.3,
+      "text": "had"
+    },
+    {
+      "start": 223.3,
+      "end": 223.98,
+      "text": "pancreatic"
+    },
+    {
+      "start": 223.98,
+      "end": 224.32,
+      "text": "cancer"
+    },
+    {
+      "start": 224.32,
+      "end": 224.52,
+      "text": "and"
+    },
+    {
+      "start": 224.52,
+      "end": 224.64,
+      "text": "then"
+    },
+    {
+      "start": 224.64,
+      "end": 224.92,
+      "text": "also"
+    },
+    {
+      "start": 224.92,
+      "end": 225.18,
+      "text": "the"
+    },
+    {
+      "start": 225.18,
+      "end": 225.44,
+      "text": "non"
+    },
+    {
+      "start": 225.44,
+      "end": 225.78,
+      "text": "-invasive"
+    },
+    {
+      "start": 225.78,
+      "end": 226.36,
+      "text": "precursors"
+    },
+    {
+      "start": 226.36,
+      "end": 226.74,
+      "text": "lesions."
+    },
+    {
+      "start": 227.1,
+      "end": 227.26,
+      "text": "You"
+    },
+    {
+      "start": 227.26,
+      "end": 227.4,
+      "text": "can"
+    },
+    {
+      "start": 227.4,
+      "end": 227.56,
+      "text": "see"
+    },
+    {
+      "start": 227.56,
+      "end": 227.72,
+      "text": "they"
+    },
+    {
+      "start": 227.72,
+      "end": 227.96,
+      "text": "all"
+    },
+    {
+      "start": 227.96,
+      "end": 228.14,
+      "text": "fall"
+    },
+    {
+      "start": 228.14,
+      "end": 228.28,
+      "text": "in"
+    },
+    {
+      "start": 228.28,
+      "end": 228.42,
+      "text": "this"
+    },
+    {
+      "start": 228.42,
+      "end": 228.62,
+      "text": "range"
+    },
+    {
+      "start": 228.62,
+      "end": 228.8,
+      "text": "of"
+    },
+    {
+      "start": 228.8,
+      "end": 229.2,
+      "text": "18"
+    },
+    {
+      "start": 229.2,
+      "end": 229.4,
+      "text": "to"
+    },
+    {
+      "start": 229.4,
+      "end": 229.88,
+      "text": "28"
+    },
+    {
+      "start": 229.88,
+      "end": 230.38,
+      "text": "nanograms"
+    },
+    {
+      "start": 230.38,
+      "end": 230.7,
+      "text": "per"
+    },
+    {
+      "start": 230.7,
+      "end": 231.02,
+      "text": "ml."
+    },
+    {
+      "start": 231.3,
+      "end": 231.58,
+      "text": "That's"
+    },
+    {
+      "start": 231.58,
+      "end": 231.78,
+      "text": "well"
+    },
+    {
+      "start": 231.78,
+      "end": 232.06,
+      "text": "above"
+    },
+    {
+      "start": 232.06,
+      "end": 232.24,
+      "text": "the"
+    },
+    {
+      "start": 232.24,
+      "end": 232.44,
+      "text": "10"
+    },
+    {
+      "start": 232.44,
+      "end": 232.78,
+      "text": "nanogram"
+    },
+    {
+      "start": 232.78,
+      "end": 233.0,
+      "text": "per"
+    },
+    {
+      "start": 233.0,
+      "end": 233.32,
+      "text": "ml"
+    },
+    {
+      "start": 233.32,
+      "end": 233.64,
+      "text": "cutoff."
+    },
+    {
+      "start": 234.06,
+      "end": 234.3,
+      "text": "All"
+    },
+    {
+      "start": 234.3,
+      "end": 234.46,
+      "text": "these"
+    },
+    {
+      "start": 234.46,
+      "end": 234.58,
+      "text": "would"
+    },
+    {
+      "start": 234.58,
+      "end": 234.72,
+      "text": "be"
+    },
+    {
+      "start": 234.72,
+      "end": 234.98,
+      "text": "found"
+    },
+    {
+      "start": 234.98,
+      "end": 235.5,
+      "text": "positive"
+    },
+    {
+      "start": 235.5,
+      "end": 235.74,
+      "text": "by"
+    },
+    {
+      "start": 235.74,
+      "end": 235.96,
+      "text": "my"
+    },
+    {
+      "start": 235.96,
+      "end": 236.32,
+      "text": "sensor,"
+    },
+    {
+      "start": 236.6,
+      "end": 236.86,
+      "text": "meaning"
+    },
+    {
+      "start": 236.86,
+      "end": 237.08,
+      "text": "that"
+    },
+    {
+      "start": 237.08,
+      "end": 237.2,
+      "text": "it"
+    },
+    {
+      "start": 237.2,
+      "end": 237.48,
+      "text": "had"
+    },
+    {
+      "start": 237.48,
+      "end": 237.82,
+      "text": "100"
+    },
+    {
+      "start": 237.82,
+      "end": 238.16,
+      "text": "%"
+    },
+    {
+      "start": 238.16,
+      "end": 238.86,
+      "text": "sensitivity"
+    },
+    {
+      "start": 238.86,
+      "end": 239.24,
+      "text": "towards"
+    },
+    {
+      "start": 239.24,
+      "end": 240.0,
+      "text": "pancreatic"
+    },
+    {
+      "start": 240.0,
+      "end": 240.32,
+      "text": "cancer."
+    },
+    {
+      "start": 241.04,
+      "end": 241.2,
+      "text": "Then"
+    },
+    {
+      "start": 241.2,
+      "end": 241.34,
+      "text": "we"
+    },
+    {
+      "start": 241.34,
+      "end": 241.54,
+      "text": "had"
+    },
+    {
+      "start": 241.54,
+      "end": 241.88,
+      "text": "patients"
+    },
+    {
+      "start": 241.88,
+      "end": 242.1,
+      "text": "who"
+    },
+    {
+      "start": 242.1,
+      "end": 242.22,
+      "text": "did"
+    },
+    {
+      "start": 242.22,
+      "end": 242.38,
+      "text": "not"
+    },
+    {
+      "start": 242.38,
+      "end": 242.58,
+      "text": "have"
+    },
+    {
+      "start": 242.58,
+      "end": 243.04,
+      "text": "pancreatic"
+    },
+    {
+      "start": 243.04,
+      "end": 243.28,
+      "text": "cancer,"
+    },
+    {
+      "start": 243.44,
+      "end": 243.54,
+      "text": "they're"
+    },
+    {
+      "start": 243.54,
+      "end": 243.76,
+      "text": "either"
+    },
+    {
+      "start": 243.76,
+      "end": 244.22,
+      "text": "perfectly"
+    },
+    {
+      "start": 244.22,
+      "end": 244.52,
+      "text": "healthy"
+    },
+    {
+      "start": 244.52,
+      "end": 244.76,
+      "text": "and"
+    },
+    {
+      "start": 244.76,
+      "end": 245.02,
+      "text": "skipping"
+    },
+    {
+      "start": 245.02,
+      "end": 245.46,
+      "text": "around,"
+    },
+    {
+      "start": 245.86,
+      "end": 246.18,
+      "text": "or"
+    },
+    {
+      "start": 246.18,
+      "end": 246.58,
+      "text": "they"
+    },
+    {
+      "start": 246.58,
+      "end": 246.92,
+      "text": "had"
+    },
+    {
+      "start": 246.92,
+      "end": 247.32,
+      "text": "cryo"
+    },
+    {
+      "start": 247.32,
+      "end": 247.36,
+      "text": "-"
+    },
+    {
+      "start": 247.36,
+      "end": 248.14,
+      "text": "pancreatitis,"
+    },
+    {
+      "start": 248.32,
+      "end": 248.5,
+      "text": "meaning"
+    },
+    {
+      "start": 248.5,
+      "end": 248.76,
+      "text": "an"
+    },
+    {
+      "start": 248.76,
+      "end": 249.2,
+      "text": "inflammation"
+    },
+    {
+      "start": 249.2,
+      "end": 249.4,
+      "text": "of"
+    },
+    {
+      "start": 249.4,
+      "end": 249.5,
+      "text": "the"
+    },
+    {
+      "start": 249.5,
+      "end": 249.92,
+      "text": "pancreas,"
+    },
+    {
+      "start": 250.28,
+      "end": 250.36,
+      "text": "the"
+    },
+    {
+      "start": 250.36,
+      "end": 250.58,
+      "text": "disease"
+    },
+    {
+      "start": 250.58,
+      "end": 250.82,
+      "text": "most"
+    },
+    {
+      "start": 250.82,
+      "end": 251.16,
+      "text": "often"
+    },
+    {
+      "start": 251.16,
+      "end": 251.56,
+      "text": "mistaken"
+    },
+    {
+      "start": 251.56,
+      "end": 251.92,
+      "text": "in"
+    },
+    {
+      "start": 251.92,
+      "end": 252.38,
+      "text": "diagnosis"
+    },
+    {
+      "start": 252.38,
+      "end": 252.68,
+      "text": "of"
+    },
+    {
+      "start": 252.68,
+      "end": 253.28,
+      "text": "pancreatic"
+    },
+    {
+      "start": 253.28,
+      "end": 253.68,
+      "text": "cancer."
+    },
+    {
+      "start": 254.1,
+      "end": 254.4,
+      "text": "All"
+    },
+    {
+      "start": 254.4,
+      "end": 254.58,
+      "text": "these"
+    },
+    {
+      "start": 254.58,
+      "end": 254.74,
+      "text": "you"
+    },
+    {
+      "start": 254.74,
+      "end": 254.84,
+      "text": "can"
+    },
+    {
+      "start": 254.84,
+      "end": 255.0,
+      "text": "see"
+    },
+    {
+      "start": 255.0,
+      "end": 255.1,
+      "text": "are"
+    },
+    {
+      "start": 255.1,
+      "end": 255.42,
+      "text": "below"
+    },
+    {
+      "start": 255.42,
+      "end": 255.7,
+      "text": "10"
+    },
+    {
+      "start": 255.7,
+      "end": 256.22,
+      "text": "neurograms"
+    },
+    {
+      "start": 256.22,
+      "end": 256.34,
+      "text": "for"
+    },
+    {
+      "start": 256.34,
+      "end": 256.64,
+      "text": "ML,"
+    },
+    {
+      "start": 257.0,
+      "end": 257.22,
+      "text": "meaning"
+    },
+    {
+      "start": 257.22,
+      "end": 257.38,
+      "text": "that"
+    },
+    {
+      "start": 257.38,
+      "end": 257.52,
+      "text": "they"
+    },
+    {
+      "start": 257.52,
+      "end": 257.62,
+      "text": "would"
+    },
+    {
+      "start": 257.62,
+      "end": 257.78,
+      "text": "all"
+    },
+    {
+      "start": 257.78,
+      "end": 257.92,
+      "text": "be"
+    },
+    {
+      "start": 257.92,
+      "end": 258.12,
+      "text": "found"
+    },
+    {
+      "start": 258.12,
+      "end": 258.56,
+      "text": "negative"
+    },
+    {
+      "start": 258.56,
+      "end": 258.76,
+      "text": "by"
+    },
+    {
+      "start": 258.76,
+      "end": 258.88,
+      "text": "my"
+    },
+    {
+      "start": 258.88,
+      "end": 259.12,
+      "text": "sensor,"
+    },
+    {
+      "start": 259.36,
+      "end": 259.5,
+      "text": "meaning"
+    },
+    {
+      "start": 259.5,
+      "end": 259.72,
+      "text": "that"
+    },
+    {
+      "start": 259.72,
+      "end": 259.98,
+      "text": "had"
+    },
+    {
+      "start": 259.98,
+      "end": 260.3,
+      "text": "100"
+    },
+    {
+      "start": 260.3,
+      "end": 260.62,
+      "text": "%"
+    },
+    {
+      "start": 260.62,
+      "end": 261.0,
+      "text": "fetal"
+    },
+    {
+      "start": 261.0,
+      "end": 261.52,
+      "text": "activity"
+    },
+    {
+      "start": 261.52,
+      "end": 261.82,
+      "text": "towards"
+    },
+    {
+      "start": 261.82,
+      "end": 262.44,
+      "text": "pancreatic"
+    },
+    {
+      "start": 262.44,
+      "end": 262.72,
+      "text": "cancer,"
+    },
+    {
+      "start": 262.92,
+      "end": 263.16,
+      "text": "so"
+    },
+    {
+      "start": 263.16,
+      "end": 263.26,
+      "text": "it"
+    },
+    {
+      "start": 263.26,
+      "end": 263.36,
+      "text": "was"
+    },
+    {
+      "start": 263.36,
+      "end": 263.58,
+      "text": "giving"
+    },
+    {
+      "start": 263.58,
+      "end": 263.9,
+      "text": "near"
+    },
+    {
+      "start": 263.9,
+      "end": 264.32,
+      "text": "-perfect"
+    },
+    {
+      "start": 264.32,
+      "end": 264.94,
+      "text": "diagnosis"
+    },
+    {
+      "start": 264.94,
+      "end": 265.22,
+      "text": "of"
+    },
+    {
+      "start": 265.22,
+      "end": 265.76,
+      "text": "pancreatic"
+    },
+    {
+      "start": 265.76,
+      "end": 266.1,
+      "text": "cancer,"
+    },
+    {
+      "start": 266.3,
+      "end": 266.56,
+      "text": "thus"
+    },
+    {
+      "start": 266.56,
+      "end": 267.42,
+      "text": "revolutionizing"
+    },
+    {
+      "start": 267.42,
+      "end": 267.64,
+      "text": "how"
+    },
+    {
+      "start": 267.64,
+      "end": 267.76,
+      "text": "we"
+    },
+    {
+      "start": 267.76,
+      "end": 267.94,
+      "text": "look"
+    },
+    {
+      "start": 267.94,
+      "end": 268.12,
+      "text": "at"
+    },
+    {
+      "start": 268.12,
+      "end": 268.44,
+      "text": "cancer"
+    },
+    {
+      "start": 268.44,
+      "end": 269.08,
+      "text": "diagnosis."
+    },
+    {
+      "start": 278.55,
+      "end": 278.55,
+      "text": "So"
+    },
+    {
+      "start": 278.55,
+      "end": 279.31,
+      "text": "then"
+    },
+    {
+      "start": 279.31,
+      "end": 279.45,
+      "text": "what"
+    },
+    {
+      "start": 279.45,
+      "end": 279.61,
+      "text": "we"
+    },
+    {
+      "start": 279.61,
+      "end": 279.97,
+      "text": "had,"
+    },
+    {
+      "start": 280.35,
+      "end": 280.65,
+      "text": "we"
+    },
+    {
+      "start": 280.65,
+      "end": 280.79,
+      "text": "were"
+    },
+    {
+      "start": 280.79,
+      "end": 281.19,
+      "text": "looking"
+    },
+    {
+      "start": 281.19,
+      "end": 281.47,
+      "text": "at"
+    },
+    {
+      "start": 281.47,
+      "end": 281.81,
+      "text": "another"
+    },
+    {
+      "start": 281.81,
+      "end": 282.45,
+      "text": "application"
+    },
+    {
+      "start": 282.45,
+      "end": 282.81,
+      "text": "of"
+    },
+    {
+      "start": 282.81,
+      "end": 283.01,
+      "text": "the"
+    },
+    {
+      "start": 283.01,
+      "end": 283.37,
+      "text": "sensor."
+    },
+    {
+      "start": 284.01,
+      "end": 284.21,
+      "text": "We"
+    },
+    {
+      "start": 284.21,
+      "end": 284.43,
+      "text": "wanted"
+    },
+    {
+      "start": 284.43,
+      "end": 284.61,
+      "text": "to"
+    },
+    {
+      "start": 284.61,
+      "end": 284.75,
+      "text": "see"
+    },
+    {
+      "start": 284.75,
+      "end": 284.87,
+      "text": "if"
+    },
+    {
+      "start": 284.87,
+      "end": 284.97,
+      "text": "it"
+    },
+    {
+      "start": 284.97,
+      "end": 285.09,
+      "text": "could"
+    },
+    {
+      "start": 285.09,
+      "end": 285.51,
+      "text": "effectively"
+    },
+    {
+      "start": 285.51,
+      "end": 285.87,
+      "text": "look"
+    },
+    {
+      "start": 285.87,
+      "end": 286.19,
+      "text": "at"
+    },
+    {
+      "start": 286.19,
+      "end": 286.75,
+      "text": "how"
+    },
+    {
+      "start": 286.75,
+      "end": 287.09,
+      "text": "well"
+    },
+    {
+      "start": 287.09,
+      "end": 287.41,
+      "text": "a"
+    },
+    {
+      "start": 287.41,
+      "end": 287.83,
+      "text": "treatment"
+    },
+    {
+      "start": 287.83,
+      "end": 288.33,
+      "text": "was"
+    },
+    {
+      "start": 288.33,
+      "end": 288.79,
+      "text": "doing"
+    },
+    {
+      "start": 288.79,
+      "end": 289.05,
+      "text": "on"
+    },
+    {
+      "start": 289.05,
+      "end": 289.15,
+      "text": "a"
+    },
+    {
+      "start": 289.15,
+      "end": 289.49,
+      "text": "patient."
+    },
+    {
+      "start": 289.93,
+      "end": 290.07,
+      "text": "What"
+    },
+    {
+      "start": 290.07,
+      "end": 290.19,
+      "text": "we"
+    },
+    {
+      "start": 290.19,
+      "end": 290.43,
+      "text": "had"
+    },
+    {
+      "start": 290.43,
+      "end": 290.69,
+      "text": "is"
+    },
+    {
+      "start": 290.69,
+      "end": 291.15,
+      "text": "five"
+    },
+    {
+      "start": 291.15,
+      "end": 291.95,
+      "text": "chemotherapeutic"
+    },
+    {
+      "start": 291.95,
+      "end": 292.21,
+      "text": "drugs"
+    },
+    {
+      "start": 292.21,
+      "end": 292.39,
+      "text": "were"
+    },
+    {
+      "start": 292.39,
+      "end": 292.57,
+      "text": "given"
+    },
+    {
+      "start": 292.57,
+      "end": 292.75,
+      "text": "to"
+    },
+    {
+      "start": 292.75,
+      "end": 293.09,
+      "text": "patients"
+    },
+    {
+      "start": 293.09,
+      "end": 293.35,
+      "text": "over"
+    },
+    {
+      "start": 293.35,
+      "end": 293.65,
+      "text": "five"
+    },
+    {
+      "start": 293.65,
+      "end": 294.01,
+      "text": "weeks."
+    },
+    {
+      "start": 294.39,
+      "end": 294.45,
+      "text": "And"
+    },
+    {
+      "start": 294.45,
+      "end": 294.55,
+      "text": "you"
+    },
+    {
+      "start": 294.55,
+      "end": 294.67,
+      "text": "can"
+    },
+    {
+      "start": 294.67,
+      "end": 294.81,
+      "text": "see"
+    },
+    {
+      "start": 294.81,
+      "end": 294.97,
+      "text": "for"
+    },
+    {
+      "start": 294.97,
+      "end": 295.23,
+      "text": "each"
+    },
+    {
+      "start": 295.23,
+      "end": 295.37,
+      "text": "of"
+    },
+    {
+      "start": 295.37,
+      "end": 295.49,
+      "text": "the"
+    },
+    {
+      "start": 295.49,
+      "end": 295.71,
+      "text": "five"
+    },
+    {
+      "start": 295.71,
+      "end": 296.45,
+      "text": "chemotherapeutic"
+    },
+    {
+      "start": 296.45,
+      "end": 296.73,
+      "text": "drugs,"
+    },
+    {
+      "start": 296.77,
+      "end": 296.91,
+      "text": "there"
+    },
+    {
+      "start": 296.91,
+      "end": 296.97,
+      "text": "were"
+    },
+    {
+      "start": 296.97,
+      "end": 297.33,
+      "text": "distinctive"
+    },
+    {
+      "start": 297.33,
+      "end": 297.71,
+      "text": "drops."
+    },
+    {
+      "start": 297.73,
+      "end": 297.93,
+      "text": "So"
+    },
+    {
+      "start": 297.93,
+      "end": 298.09,
+      "text": "it"
+    },
+    {
+      "start": 298.09,
+      "end": 298.23,
+      "text": "could"
+    },
+    {
+      "start": 298.23,
+      "end": 298.63,
+      "text": "reliably"
+    },
+    {
+      "start": 298.63,
+      "end": 299.11,
+      "text": "monitor"
+    },
+    {
+      "start": 299.11,
+      "end": 299.61,
+      "text": "how"
+    },
+    {
+      "start": 299.61,
+      "end": 299.95,
+      "text": "effective"
+    },
+    {
+      "start": 299.95,
+      "end": 300.13,
+      "text": "a"
+    },
+    {
+      "start": 300.13,
+      "end": 300.39,
+      "text": "cancer"
+    },
+    {
+      "start": 300.39,
+      "end": 300.77,
+      "text": "treatment"
+    },
+    {
+      "start": 300.77,
+      "end": 301.19,
+      "text": "was."
+    },
+    {
+      "start": 301.19,
+      "end": 302.11,
+      "text": "and"
+    },
+    {
+      "start": 302.11,
+      "end": 302.27,
+      "text": "so"
+    },
+    {
+      "start": 302.27,
+      "end": 302.99,
+      "text": "what"
+    },
+    {
+      "start": 302.99,
+      "end": 303.43,
+      "text": "happens"
+    },
+    {
+      "start": 303.43,
+      "end": 303.79,
+      "text": "is"
+    },
+    {
+      "start": 303.79,
+      "end": 304.05,
+      "text": "this"
+    },
+    {
+      "start": 304.05,
+      "end": 304.45,
+      "text": "sensor"
+    },
+    {
+      "start": 304.45,
+      "end": 304.71,
+      "text": "it's"
+    },
+    {
+      "start": 304.71,
+      "end": 304.91,
+      "text": "really"
+    },
+    {
+      "start": 304.91,
+      "end": 305.77,
+      "text": "revolutionizing"
+    },
+    {
+      "start": 305.77,
+      "end": 305.97,
+      "text": "how"
+    },
+    {
+      "start": 305.97,
+      "end": 306.09,
+      "text": "we"
+    },
+    {
+      "start": 306.09,
+      "end": 306.23,
+      "text": "look"
+    },
+    {
+      "start": 306.23,
+      "end": 306.37,
+      "text": "at"
+    },
+    {
+      "start": 306.37,
+      "end": 306.69,
+      "text": "cancer"
+    },
+    {
+      "start": 306.69,
+      "end": 307.11,
+      "text": "treatment"
+    },
+    {
+      "start": 307.11,
+      "end": 307.43,
+      "text": "and"
+    },
+    {
+      "start": 307.43,
+      "end": 307.95,
+      "text": "diagnosis"
+    },
+    {
+      "start": 307.95,
+      "end": 308.77,
+      "text": "because"
+    },
+    {
+      "start": 308.77,
+      "end": 309.19,
+      "text": "compared"
+    },
+    {
+      "start": 309.19,
+      "end": 309.41,
+      "text": "to"
+    },
+    {
+      "start": 309.41,
+      "end": 309.55,
+      "text": "the"
+    },
+    {
+      "start": 309.55,
+      "end": 309.83,
+      "text": "current"
+    },
+    {
+      "start": 309.83,
+      "end": 310.13,
+      "text": "gold"
+    },
+    {
+      "start": 310.13,
+      "end": 310.51,
+      "text": "standard"
+    },
+    {
+      "start": 310.51,
+      "end": 310.73,
+      "text": "of"
+    },
+    {
+      "start": 310.73,
+      "end": 311.11,
+      "text": "protein"
+    },
+    {
+      "start": 311.11,
+      "end": 311.57,
+      "text": "detection"
+    },
+    {
+      "start": 311.57,
+      "end": 311.91,
+      "text": "and"
+    },
+    {
+      "start": 311.91,
+      "end": 312.39,
+      "text": "cancer"
+    },
+    {
+      "start": 312.39,
+      "end": 312.97,
+      "text": "it's"
+    },
+    {
+      "start": 312.97,
+      "end": 313.03,
+      "text": "a"
+    },
+    {
+      "start": 313.03,
+      "end": 313.65,
+      "text": "168"
+    },
+    {
+      "start": 313.65,
+      "end": 314.11,
+      "text": "times"
+    },
+    {
+      "start": 314.11,
+      "end": 314.69,
+      "text": "faster"
+    },
+    {
+      "start": 314.69,
+      "end": 315.19,
+      "text": "over"
+    },
+    {
+      "start": 315.19,
+      "end": 315.77,
+      "text": "26"
+    },
+    {
+      "start": 315.77,
+      "end": 316.27,
+      "text": ",000"
+    },
+    {
+      "start": 316.27,
+      "end": 316.61,
+      "text": "times"
+    },
+    {
+      "start": 316.61,
+      "end": 316.81,
+      "text": "less"
+    },
+    {
+      "start": 316.81,
+      "end": 317.19,
+      "text": "expensive"
+    },
+    {
+      "start": 317.19,
+      "end": 317.43,
+      "text": "at"
+    },
+    {
+      "start": 317.43,
+      "end": 317.73,
+      "text": "three"
+    },
+    {
+      "start": 317.73,
+      "end": 318.11,
+      "text": "cents"
+    },
+    {
+      "start": 318.11,
+      "end": 318.59,
+      "text": "and"
+    },
+    {
+      "start": 318.59,
+      "end": 318.81,
+      "text": "over"
+    },
+    {
+      "start": 318.81,
+      "end": 319.11,
+      "text": "400"
+    },
+    {
+      "start": 319.11,
+      "end": 319.53,
+      "text": "times"
+    },
+    {
+      "start": 319.53,
+      "end": 319.73,
+      "text": "more"
+    },
+    {
+      "start": 319.73,
+      "end": 320.27,
+      "text": "sensitive"
+    },
+    {
+      "start": 320.27,
+      "end": 321.07,
+      "text": "and"
+    },
+    {
+      "start": 321.07,
+      "end": 321.55,
+      "text": "also"
+    },
+    {
+      "start": 321.55,
+      "end": 321.77,
+      "text": "it"
+    },
+    {
+      "start": 321.77,
+      "end": 321.89,
+      "text": "has"
+    },
+    {
+      "start": 321.89,
+      "end": 322.31,
+      "text": "limitless"
+    },
+    {
+      "start": 322.31,
+      "end": 323.11,
+      "text": "applications"
+    },
+    {
+      "start": 323.11,
+      "end": 323.33,
+      "text": "you"
+    },
+    {
+      "start": 323.33,
+      "end": 323.59,
+      "text": "switch"
+    },
+    {
+      "start": 323.59,
+      "end": 323.77,
+      "text": "out"
+    },
+    {
+      "start": 323.77,
+      "end": 323.91,
+      "text": "the"
+    },
+    {
+      "start": 323.91,
+      "end": 324.33,
+      "text": "antibody"
+    },
+    {
+      "start": 324.33,
+      "end": 324.87,
+      "text": "and"
+    },
+    {
+      "start": 324.87,
+      "end": 324.95,
+      "text": "you"
+    },
+    {
+      "start": 324.95,
+      "end": 325.05,
+      "text": "can"
+    },
+    {
+      "start": 325.05,
+      "end": 325.39,
+      "text": "detect"
+    },
+    {
+      "start": 325.39,
+      "end": 325.55,
+      "text": "an"
+    },
+    {
+      "start": 325.55,
+      "end": 325.93,
+      "text": "entirely"
+    },
+    {
+      "start": 325.93,
+      "end": 326.31,
+      "text": "new"
+    },
+    {
+      "start": 326.31,
+      "end": 326.83,
+      "text": "protein"
+    },
+    {
+      "start": 326.83,
+      "end": 327.35,
+      "text": "meaning"
+    },
+    {
+      "start": 327.35,
+      "end": 327.49,
+      "text": "you"
+    },
+    {
+      "start": 327.49,
+      "end": 327.63,
+      "text": "can"
+    },
+    {
+      "start": 327.63,
+      "end": 327.75,
+      "text": "look"
+    },
+    {
+      "start": 327.75,
+      "end": 327.89,
+      "text": "at"
+    },
+    {
+      "start": 327.89,
+      "end": 328.15,
+      "text": "other"
+    },
+    {
+      "start": 328.15,
+      "end": 328.35,
+      "text": "forms"
+    },
+    {
+      "start": 328.35,
+      "end": 328.53,
+      "text": "of"
+    },
+    {
+      "start": 328.53,
+      "end": 329.03,
+      "text": "cancer"
+    },
+    {
+      "start": 329.03,
+      "end": 329.55,
+      "text": "but"
+    },
+    {
+      "start": 329.55,
+      "end": 330.01,
+      "text": "also"
+    },
+    {
+      "start": 330.01,
+      "end": 330.05,
+      "text": "So"
+    },
+    {
+      "start": 330.05,
+      "end": 330.29,
+      "text": "you"
+    },
+    {
+      "start": 330.29,
+      "end": 330.41,
+      "text": "can"
+    },
+    {
+      "start": 330.41,
+      "end": 330.57,
+      "text": "look"
+    },
+    {
+      "start": 330.57,
+      "end": 330.73,
+      "text": "at"
+    },
+    {
+      "start": 330.73,
+      "end": 331.03,
+      "text": "cancer"
+    },
+    {
+      "start": 331.03,
+      "end": 331.43,
+      "text": "treatments"
+    },
+    {
+      "start": 331.43,
+      "end": 331.97,
+      "text": "effectively,"
+    },
+    {
+      "start": 332.51,
+      "end": 332.51,
+      "text": "you"
+    },
+    {
+      "start": 332.51,
+      "end": 332.63,
+      "text": "could"
+    },
+    {
+      "start": 332.63,
+      "end": 332.77,
+      "text": "look"
+    },
+    {
+      "start": 332.77,
+      "end": 332.91,
+      "text": "at"
+    },
+    {
+      "start": 332.91,
+      "end": 333.25,
+      "text": "cancer"
+    },
+    {
+      "start": 333.25,
+      "end": 333.55,
+      "text": "drug"
+    },
+    {
+      "start": 333.55,
+      "end": 334.09,
+      "text": "resistance"
+    },
+    {
+      "start": 334.09,
+      "end": 334.65,
+      "text": "because"
+    },
+    {
+      "start": 334.65,
+      "end": 334.81,
+      "text": "these"
+    },
+    {
+      "start": 334.81,
+      "end": 334.95,
+      "text": "are"
+    },
+    {
+      "start": 334.95,
+      "end": 335.23,
+      "text": "caused"
+    },
+    {
+      "start": 335.23,
+      "end": 335.45,
+      "text": "by"
+    },
+    {
+      "start": 335.45,
+      "end": 335.85,
+      "text": "unique"
+    },
+    {
+      "start": 335.85,
+      "end": 336.37,
+      "text": "mutations"
+    },
+    {
+      "start": 336.37,
+      "end": 336.61,
+      "text": "in"
+    },
+    {
+      "start": 336.61,
+      "end": 336.73,
+      "text": "the"
+    },
+    {
+      "start": 336.73,
+      "end": 337.13,
+      "text": "DNA"
+    },
+    {
+      "start": 337.13,
+      "end": 337.65,
+      "text": "producing"
+    },
+    {
+      "start": 337.65,
+      "end": 337.87,
+      "text": "a"
+    },
+    {
+      "start": 337.87,
+      "end": 338.15,
+      "text": "unique"
+    },
+    {
+      "start": 338.15,
+      "end": 338.71,
+      "text": "protein"
+    },
+    {
+      "start": 338.71,
+      "end": 339.15,
+      "text": "which"
+    },
+    {
+      "start": 339.15,
+      "end": 339.25,
+      "text": "you"
+    },
+    {
+      "start": 339.25,
+      "end": 339.37,
+      "text": "can"
+    },
+    {
+      "start": 339.37,
+      "end": 339.57,
+      "text": "pick"
+    },
+    {
+      "start": 339.57,
+      "end": 339.71,
+      "text": "up"
+    },
+    {
+      "start": 339.71,
+      "end": 339.85,
+      "text": "with"
+    },
+    {
+      "start": 339.85,
+      "end": 340.03,
+      "text": "my"
+    },
+    {
+      "start": 340.03,
+      "end": 340.33,
+      "text": "sensor."
+    },
+    {
+      "start": 340.63,
+      "end": 340.91,
+      "text": "Also"
+    },
+    {
+      "start": 340.91,
+      "end": 341.09,
+      "text": "you"
+    },
+    {
+      "start": 341.09,
+      "end": 341.21,
+      "text": "can"
+    },
+    {
+      "start": 341.21,
+      "end": 341.37,
+      "text": "look"
+    },
+    {
+      "start": 341.37,
+      "end": 341.51,
+      "text": "at"
+    },
+    {
+      "start": 341.51,
+      "end": 341.63,
+      "text": "the"
+    },
+    {
+      "start": 341.63,
+      "end": 341.97,
+      "text": "effectiveness"
+    },
+    {
+      "start": 341.97,
+      "end": 342.33,
+      "text": "of"
+    },
+    {
+      "start": 342.33,
+      "end": 342.45,
+      "text": "a"
+    },
+    {
+      "start": 342.45,
+      "end": 342.73,
+      "text": "cancer"
+    },
+    {
+      "start": 342.73,
+      "end": 343.21,
+      "text": "treatment,"
+    },
+    {
+      "start": 343.45,
+      "end": 343.73,
+      "text": "meaning"
+    },
+    {
+      "start": 343.73,
+      "end": 343.87,
+      "text": "that"
+    },
+    {
+      "start": 343.87,
+      "end": 344.05,
+      "text": "we"
+    },
+    {
+      "start": 344.05,
+      "end": 344.15,
+      "text": "are"
+    },
+    {
+      "start": 344.15,
+      "end": 345.07,
+      "text": "revolutionizing"
+    },
+    {
+      "start": 345.07,
+      "end": 345.33,
+      "text": "how"
+    },
+    {
+      "start": 345.33,
+      "end": 345.51,
+      "text": "we"
+    },
+    {
+      "start": 345.51,
+      "end": 345.65,
+      "text": "look"
+    },
+    {
+      "start": 345.65,
+      "end": 345.81,
+      "text": "at"
+    },
+    {
+      "start": 345.81,
+      "end": 346.07,
+      "text": "cancer"
+    },
+    {
+      "start": 346.07,
+      "end": 346.47,
+      "text": "treatment,"
+    },
+    {
+      "start": 346.75,
+      "end": 347.37,
+      "text": "personalizing"
+    },
+    {
+      "start": 347.37,
+      "end": 347.55,
+      "text": "the"
+    },
+    {
+      "start": 347.55,
+      "end": 347.83,
+      "text": "treatment"
+    },
+    {
+      "start": 347.83,
+      "end": 348.35,
+      "text": "at"
+    },
+    {
+      "start": 348.35,
+      "end": 348.53,
+      "text": "a"
+    },
+    {
+      "start": 348.53,
+      "end": 348.99,
+      "text": "patient"
+    },
+    {
+      "start": 348.99,
+      "end": 349.37,
+      "text": "so"
+    },
+    {
+      "start": 349.37,
+      "end": 349.47,
+      "text": "you"
+    },
+    {
+      "start": 349.47,
+      "end": 349.61,
+      "text": "don't"
+    },
+    {
+      "start": 349.61,
+      "end": 349.85,
+      "text": "have"
+    },
+    {
+      "start": 349.85,
+      "end": 350.01,
+      "text": "that"
+    },
+    {
+      "start": 350.01,
+      "end": 350.45,
+      "text": "conventional"
+    },
+    {
+      "start": 350.45,
+      "end": 350.75,
+      "text": "guess"
+    },
+    {
+      "start": 350.75,
+      "end": 350.93,
+      "text": "and"
+    },
+    {
+      "start": 350.93,
+      "end": 351.19,
+      "text": "check"
+    },
+    {
+      "start": 351.19,
+      "end": 351.53,
+      "text": "method."
+    },
+    {
+      "start": 351.87,
+      "end": 352.19,
+      "text": "Also"
+    },
+    {
+      "start": 352.19,
+      "end": 352.39,
+      "text": "could"
+    },
+    {
+      "start": 352.39,
+      "end": 352.59,
+      "text": "look"
+    },
+    {
+      "start": 352.59,
+      "end": 352.73,
+      "text": "at"
+    },
+    {
+      "start": 352.73,
+      "end": 352.99,
+      "text": "other"
+    },
+    {
+      "start": 352.99,
+      "end": 353.21,
+      "text": "forms"
+    },
+    {
+      "start": 353.21,
+      "end": 353.37,
+      "text": "of"
+    },
+    {
+      "start": 353.37,
+      "end": 353.67,
+      "text": "disease"
+    },
+    {
+      "start": 353.67,
+      "end": 353.99,
+      "text": "such"
+    },
+    {
+      "start": 353.99,
+      "end": 354.17,
+      "text": "as"
+    },
+    {
+      "start": 354.17,
+      "end": 354.31,
+      "text": "in"
+    },
+    {
+      "start": 354.31,
+      "end": 354.51,
+      "text": "food"
+    },
+    {
+      "start": 354.51,
+      "end": 354.65,
+      "text": "and"
+    },
+    {
+      "start": 354.65,
+      "end": 354.89,
+      "text": "water"
+    },
+    {
+      "start": 354.89,
+      "end": 355.37,
+      "text": "safety,"
+    },
+    {
+      "start": 355.85,
+      "end": 355.95,
+      "text": "E."
+    },
+    {
+      "start": 356.05,
+      "end": 356.33,
+      "text": "coli,"
+    },
+    {
+      "start": 356.75,
+      "end": 357.15,
+      "text": "salmonella,"
+    },
+    {
+      "start": 357.43,
+      "end": 357.91,
+      "text": "rotavirus."
+    },
+    {
+      "start": 357.91,
+      "end": 358.29,
+      "text": "And"
+    },
+    {
+      "start": 358.29,
+      "end": 358.41,
+      "text": "then"
+    },
+    {
+      "start": 358.41,
+      "end": 358.79,
+      "text": "also,"
+    },
+    {
+      "start": 358.81,
+      "end": 359.15,
+      "text": "you"
+    },
+    {
+      "start": 359.15,
+      "end": 359.29,
+      "text": "could"
+    },
+    {
+      "start": 359.29,
+      "end": 359.49,
+      "text": "look"
+    },
+    {
+      "start": 359.49,
+      "end": 359.93,
+      "text": "at"
+    },
+    {
+      "start": 359.93,
+      "end": 361.17,
+      "text": "other"
+    },
+    {
+      "start": 361.17,
+      "end": 361.71,
+      "text": "blood"
+    },
+    {
+      "start": 361.71,
+      "end": 362.39,
+      "text": "pathogens"
+    },
+    {
+      "start": 362.39,
+      "end": 362.67,
+      "text": "such"
+    },
+    {
+      "start": 362.67,
+      "end": 362.89,
+      "text": "as"
+    },
+    {
+      "start": 362.89,
+      "end": 363.19,
+      "text": "AIDS,"
+    },
+    {
+      "start": 363.33,
+      "end": 363.91,
+      "text": "STDs,"
+    },
+    {
+      "start": 364.33,
+      "end": 364.51,
+      "text": "and"
+    },
+    {
+      "start": 364.51,
+      "end": 364.69,
+      "text": "all"
+    },
+    {
+      "start": 364.69,
+      "end": 364.99,
+      "text": "those."
+    },
+    {
+      "start": 365.21,
+      "end": 365.21,
+      "text": "And"
+    },
+    {
+      "start": 365.21,
+      "end": 365.45,
+      "text": "so"
+    },
+    {
+      "start": 365.45,
+      "end": 365.89,
+      "text": "it"
+    },
+    {
+      "start": 365.89,
+      "end": 366.01,
+      "text": "could"
+    },
+    {
+      "start": 366.01,
+      "end": 366.13,
+      "text": "look,"
+    },
+    {
+      "start": 366.43,
+      "end": 366.49,
+      "text": "it"
+    },
+    {
+      "start": 366.49,
+      "end": 366.85,
+      "text": "could"
+    },
+    {
+      "start": 366.85,
+      "end": 367.19,
+      "text": "operate"
+    },
+    {
+      "start": 367.19,
+      "end": 367.39,
+      "text": "in"
+    },
+    {
+      "start": 367.39,
+      "end": 367.67,
+      "text": "any"
+    },
+    {
+      "start": 367.67,
+      "end": 368.41,
+      "text": "setting"
+    },
+    {
+      "start": 368.41,
+      "end": 368.79,
+      "text": "such"
+    },
+    {
+      "start": 368.79,
+      "end": 369.05,
+      "text": "as"
+    },
+    {
+      "start": 369.05,
+      "end": 369.55,
+      "text": "regular"
+    },
+    {
+      "start": 369.55,
+      "end": 370.07,
+      "text": "checkup,"
+    },
+    {
+      "start": 370.25,
+      "end": 370.39,
+      "text": "but"
+    },
+    {
+      "start": 370.39,
+      "end": 370.67,
+      "text": "also"
+    },
+    {
+      "start": 370.67,
+      "end": 370.81,
+      "text": "in"
+    },
+    {
+      "start": 370.81,
+      "end": 371.23,
+      "text": "developing"
+    },
+    {
+      "start": 371.23,
+      "end": 371.81,
+      "text": "nations,"
+    },
+    {
+      "start": 372.25,
+      "end": 372.95,
+      "text": "revolutionizing,"
+    },
+    {
+      "start": 373.29,
+      "end": 373.43,
+      "text": "and"
+    },
+    {
+      "start": 373.43,
+      "end": 373.67,
+      "text": "possibly"
+    },
+    {
+      "start": 373.67,
+      "end": 374.07,
+      "text": "saving"
+    },
+    {
+      "start": 374.07,
+      "end": 374.59,
+      "text": "thousands"
+    },
+    {
+      "start": 374.59,
+      "end": 374.85,
+      "text": "of"
+    },
+    {
+      "start": 374.85,
+      "end": 375.13,
+      "text": "lives"
+    },
+    {
+      "start": 375.13,
+      "end": 375.31,
+      "text": "in"
+    },
+    {
+      "start": 375.31,
+      "end": 375.57,
+      "text": "cancer"
+    },
+    {
+      "start": 375.57,
+      "end": 376.05,
+      "text": "diagnosis,"
+    },
+    {
+      "start": 376.27,
+      "end": 376.55,
+      "text": "treatment,"
+    },
+    {
+      "start": 376.87,
+      "end": 377.09,
+      "text": "and"
+    },
+    {
+      "start": 377.09,
+      "end": 377.19,
+      "text": "the"
+    },
+    {
+      "start": 377.19,
+      "end": 377.59,
+      "text": "biomedical"
+    },
+    {
+      "start": 377.59,
+      "end": 378.13,
+      "text": "field."
+    }
+  ],
+  "sentences": [
+    {
+      "number": 1,
+      "first_word": 0,
+      "last_word": 8,
+      "start": 0.0,
+      "end": 2.7,
+      "text": "I'm here to talk about a really devastating disease."
+    },
+    {
+      "number": 2,
+      "first_word": 9,
+      "last_word": 17,
+      "start": 3.24,
+      "end": 7.22,
+      "text": "It's created a huge impact on basically everyone's lives."
+    },
+    {
+      "number": 3,
+      "first_word": 18,
+      "last_word": 32,
+      "start": 7.38,
+      "end": 11.96,
+      "text": "It's killed some of the most well -known celebrities, the most knowable Steve Jobs recently."
+    },
+    {
+      "number": 4,
+      "first_word": 33,
+      "last_word": 36,
+      "start": 12.86,
+      "end": 14.62,
+      "text": "It's called pancreatic cancer."
+    },
+    {
+      "number": 5,
+      "first_word": 37,
+      "last_word": 43,
+      "start": 15.38,
+      "end": 17.68,
+      "text": "And pancreatic cancer is a devastating disease."
+    },
+    {
+      "number": 6,
+      "first_word": 44,
+      "last_word": 58,
+      "start": 18.28,
+      "end": 23.2,
+      "text": "Only 5 .5 % of people who are initially diagnosed will survive after five years."
+    },
+    {
+      "number": 7,
+      "first_word": 59,
+      "last_word": 90,
+      "start": 24.0,
+      "end": 32.94,
+      "text": "And one of the main reasons due to this is that usually once it's diagnosed, the cancer is spread around the body when the patient has a very small chance of survival."
+    },
+    {
+      "number": 8,
+      "first_word": 91,
+      "last_word": 122,
+      "start": 33.74,
+      "end": 46.78,
+      "text": "And in order to prevent this late detection, we needed a method for early detection, meaning a simple, rapid, sensitive, versatile, and minimally invasive sensor for the early detection of pancreatic cancer."
+    },
+    {
+      "number": 9,
+      "first_word": 123,
+      "last_word": 146,
+      "start": 47.92,
+      "end": 55.58,
+      "text": "And so there are a variety of proteins that are found in the blood of patients who have pancreatic cancer that are elevated levels."
+    },
+    {
+      "number": 10,
+      "first_word": 147,
+      "last_word": 260,
+      "start": 55.58,
+      "end": 97.18,
+      "text": "I show society one called mesothelin mesothelin it's highly over -extressed by pancreatic cancer But not by healthy tissue, but in addition, it's highly over -extressed by these things We call it non -invasive precursor lesions meaning if you can detect this protein You can detect pancreatic cancer before it becomes invasive Possibly making the survival rate jump above 50 % rather than a measly 5 .5 % So, in order to detect these ultra -low concentrations of mesothelion in your blood, I employed these carbon nanotubes, atom -thick tubes of carbon, and they're really the superheroes of science and material science because they have these broad applications which lead to incidence of biosensors."
+    },
+    {
+      "number": 11,
+      "first_word": 261,
+      "last_word": 282,
+      "start": 97.46,
+      "end": 105.72,
+      "text": "In my case, I was looking at how the distance between neighboring carbon nanotubes highly impacts how electricity is transported along that."
+    },
+    {
+      "number": 12,
+      "first_word": 283,
+      "last_word": 291,
+      "start": 105.72,
+      "end": 109.28,
+      "text": "And so I am really fascinated by carbon nanotubes."
+    },
+    {
+      "number": 13,
+      "first_word": 292,
+      "last_word": 302,
+      "start": 109.48,
+      "end": 112.34,
+      "text": "I was reading this really interesting paper in my biology class."
+    },
+    {
+      "number": 14,
+      "first_word": 303,
+      "last_word": 325,
+      "start": 112.7,
+      "end": 120.48,
+      "text": "And all of a sudden, we were learning about these new things called antibodies, organic molecules that actually bind specifically to one protein."
+    },
+    {
+      "number": 15,
+      "first_word": 326,
+      "last_word": 340,
+      "start": 120.58,
+      "end": 123.94,
+      "text": "In my case, it would be to mesothelon, kind of like a lock and key."
+    },
+    {
+      "number": 16,
+      "first_word": 341,
+      "last_word": 385,
+      "start": 124.84,
+      "end": 137.18,
+      "text": "And so then I thought, in my biology class, I was just sitting there behind my desk looking at this little paper, I thought, what if I put this antibody in a network of carbon nanotubes just wildly on a whim and that hit me."
+    },
+    {
+      "number": 17,
+      "first_word": 386,
+      "last_word": 386,
+      "start": 137.66,
+      "end": 137.66,
+      "text": "Amazing."
+    },
+    {
+      "number": 18,
+      "first_word": 387,
+      "last_word": 391,
+      "start": 138.82,
+      "end": 140.22,
+      "text": "I was very, very happy."
+    },
+    {
+      "number": 19,
+      "first_word": 392,
+      "last_word": 412,
+      "start": 140.46,
+      "end": 145.76,
+      "text": "My biology teacher wasn't as happy when she found me reading a paper instead of writing an essay on biology class."
+    },
+    {
+      "number": 20,
+      "first_word": 413,
+      "last_word": 435,
+      "start": 146.66,
+      "end": 154.02,
+      "text": "So then, what I had to have then is a substrate that you can basically support this network of antibodies and carbon nanotubes."
+    },
+    {
+      "number": 21,
+      "first_word": 436,
+      "last_word": 459,
+      "start": 154.44,
+      "end": 161.48,
+      "text": "And I thought it had to be porous to take up this aqueous solution, but also it had to be inexpensive and readily available."
+    },
+    {
+      "number": 22,
+      "first_word": 460,
+      "last_word": 466,
+      "start": 162.06,
+      "end": 163.64,
+      "text": "Filter paper, it fulfills all of these."
+    },
+    {
+      "number": 23,
+      "first_word": 467,
+      "last_word": 491,
+      "start": 164.22,
+      "end": 171.02,
+      "text": "And basically all you have to do is create a uniform dispersion of these antibodies and carbon nanotubes that are just flowing around, chilling out."
+    },
+    {
+      "number": 24,
+      "first_word": 492,
+      "last_word": 506,
+      "start": 171.5,
+      "end": 175.56,
+      "text": "And then you basically just dip coat your sensor, making it really easy to produce."
+    },
+    {
+      "number": 25,
+      "first_word": 507,
+      "last_word": 531,
+      "start": 176.82,
+      "end": 184.36,
+      "text": "And so here's a visual depiction of the sensor being created and how you test it basically, it only requires a sixth of a drop."
+    },
+    {
+      "number": 26,
+      "first_word": 532,
+      "last_word": 550,
+      "start": 184.88,
+      "end": 190.16,
+      "text": "And you just put on and then you just measure the change in electrical potential, just an electric parameter."
+    },
+    {
+      "number": 27,
+      "first_word": 551,
+      "last_word": 596,
+      "start": 191.28,
+      "end": 204.9,
+      "text": "So then in order to detect pancreatic cancer from the detection of this protein, basically what you have to do is you have to establish what we call cut -off level, where anything above that level of mesothelion is considered positive, anything below we consider negative."
+    },
+    {
+      "number": 28,
+      "first_word": 597,
+      "last_word": 611,
+      "start": 205.7,
+      "end": 209.66,
+      "text": "And so usually it's 10 nanograms for ML for mesothelion, so that's why I chose."
+    },
+    {
+      "number": 29,
+      "first_word": 612,
+      "last_word": 633,
+      "start": 210.5,
+      "end": 216.62,
+      "text": "And so then I ran in vitro study just to make sure it was working pretty well and it worked spectacularly actually."
+    },
+    {
+      "number": 30,
+      "first_word": 634,
+      "last_word": 642,
+      "start": 217.56,
+      "end": 221.14,
+      "text": "And then we went into actually testing human samples."
+    },
+    {
+      "number": 31,
+      "first_word": 643,
+      "last_word": 657,
+      "start": 221.58,
+      "end": 226.74,
+      "text": "We had patients who had pancreatic cancer and then also the non -invasive precursors lesions."
+    },
+    {
+      "number": 32,
+      "first_word": 658,
+      "last_word": 673,
+      "start": 227.1,
+      "end": 231.02,
+      "text": "You can see they all fall in this range of 18 to 28 nanograms per ml."
+    },
+    {
+      "number": 33,
+      "first_word": 674,
+      "last_word": 682,
+      "start": 231.3,
+      "end": 233.64,
+      "text": "That's well above the 10 nanogram per ml cutoff."
+    },
+    {
+      "number": 34,
+      "first_word": 683,
+      "last_word": 701,
+      "start": 234.06,
+      "end": 240.32,
+      "text": "All these would be found positive by my sensor, meaning that it had 100 % sensitivity towards pancreatic cancer."
+    },
+    {
+      "number": 35,
+      "first_word": 702,
+      "last_word": 740,
+      "start": 241.04,
+      "end": 253.68,
+      "text": "Then we had patients who did not have pancreatic cancer, they're either perfectly healthy and skipping around, or they had cryo - pancreatitis, meaning an inflammation of the pancreas, the disease most often mistaken in diagnosis of pancreatic cancer."
+    },
+    {
+      "number": 36,
+      "first_word": 741,
+      "last_word": 790,
+      "start": 254.1,
+      "end": 269.08,
+      "text": "All these you can see are below 10 neurograms for ML, meaning that they would all be found negative by my sensor, meaning that had 100 % fetal activity towards pancreatic cancer, so it was giving near -perfect diagnosis of pancreatic cancer, thus revolutionizing how we look at cancer diagnosis."
+    },
+    {
+      "number": 37,
+      "first_word": 791,
+      "last_word": 804,
+      "start": 278.55,
+      "end": 283.37,
+      "text": "So then what we had, we were looking at another application of the sensor."
+    },
+    {
+      "number": 38,
+      "first_word": 805,
+      "last_word": 823,
+      "start": 284.01,
+      "end": 289.49,
+      "text": "We wanted to see if it could effectively look at how well a treatment was doing on a patient."
+    },
+    {
+      "number": 39,
+      "first_word": 824,
+      "last_word": 837,
+      "start": 289.93,
+      "end": 294.01,
+      "text": "What we had is five chemotherapeutic drugs were given to patients over five weeks."
+    },
+    {
+      "number": 40,
+      "first_word": 838,
+      "last_word": 852,
+      "start": 294.39,
+      "end": 297.71,
+      "text": "And you can see for each of the five chemotherapeutic drugs, there were distinctive drops."
+    },
+    {
+      "number": 41,
+      "first_word": 853,
+      "last_word": 863,
+      "start": 297.73,
+      "end": 301.19,
+      "text": "So it could reliably monitor how effective a cancer treatment was."
+    },
+    {
+      "number": 42,
+      "first_word": 864,
+      "last_word": 980,
+      "start": 301.19,
+      "end": 340.33,
+      "text": "and so what happens is this sensor it's really revolutionizing how we look at cancer treatment and diagnosis because compared to the current gold standard of protein detection and cancer it's a 168 times faster over 26 ,000 times less expensive at three cents and over 400 times more sensitive and also it has limitless applications you switch out the antibody and you can detect an entirely new protein meaning you can look at other forms of cancer but also So you can look at cancer treatments effectively, you could look at cancer drug resistance because these are caused by unique mutations in the DNA producing a unique protein which you can pick up with my sensor."
+    },
+    {
+      "number": 43,
+      "first_word": 981,
+      "last_word": 1018,
+      "start": 340.63,
+      "end": 351.53,
+      "text": "Also you can look at the effectiveness of a cancer treatment, meaning that we are revolutionizing how we look at cancer treatment, personalizing the treatment at a patient so you don't have that conventional guess and check method."
+    },
+    {
+      "number": 44,
+      "first_word": 1019,
+      "last_word": 1037,
+      "start": 351.87,
+      "end": 357.91,
+      "text": "Also could look at other forms of disease such as in food and water safety, E. coli, salmonella, rotavirus."
+    },
+    {
+      "number": 45,
+      "first_word": 1038,
+      "last_word": 1054,
+      "start": 357.91,
+      "end": 364.99,
+      "text": "And then also, you could look at other blood pathogens such as AIDS, STDs, and all those."
+    },
+    {
+      "number": 46,
+      "first_word": 1055,
+      "last_word": 1089,
+      "start": 365.21,
+      "end": 378.13,
+      "text": "And so it could look, it could operate in any setting such as regular checkup, but also in developing nations, revolutionizing, and possibly saving thousands of lives in cancer diagnosis, treatment, and the biomedical field."
+    }
+  ]
+}

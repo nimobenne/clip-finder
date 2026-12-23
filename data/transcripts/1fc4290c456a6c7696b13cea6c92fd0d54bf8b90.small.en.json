@@ -1,0 +1,6098 @@
+{
+  "version": 1,
+  "media_sha1": "1fc4290c456a6c7696b13cea6c92fd0d54bf8b90",
+  "video_id": "theatre",
+  "model": "small.en",
+  "language": "en",
+  "duration": 584.830875,
+  "credits": {
+    "title": "What is theatre capable of Simon Stone at TEDxSydney.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File:What_is_theatre_capable_of_Simon_Stone_at_TEDxSydney.webm",
+    "author": "TEDx Talks",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "TEDx Talks",
+    "changes": "Automatic English speech transcription."
+  },
+  "processing_seconds": 102.341,
+  "words": [
+    {
+      "start": 12.85,
+      "end": 13.29,
+      "text": "My"
+    },
+    {
+      "start": 13.29,
+      "end": 13.59,
+      "text": "name's"
+    },
+    {
+      "start": 13.59,
+      "end": 13.93,
+      "text": "Simon"
+    },
+    {
+      "start": 13.93,
+      "end": 14.33,
+      "text": "Stone,"
+    },
+    {
+      "start": 14.61,
+      "end": 14.67,
+      "text": "and"
+    },
+    {
+      "start": 14.67,
+      "end": 14.85,
+      "text": "this"
+    },
+    {
+      "start": 14.85,
+      "end": 15.01,
+      "text": "is"
+    },
+    {
+      "start": 15.01,
+      "end": 15.11,
+      "text": "a"
+    },
+    {
+      "start": 15.11,
+      "end": 15.33,
+      "text": "bare"
+    },
+    {
+      "start": 15.33,
+      "end": 16.01,
+      "text": "stage."
+    },
+    {
+      "start": 17.79,
+      "end": 18.19,
+      "text": "Theatre"
+    },
+    {
+      "start": 18.19,
+      "end": 18.61,
+      "text": "director"
+    },
+    {
+      "start": 18.61,
+      "end": 18.95,
+      "text": "Peter"
+    },
+    {
+      "start": 18.95,
+      "end": 19.23,
+      "text": "Brook"
+    },
+    {
+      "start": 19.23,
+      "end": 19.57,
+      "text": "opened"
+    },
+    {
+      "start": 19.57,
+      "end": 19.77,
+      "text": "his"
+    },
+    {
+      "start": 19.77,
+      "end": 20.15,
+      "text": "seminal"
+    },
+    {
+      "start": 20.15,
+      "end": 20.43,
+      "text": "book,"
+    },
+    {
+      "start": 20.65,
+      "end": 20.65,
+      "text": "The"
+    },
+    {
+      "start": 20.65,
+      "end": 20.93,
+      "text": "Empty"
+    },
+    {
+      "start": 20.93,
+      "end": 21.25,
+      "text": "Space,"
+    },
+    {
+      "start": 21.33,
+      "end": 21.49,
+      "text": "with"
+    },
+    {
+      "start": 21.49,
+      "end": 21.73,
+      "text": "this"
+    },
+    {
+      "start": 21.73,
+      "end": 22.21,
+      "text": "statement."
+    },
+    {
+      "start": 23.17,
+      "end": 23.17,
+      "text": "I"
+    },
+    {
+      "start": 23.17,
+      "end": 23.29,
+      "text": "can"
+    },
+    {
+      "start": 23.29,
+      "end": 23.49,
+      "text": "take"
+    },
+    {
+      "start": 23.49,
+      "end": 23.77,
+      "text": "any"
+    },
+    {
+      "start": 23.77,
+      "end": 24.09,
+      "text": "empty"
+    },
+    {
+      "start": 24.09,
+      "end": 24.45,
+      "text": "space"
+    },
+    {
+      "start": 24.45,
+      "end": 24.93,
+      "text": "and"
+    },
+    {
+      "start": 24.93,
+      "end": 25.15,
+      "text": "call"
+    },
+    {
+      "start": 25.15,
+      "end": 25.29,
+      "text": "it"
+    },
+    {
+      "start": 25.29,
+      "end": 25.37,
+      "text": "a"
+    },
+    {
+      "start": 25.37,
+      "end": 25.53,
+      "text": "bare"
+    },
+    {
+      "start": 25.53,
+      "end": 26.01,
+      "text": "stage."
+    },
+    {
+      "start": 26.85,
+      "end": 26.99,
+      "text": "A"
+    },
+    {
+      "start": 26.99,
+      "end": 27.17,
+      "text": "man"
+    },
+    {
+      "start": 27.17,
+      "end": 27.45,
+      "text": "walks"
+    },
+    {
+      "start": 27.45,
+      "end": 27.79,
+      "text": "across"
+    },
+    {
+      "start": 27.79,
+      "end": 28.07,
+      "text": "this"
+    },
+    {
+      "start": 28.07,
+      "end": 28.35,
+      "text": "empty"
+    },
+    {
+      "start": 28.35,
+      "end": 28.67,
+      "text": "space"
+    },
+    {
+      "start": 28.67,
+      "end": 28.89,
+      "text": "while"
+    },
+    {
+      "start": 28.89,
+      "end": 29.19,
+      "text": "someone"
+    },
+    {
+      "start": 29.19,
+      "end": 29.35,
+      "text": "else"
+    },
+    {
+      "start": 29.35,
+      "end": 29.51,
+      "text": "is"
+    },
+    {
+      "start": 29.51,
+      "end": 29.83,
+      "text": "watching"
+    },
+    {
+      "start": 29.83,
+      "end": 30.11,
+      "text": "him,"
+    },
+    {
+      "start": 30.17,
+      "end": 30.31,
+      "text": "and"
+    },
+    {
+      "start": 30.31,
+      "end": 30.49,
+      "text": "this"
+    },
+    {
+      "start": 30.49,
+      "end": 30.61,
+      "text": "is"
+    },
+    {
+      "start": 30.61,
+      "end": 30.79,
+      "text": "all"
+    },
+    {
+      "start": 30.79,
+      "end": 30.93,
+      "text": "that"
+    },
+    {
+      "start": 30.93,
+      "end": 31.07,
+      "text": "is"
+    },
+    {
+      "start": 31.07,
+      "end": 31.35,
+      "text": "needed"
+    },
+    {
+      "start": 31.35,
+      "end": 31.67,
+      "text": "for"
+    },
+    {
+      "start": 31.67,
+      "end": 31.79,
+      "text": "an"
+    },
+    {
+      "start": 31.79,
+      "end": 31.99,
+      "text": "act"
+    },
+    {
+      "start": 31.99,
+      "end": 32.17,
+      "text": "of"
+    },
+    {
+      "start": 32.17,
+      "end": 32.41,
+      "text": "theatre"
+    },
+    {
+      "start": 32.41,
+      "end": 32.75,
+      "text": "to"
+    },
+    {
+      "start": 32.75,
+      "end": 32.93,
+      "text": "be"
+    },
+    {
+      "start": 32.93,
+      "end": 33.47,
+      "text": "engaged."
+    },
+    {
+      "start": 45.55,
+      "end": 45.83,
+      "text": "There,"
+    },
+    {
+      "start": 46.15,
+      "end": 46.35,
+      "text": "you"
+    },
+    {
+      "start": 46.35,
+      "end": 46.49,
+      "text": "all"
+    },
+    {
+      "start": 46.49,
+      "end": 46.67,
+      "text": "just"
+    },
+    {
+      "start": 46.67,
+      "end": 47.01,
+      "text": "engaged"
+    },
+    {
+      "start": 47.01,
+      "end": 47.27,
+      "text": "in"
+    },
+    {
+      "start": 47.27,
+      "end": 47.33,
+      "text": "an"
+    },
+    {
+      "start": 47.33,
+      "end": 47.47,
+      "text": "act"
+    },
+    {
+      "start": 47.47,
+      "end": 47.63,
+      "text": "of"
+    },
+    {
+      "start": 47.63,
+      "end": 47.89,
+      "text": "theatre."
+    },
+    {
+      "start": 50.77,
+      "end": 51.17,
+      "text": "Emptiness"
+    },
+    {
+      "start": 51.17,
+      "end": 51.49,
+      "text": "is"
+    },
+    {
+      "start": 51.49,
+      "end": 51.63,
+      "text": "an"
+    },
+    {
+      "start": 51.63,
+      "end": 52.19,
+      "text": "unnatural"
+    },
+    {
+      "start": 52.19,
+      "end": 52.95,
+      "text": "but"
+    },
+    {
+      "start": 52.95,
+      "end": 53.49,
+      "text": "common"
+    },
+    {
+      "start": 53.49,
+      "end": 53.89,
+      "text": "state"
+    },
+    {
+      "start": 53.89,
+      "end": 54.15,
+      "text": "for"
+    },
+    {
+      "start": 54.15,
+      "end": 54.29,
+      "text": "a"
+    },
+    {
+      "start": 54.29,
+      "end": 54.59,
+      "text": "theatre."
+    },
+    {
+      "start": 54.59,
+      "end": 55.33,
+      "text": "before"
+    },
+    {
+      "start": 55.33,
+      "end": 55.51,
+      "text": "the"
+    },
+    {
+      "start": 55.51,
+      "end": 55.75,
+      "text": "theatre"
+    },
+    {
+      "start": 55.75,
+      "end": 55.99,
+      "text": "makers"
+    },
+    {
+      "start": 55.99,
+      "end": 56.27,
+      "text": "come"
+    },
+    {
+      "start": 56.27,
+      "end": 56.47,
+      "text": "to"
+    },
+    {
+      "start": 56.47,
+      "end": 56.89,
+      "text": "transform"
+    },
+    {
+      "start": 56.89,
+      "end": 57.07,
+      "text": "it"
+    },
+    {
+      "start": 57.07,
+      "end": 57.21,
+      "text": "with"
+    },
+    {
+      "start": 57.21,
+      "end": 57.67,
+      "text": "design,"
+    },
+    {
+      "start": 58.21,
+      "end": 58.47,
+      "text": "movement"
+    },
+    {
+      "start": 58.47,
+      "end": 58.99,
+      "text": "and"
+    },
+    {
+      "start": 58.99,
+      "end": 59.47,
+      "text": "language,"
+    },
+    {
+      "start": 59.87,
+      "end": 59.97,
+      "text": "the"
+    },
+    {
+      "start": 59.97,
+      "end": 60.37,
+      "text": "stage"
+    },
+    {
+      "start": 60.37,
+      "end": 60.77,
+      "text": "is"
+    },
+    {
+      "start": 60.77,
+      "end": 61.15,
+      "text": "bare."
+    },
+    {
+      "start": 61.91,
+      "end": 62.21,
+      "text": "Before"
+    },
+    {
+      "start": 62.21,
+      "end": 62.39,
+      "text": "an"
+    },
+    {
+      "start": 62.39,
+      "end": 62.73,
+      "text": "audience"
+    },
+    {
+      "start": 62.73,
+      "end": 63.25,
+      "text": "arrives"
+    },
+    {
+      "start": 63.25,
+      "end": 63.47,
+      "text": "in"
+    },
+    {
+      "start": 63.47,
+      "end": 63.59,
+      "text": "the"
+    },
+    {
+      "start": 63.59,
+      "end": 64.25,
+      "text": "auditorium,"
+    },
+    {
+      "start": 64.29,
+      "end": 64.47,
+      "text": "it's"
+    },
+    {
+      "start": 64.47,
+      "end": 64.61,
+      "text": "just"
+    },
+    {
+      "start": 64.61,
+      "end": 64.75,
+      "text": "an"
+    },
+    {
+      "start": 64.75,
+      "end": 65.01,
+      "text": "empty"
+    },
+    {
+      "start": 65.01,
+      "end": 65.23,
+      "text": "set"
+    },
+    {
+      "start": 65.23,
+      "end": 65.35,
+      "text": "of"
+    },
+    {
+      "start": 65.35,
+      "end": 65.67,
+      "text": "chairs"
+    },
+    {
+      "start": 65.67,
+      "end": 66.03,
+      "text": "waiting"
+    },
+    {
+      "start": 66.03,
+      "end": 66.23,
+      "text": "to"
+    },
+    {
+      "start": 66.23,
+      "end": 66.35,
+      "text": "be"
+    },
+    {
+      "start": 66.35,
+      "end": 66.61,
+      "text": "sat"
+    },
+    {
+      "start": 66.61,
+      "end": 67.01,
+      "text": "in."
+    },
+    {
+      "start": 67.59,
+      "end": 67.85,
+      "text": "These"
+    },
+    {
+      "start": 67.85,
+      "end": 68.09,
+      "text": "two"
+    },
+    {
+      "start": 68.09,
+      "end": 68.55,
+      "text": "spaces"
+    },
+    {
+      "start": 68.55,
+      "end": 69.07,
+      "text": "face"
+    },
+    {
+      "start": 69.07,
+      "end": 69.39,
+      "text": "each"
+    },
+    {
+      "start": 69.39,
+      "end": 69.63,
+      "text": "other"
+    },
+    {
+      "start": 69.63,
+      "end": 70.13,
+      "text": "without"
+    },
+    {
+      "start": 70.13,
+      "end": 70.67,
+      "text": "humans"
+    },
+    {
+      "start": 70.67,
+      "end": 70.97,
+      "text": "to"
+    },
+    {
+      "start": 70.97,
+      "end": 71.15,
+      "text": "make"
+    },
+    {
+      "start": 71.15,
+      "end": 71.47,
+      "text": "sense"
+    },
+    {
+      "start": 71.47,
+      "end": 71.63,
+      "text": "of"
+    },
+    {
+      "start": 71.63,
+      "end": 71.79,
+      "text": "them"
+    },
+    {
+      "start": 71.79,
+      "end": 72.03,
+      "text": "yet."
+    },
+    {
+      "start": 72.89,
+      "end": 73.13,
+      "text": "There's"
+    },
+    {
+      "start": 73.13,
+      "end": 73.27,
+      "text": "a"
+    },
+    {
+      "start": 73.27,
+      "end": 73.65,
+      "text": "sadness"
+    },
+    {
+      "start": 73.65,
+      "end": 74.13,
+      "text": "to"
+    },
+    {
+      "start": 74.13,
+      "end": 74.23,
+      "text": "an"
+    },
+    {
+      "start": 74.23,
+      "end": 74.51,
+      "text": "empty"
+    },
+    {
+      "start": 74.51,
+      "end": 74.85,
+      "text": "theatre,"
+    },
+    {
+      "start": 75.35,
+      "end": 75.47,
+      "text": "to"
+    },
+    {
+      "start": 75.47,
+      "end": 75.61,
+      "text": "its"
+    },
+    {
+      "start": 75.61,
+      "end": 75.81,
+      "text": "not"
+    },
+    {
+      "start": 75.81,
+      "end": 76.03,
+      "text": "yet"
+    },
+    {
+      "start": 76.03,
+      "end": 76.51,
+      "text": "being."
+    },
+    {
+      "start": 77.15,
+      "end": 77.35,
+      "text": "But"
+    },
+    {
+      "start": 77.35,
+      "end": 77.51,
+      "text": "there's"
+    },
+    {
+      "start": 77.51,
+      "end": 77.75,
+      "text": "also"
+    },
+    {
+      "start": 77.75,
+      "end": 77.91,
+      "text": "an"
+    },
+    {
+      "start": 77.91,
+      "end": 78.59,
+      "text": "exhilarating"
+    },
+    {
+      "start": 78.59,
+      "end": 78.79,
+      "text": "sense"
+    },
+    {
+      "start": 78.79,
+      "end": 78.99,
+      "text": "of"
+    },
+    {
+      "start": 78.99,
+      "end": 79.47,
+      "text": "potential,"
+    },
+    {
+      "start": 79.67,
+      "end": 79.81,
+      "text": "a"
+    },
+    {
+      "start": 79.81,
+      "end": 79.97,
+      "text": "sense"
+    },
+    {
+      "start": 79.97,
+      "end": 80.21,
+      "text": "that"
+    },
+    {
+      "start": 80.21,
+      "end": 80.61,
+      "text": "anything"
+    },
+    {
+      "start": 80.61,
+      "end": 80.87,
+      "text": "at"
+    },
+    {
+      "start": 80.87,
+      "end": 81.17,
+      "text": "all"
+    },
+    {
+      "start": 81.17,
+      "end": 81.45,
+      "text": "could"
+    },
+    {
+      "start": 81.45,
+      "end": 81.91,
+      "text": "unfold"
+    },
+    {
+      "start": 81.91,
+      "end": 82.19,
+      "text": "in"
+    },
+    {
+      "start": 82.19,
+      "end": 82.35,
+      "text": "this"
+    },
+    {
+      "start": 82.35,
+      "end": 82.69,
+      "text": "space."
+    },
+    {
+      "start": 83.37,
+      "end": 83.93,
+      "text": "and"
+    },
+    {
+      "start": 83.93,
+      "end": 84.41,
+      "text": "that's"
+    },
+    {
+      "start": 84.41,
+      "end": 84.51,
+      "text": "what"
+    },
+    {
+      "start": 84.51,
+      "end": 84.61,
+      "text": "I"
+    },
+    {
+      "start": 84.61,
+      "end": 84.71,
+      "text": "want"
+    },
+    {
+      "start": 84.71,
+      "end": 84.81,
+      "text": "to"
+    },
+    {
+      "start": 84.81,
+      "end": 84.99,
+      "text": "look"
+    },
+    {
+      "start": 84.99,
+      "end": 85.17,
+      "text": "at"
+    },
+    {
+      "start": 85.17,
+      "end": 85.57,
+      "text": "today."
+    },
+    {
+      "start": 86.27,
+      "end": 86.49,
+      "text": "The"
+    },
+    {
+      "start": 86.49,
+      "end": 86.83,
+      "text": "genesis"
+    },
+    {
+      "start": 86.83,
+      "end": 87.31,
+      "text": "of"
+    },
+    {
+      "start": 87.31,
+      "end": 87.41,
+      "text": "a"
+    },
+    {
+      "start": 87.41,
+      "end": 87.63,
+      "text": "moment"
+    },
+    {
+      "start": 87.63,
+      "end": 87.89,
+      "text": "of"
+    },
+    {
+      "start": 87.89,
+      "end": 88.13,
+      "text": "theatre,"
+    },
+    {
+      "start": 88.49,
+      "end": 88.69,
+      "text": "the"
+    },
+    {
+      "start": 88.69,
+      "end": 89.05,
+      "text": "first"
+    },
+    {
+      "start": 89.05,
+      "end": 89.61,
+      "text": "principles"
+    },
+    {
+      "start": 89.61,
+      "end": 89.99,
+      "text": "of"
+    },
+    {
+      "start": 89.99,
+      "end": 90.11,
+      "text": "the"
+    },
+    {
+      "start": 90.11,
+      "end": 90.35,
+      "text": "art"
+    },
+    {
+      "start": 90.35,
+      "end": 90.67,
+      "text": "form,"
+    },
+    {
+      "start": 90.91,
+      "end": 91.07,
+      "text": "what"
+    },
+    {
+      "start": 91.07,
+      "end": 91.63,
+      "text": "theatre"
+    },
+    {
+      "start": 91.63,
+      "end": 91.85,
+      "text": "is"
+    },
+    {
+      "start": 91.85,
+      "end": 92.19,
+      "text": "capable"
+    },
+    {
+      "start": 92.19,
+      "end": 92.87,
+      "text": "of."
+    },
+    {
+      "start": 93.81,
+      "end": 94.37,
+      "text": "So,"
+    },
+    {
+      "start": 94.99,
+      "end": 95.31,
+      "text": "you're"
+    },
+    {
+      "start": 95.31,
+      "end": 95.49,
+      "text": "all"
+    },
+    {
+      "start": 95.49,
+      "end": 95.81,
+      "text": "watching"
+    },
+    {
+      "start": 95.81,
+      "end": 95.97,
+      "text": "an"
+    },
+    {
+      "start": 95.97,
+      "end": 96.21,
+      "text": "empty"
+    },
+    {
+      "start": 96.21,
+      "end": 96.69,
+      "text": "stage."
+    },
+    {
+      "start": 97.69,
+      "end": 98.05,
+      "text": "This"
+    },
+    {
+      "start": 98.05,
+      "end": 98.25,
+      "text": "is"
+    },
+    {
+      "start": 98.25,
+      "end": 98.45,
+      "text": "what"
+    },
+    {
+      "start": 98.45,
+      "end": 98.81,
+      "text": "happens"
+    },
+    {
+      "start": 98.81,
+      "end": 99.13,
+      "text": "when"
+    },
+    {
+      "start": 99.13,
+      "end": 99.41,
+      "text": "someone"
+    },
+    {
+      "start": 99.41,
+      "end": 99.73,
+      "text": "walks"
+    },
+    {
+      "start": 99.73,
+      "end": 99.95,
+      "text": "onto"
+    },
+    {
+      "start": 99.95,
+      "end": 100.31,
+      "text": "it."
+    },
+    {
+      "start": 107.61,
+      "end": 107.93,
+      "text": "This"
+    },
+    {
+      "start": 107.93,
+      "end": 108.19,
+      "text": "is"
+    },
+    {
+      "start": 108.19,
+      "end": 108.37,
+      "text": "the"
+    },
+    {
+      "start": 108.37,
+      "end": 108.65,
+      "text": "actor"
+    },
+    {
+      "start": 108.65,
+      "end": 108.93,
+      "text": "up"
+    },
+    {
+      "start": 108.93,
+      "end": 109.33,
+      "text": "close."
+    },
+    {
+      "start": 112.95,
+      "end": 113.21,
+      "text": "This"
+    },
+    {
+      "start": 113.21,
+      "end": 113.33,
+      "text": "is"
+    },
+    {
+      "start": 113.33,
+      "end": 113.49,
+      "text": "him"
+    },
+    {
+      "start": 113.49,
+      "end": 113.77,
+      "text": "facing"
+    },
+    {
+      "start": 113.77,
+      "end": 114.03,
+      "text": "the"
+    },
+    {
+      "start": 114.03,
+      "end": 114.21,
+      "text": "back"
+    },
+    {
+      "start": 114.21,
+      "end": 114.59,
+      "text": "corner."
+    },
+    {
+      "start": 119.16,
+      "end": 119.54,
+      "text": "This"
+    },
+    {
+      "start": 119.54,
+      "end": 119.64,
+      "text": "is"
+    },
+    {
+      "start": 119.64,
+      "end": 119.82,
+      "text": "him"
+    },
+    {
+      "start": 119.82,
+      "end": 120.1,
+      "text": "lying"
+    },
+    {
+      "start": 120.1,
+      "end": 120.44,
+      "text": "face"
+    },
+    {
+      "start": 120.44,
+      "end": 120.74,
+      "text": "down"
+    },
+    {
+      "start": 120.74,
+      "end": 120.9,
+      "text": "in"
+    },
+    {
+      "start": 120.9,
+      "end": 121.0,
+      "text": "the"
+    },
+    {
+      "start": 121.0,
+      "end": 121.14,
+      "text": "middle"
+    },
+    {
+      "start": 121.14,
+      "end": 121.34,
+      "text": "of"
+    },
+    {
+      "start": 121.34,
+      "end": 121.44,
+      "text": "the"
+    },
+    {
+      "start": 121.44,
+      "end": 121.84,
+      "text": "stage."
+    },
+    {
+      "start": 128.16,
+      "end": 128.64,
+      "text": "This"
+    },
+    {
+      "start": 128.64,
+      "end": 128.84,
+      "text": "is"
+    },
+    {
+      "start": 128.84,
+      "end": 129.0,
+      "text": "him"
+    },
+    {
+      "start": 129.0,
+      "end": 129.62,
+      "text": "speaking,"
+    },
+    {
+      "start": 129.96,
+      "end": 130.04,
+      "text": "this"
+    },
+    {
+      "start": 130.04,
+      "end": 130.14,
+      "text": "is"
+    },
+    {
+      "start": 130.14,
+      "end": 130.3,
+      "text": "him"
+    },
+    {
+      "start": 130.3,
+      "end": 130.52,
+      "text": "telling"
+    },
+    {
+      "start": 130.52,
+      "end": 130.7,
+      "text": "us"
+    },
+    {
+      "start": 130.7,
+      "end": 130.84,
+      "text": "what"
+    },
+    {
+      "start": 130.84,
+      "end": 130.96,
+      "text": "he"
+    },
+    {
+      "start": 130.96,
+      "end": 131.08,
+      "text": "had"
+    },
+    {
+      "start": 131.08,
+      "end": 131.24,
+      "text": "for"
+    },
+    {
+      "start": 131.24,
+      "end": 131.7,
+      "text": "breakfast."
+    },
+    {
+      "start": 132.04,
+      "end": 132.36,
+      "text": "Two"
+    },
+    {
+      "start": 132.36,
+      "end": 132.72,
+      "text": "poached"
+    },
+    {
+      "start": 132.72,
+      "end": 132.96,
+      "text": "eggs"
+    },
+    {
+      "start": 132.96,
+      "end": 133.1,
+      "text": "and"
+    },
+    {
+      "start": 133.1,
+      "end": 133.24,
+      "text": "a"
+    },
+    {
+      "start": 133.24,
+      "end": 133.36,
+      "text": "slice"
+    },
+    {
+      "start": 133.36,
+      "end": 133.6,
+      "text": "of"
+    },
+    {
+      "start": 133.6,
+      "end": 133.98,
+      "text": "toast."
+    },
+    {
+      "start": 135.98,
+      "end": 136.16,
+      "text": "This"
+    },
+    {
+      "start": 136.16,
+      "end": 136.42,
+      "text": "is"
+    },
+    {
+      "start": 136.42,
+      "end": 136.66,
+      "text": "him"
+    },
+    {
+      "start": 136.66,
+      "end": 136.84,
+      "text": "telling"
+    },
+    {
+      "start": 136.84,
+      "end": 137.1,
+      "text": "us"
+    },
+    {
+      "start": 137.1,
+      "end": 137.24,
+      "text": "what"
+    },
+    {
+      "start": 137.24,
+      "end": 137.34,
+      "text": "he"
+    },
+    {
+      "start": 137.34,
+      "end": 137.48,
+      "text": "had"
+    },
+    {
+      "start": 137.48,
+      "end": 137.66,
+      "text": "for"
+    },
+    {
+      "start": 137.66,
+      "end": 137.98,
+      "text": "breakfast"
+    },
+    {
+      "start": 137.98,
+      "end": 138.18,
+      "text": "with"
+    },
+    {
+      "start": 138.18,
+      "end": 138.36,
+      "text": "his"
+    },
+    {
+      "start": 138.36,
+      "end": 138.62,
+      "text": "face"
+    },
+    {
+      "start": 138.62,
+      "end": 138.92,
+      "text": "turned"
+    },
+    {
+      "start": 138.92,
+      "end": 139.2,
+      "text": "to"
+    },
+    {
+      "start": 139.2,
+      "end": 139.58,
+      "text": "us."
+    },
+    {
+      "start": 139.88,
+      "end": 140.1,
+      "text": "Two"
+    },
+    {
+      "start": 140.1,
+      "end": 140.56,
+      "text": "poached"
+    },
+    {
+      "start": 140.56,
+      "end": 140.86,
+      "text": "eggs"
+    },
+    {
+      "start": 140.86,
+      "end": 141.08,
+      "text": "and"
+    },
+    {
+      "start": 141.08,
+      "end": 141.24,
+      "text": "a"
+    },
+    {
+      "start": 141.24,
+      "end": 141.4,
+      "text": "slice"
+    },
+    {
+      "start": 141.4,
+      "end": 141.66,
+      "text": "of"
+    },
+    {
+      "start": 141.66,
+      "end": 141.98,
+      "text": "toast."
+    },
+    {
+      "start": 142.9,
+      "end": 143.18,
+      "text": "This"
+    },
+    {
+      "start": 143.18,
+      "end": 143.3,
+      "text": "is"
+    },
+    {
+      "start": 143.3,
+      "end": 143.46,
+      "text": "him"
+    },
+    {
+      "start": 143.46,
+      "end": 143.78,
+      "text": "standing"
+    },
+    {
+      "start": 143.78,
+      "end": 144.18,
+      "text": "up."
+    },
+    {
+      "start": 146.48,
+      "end": 146.76,
+      "text": "This"
+    },
+    {
+      "start": 146.76,
+      "end": 146.92,
+      "text": "is"
+    },
+    {
+      "start": 146.92,
+      "end": 147.08,
+      "text": "what"
+    },
+    {
+      "start": 147.08,
+      "end": 147.2,
+      "text": "it"
+    },
+    {
+      "start": 147.2,
+      "end": 147.4,
+      "text": "looks"
+    },
+    {
+      "start": 147.4,
+      "end": 147.68,
+      "text": "like"
+    },
+    {
+      "start": 147.68,
+      "end": 147.86,
+      "text": "when"
+    },
+    {
+      "start": 147.86,
+      "end": 148.12,
+      "text": "only"
+    },
+    {
+      "start": 148.12,
+      "end": 148.38,
+      "text": "half"
+    },
+    {
+      "start": 148.38,
+      "end": 148.64,
+      "text": "the"
+    },
+    {
+      "start": 148.64,
+      "end": 148.88,
+      "text": "stage"
+    },
+    {
+      "start": 148.88,
+      "end": 149.14,
+      "text": "is"
+    },
+    {
+      "start": 149.14,
+      "end": 149.4,
+      "text": "lit."
+    },
+    {
+      "start": 153.9,
+      "end": 154.28,
+      "text": "This"
+    },
+    {
+      "start": 154.28,
+      "end": 154.6,
+      "text": "is"
+    },
+    {
+      "start": 154.6,
+      "end": 154.8,
+      "text": "what"
+    },
+    {
+      "start": 154.8,
+      "end": 154.92,
+      "text": "it"
+    },
+    {
+      "start": 154.92,
+      "end": 155.1,
+      "text": "looks"
+    },
+    {
+      "start": 155.1,
+      "end": 155.32,
+      "text": "like"
+    },
+    {
+      "start": 155.32,
+      "end": 155.5,
+      "text": "when"
+    },
+    {
+      "start": 155.5,
+      "end": 155.76,
+      "text": "only"
+    },
+    {
+      "start": 155.76,
+      "end": 156.04,
+      "text": "quarter"
+    },
+    {
+      "start": 156.04,
+      "end": 156.32,
+      "text": "of"
+    },
+    {
+      "start": 156.32,
+      "end": 156.48,
+      "text": "the"
+    },
+    {
+      "start": 156.48,
+      "end": 156.66,
+      "text": "stage"
+    },
+    {
+      "start": 156.66,
+      "end": 156.88,
+      "text": "is"
+    },
+    {
+      "start": 156.88,
+      "end": 157.1,
+      "text": "lit."
+    },
+    {
+      "start": 159.66,
+      "end": 159.96,
+      "text": "This"
+    },
+    {
+      "start": 159.96,
+      "end": 160.06,
+      "text": "is"
+    },
+    {
+      "start": 160.06,
+      "end": 160.22,
+      "text": "what"
+    },
+    {
+      "start": 160.22,
+      "end": 160.8,
+      "text": "the"
+    },
+    {
+      "start": 160.8,
+      "end": 161.14,
+      "text": "stage"
+    },
+    {
+      "start": 161.14,
+      "end": 161.38,
+      "text": "looks"
+    },
+    {
+      "start": 161.38,
+      "end": 161.68,
+      "text": "like"
+    },
+    {
+      "start": 161.68,
+      "end": 161.88,
+      "text": "when"
+    },
+    {
+      "start": 161.88,
+      "end": 162.12,
+      "text": "only"
+    },
+    {
+      "start": 162.12,
+      "end": 162.26,
+      "text": "the"
+    },
+    {
+      "start": 162.26,
+      "end": 162.52,
+      "text": "person"
+    },
+    {
+      "start": 162.52,
+      "end": 162.82,
+      "text": "on"
+    },
+    {
+      "start": 162.82,
+      "end": 162.96,
+      "text": "it"
+    },
+    {
+      "start": 162.96,
+      "end": 163.22,
+      "text": "is"
+    },
+    {
+      "start": 163.22,
+      "end": 163.5,
+      "text": "lit."
+    },
+    {
+      "start": 163.5,
+      "end": 164.4,
+      "text": "when"
+    },
+    {
+      "start": 166.48,
+      "end": 166.8,
+      "text": "only"
+    },
+    {
+      "start": 166.8,
+      "end": 167.0,
+      "text": "his"
+    },
+    {
+      "start": 167.0,
+      "end": 167.3,
+      "text": "face"
+    },
+    {
+      "start": 167.3,
+      "end": 167.56,
+      "text": "is"
+    },
+    {
+      "start": 167.56,
+      "end": 167.8,
+      "text": "lit,"
+    },
+    {
+      "start": 173.33,
+      "end": 173.55,
+      "text": "when"
+    },
+    {
+      "start": 173.55,
+      "end": 173.85,
+      "text": "only"
+    },
+    {
+      "start": 173.85,
+      "end": 174.07,
+      "text": "his"
+    },
+    {
+      "start": 174.07,
+      "end": 174.35,
+      "text": "lips"
+    },
+    {
+      "start": 174.35,
+      "end": 174.77,
+      "text": "are"
+    },
+    {
+      "start": 174.77,
+      "end": 175.05,
+      "text": "lit."
+    },
+    {
+      "start": 179.07,
+      "end": 179.23,
+      "text": "This"
+    },
+    {
+      "start": 179.23,
+      "end": 179.33,
+      "text": "is"
+    },
+    {
+      "start": 179.33,
+      "end": 179.47,
+      "text": "what"
+    },
+    {
+      "start": 179.47,
+      "end": 179.65,
+      "text": "his"
+    },
+    {
+      "start": 179.65,
+      "end": 179.87,
+      "text": "lips"
+    },
+    {
+      "start": 179.87,
+      "end": 180.11,
+      "text": "look"
+    },
+    {
+      "start": 180.11,
+      "end": 180.35,
+      "text": "like"
+    },
+    {
+      "start": 180.35,
+      "end": 180.53,
+      "text": "when"
+    },
+    {
+      "start": 180.53,
+      "end": 180.67,
+      "text": "he"
+    },
+    {
+      "start": 180.67,
+      "end": 180.87,
+      "text": "tells"
+    },
+    {
+      "start": 180.87,
+      "end": 181.07,
+      "text": "us"
+    },
+    {
+      "start": 181.07,
+      "end": 181.21,
+      "text": "what"
+    },
+    {
+      "start": 181.21,
+      "end": 181.33,
+      "text": "he"
+    },
+    {
+      "start": 181.33,
+      "end": 181.47,
+      "text": "had"
+    },
+    {
+      "start": 181.47,
+      "end": 181.65,
+      "text": "for"
+    },
+    {
+      "start": 181.65,
+      "end": 182.03,
+      "text": "breakfast."
+    },
+    {
+      "start": 182.27,
+      "end": 182.45,
+      "text": "Two"
+    },
+    {
+      "start": 182.45,
+      "end": 182.81,
+      "text": "poached"
+    },
+    {
+      "start": 182.81,
+      "end": 183.01,
+      "text": "eggs"
+    },
+    {
+      "start": 183.01,
+      "end": 183.19,
+      "text": "and"
+    },
+    {
+      "start": 183.19,
+      "end": 183.31,
+      "text": "a"
+    },
+    {
+      "start": 183.31,
+      "end": 183.45,
+      "text": "slice"
+    },
+    {
+      "start": 183.45,
+      "end": 183.69,
+      "text": "of"
+    },
+    {
+      "start": 183.69,
+      "end": 184.01,
+      "text": "toast."
+    },
+    {
+      "start": 184.87,
+      "end": 185.27,
+      "text": "This"
+    },
+    {
+      "start": 185.27,
+      "end": 185.41,
+      "text": "is"
+    },
+    {
+      "start": 185.41,
+      "end": 185.57,
+      "text": "the"
+    },
+    {
+      "start": 185.57,
+      "end": 185.81,
+      "text": "actor"
+    },
+    {
+      "start": 185.81,
+      "end": 186.07,
+      "text": "lit"
+    },
+    {
+      "start": 186.07,
+      "end": 187.09,
+      "text": "only"
+    },
+    {
+      "start": 187.09,
+      "end": 187.39,
+      "text": "from"
+    },
+    {
+      "start": 187.39,
+      "end": 187.61,
+      "text": "one"
+    },
+    {
+      "start": 187.61,
+      "end": 188.11,
+      "text": "side."
+    },
+    {
+      "start": 190.07,
+      "end": 190.41,
+      "text": "This"
+    },
+    {
+      "start": 190.41,
+      "end": 190.75,
+      "text": "is"
+    },
+    {
+      "start": 190.75,
+      "end": 191.15,
+      "text": "the"
+    },
+    {
+      "start": 191.15,
+      "end": 191.37,
+      "text": "actor"
+    },
+    {
+      "start": 191.37,
+      "end": 191.51,
+      "text": "lit"
+    },
+    {
+      "start": 191.51,
+      "end": 191.69,
+      "text": "from"
+    },
+    {
+      "start": 191.69,
+      "end": 191.83,
+      "text": "the"
+    },
+    {
+      "start": 191.83,
+      "end": 191.97,
+      "text": "other"
+    },
+    {
+      "start": 191.97,
+      "end": 192.43,
+      "text": "side."
+    },
+    {
+      "start": 194.13,
+      "end": 194.61,
+      "text": "This"
+    },
+    {
+      "start": 194.61,
+      "end": 194.79,
+      "text": "is"
+    },
+    {
+      "start": 194.79,
+      "end": 194.95,
+      "text": "the"
+    },
+    {
+      "start": 194.95,
+      "end": 195.25,
+      "text": "actor"
+    },
+    {
+      "start": 195.25,
+      "end": 195.43,
+      "text": "lit"
+    },
+    {
+      "start": 195.43,
+      "end": 195.55,
+      "text": "in"
+    },
+    {
+      "start": 195.55,
+      "end": 195.67,
+      "text": "a"
+    },
+    {
+      "start": 195.67,
+      "end": 195.97,
+      "text": "different"
+    },
+    {
+      "start": 195.97,
+      "end": 196.29,
+      "text": "colour."
+    },
+    {
+      "start": 198.56,
+      "end": 198.78,
+      "text": "This"
+    },
+    {
+      "start": 198.78,
+      "end": 198.92,
+      "text": "is"
+    },
+    {
+      "start": 198.92,
+      "end": 199.08,
+      "text": "him"
+    },
+    {
+      "start": 199.08,
+      "end": 199.3,
+      "text": "lit"
+    },
+    {
+      "start": 199.3,
+      "end": 199.54,
+      "text": "in"
+    },
+    {
+      "start": 199.54,
+      "end": 199.74,
+      "text": "one"
+    },
+    {
+      "start": 199.74,
+      "end": 200.04,
+      "text": "colour"
+    },
+    {
+      "start": 200.04,
+      "end": 200.32,
+      "text": "and"
+    },
+    {
+      "start": 200.32,
+      "end": 200.42,
+      "text": "the"
+    },
+    {
+      "start": 200.42,
+      "end": 200.76,
+      "text": "stage"
+    },
+    {
+      "start": 200.76,
+      "end": 201.1,
+      "text": "in"
+    },
+    {
+      "start": 201.1,
+      "end": 201.44,
+      "text": "another."
+    },
+    {
+      "start": 203.89,
+      "end": 204.21,
+      "text": "This"
+    },
+    {
+      "start": 204.21,
+      "end": 204.33,
+      "text": "is"
+    },
+    {
+      "start": 204.33,
+      "end": 204.49,
+      "text": "the"
+    },
+    {
+      "start": 204.49,
+      "end": 204.69,
+      "text": "actor"
+    },
+    {
+      "start": 204.69,
+      "end": 204.93,
+      "text": "in"
+    },
+    {
+      "start": 204.93,
+      "end": 205.29,
+      "text": "darkness."
+    },
+    {
+      "start": 207.46,
+      "end": 207.98,
+      "text": "This"
+    },
+    {
+      "start": 207.98,
+      "end": 208.14,
+      "text": "is"
+    },
+    {
+      "start": 208.14,
+      "end": 208.28,
+      "text": "him"
+    },
+    {
+      "start": 208.28,
+      "end": 208.44,
+      "text": "in"
+    },
+    {
+      "start": 208.44,
+      "end": 208.7,
+      "text": "darkness"
+    },
+    {
+      "start": 208.7,
+      "end": 209.02,
+      "text": "telling"
+    },
+    {
+      "start": 209.02,
+      "end": 209.22,
+      "text": "us"
+    },
+    {
+      "start": 209.22,
+      "end": 209.38,
+      "text": "what"
+    },
+    {
+      "start": 209.38,
+      "end": 209.5,
+      "text": "he"
+    },
+    {
+      "start": 209.5,
+      "end": 209.64,
+      "text": "had"
+    },
+    {
+      "start": 209.64,
+      "end": 209.82,
+      "text": "for"
+    },
+    {
+      "start": 209.82,
+      "end": 210.22,
+      "text": "breakfast."
+    },
+    {
+      "start": 211.64,
+      "end": 211.7,
+      "text": "Two"
+    },
+    {
+      "start": 211.7,
+      "end": 212.08,
+      "text": "poached"
+    },
+    {
+      "start": 212.08,
+      "end": 212.28,
+      "text": "eggs"
+    },
+    {
+      "start": 212.28,
+      "end": 212.46,
+      "text": "and"
+    },
+    {
+      "start": 212.46,
+      "end": 212.56,
+      "text": "a"
+    },
+    {
+      "start": 212.56,
+      "end": 212.72,
+      "text": "slice"
+    },
+    {
+      "start": 212.72,
+      "end": 212.98,
+      "text": "of"
+    },
+    {
+      "start": 212.98,
+      "end": 213.4,
+      "text": "toast."
+    },
+    {
+      "start": 214.28,
+      "end": 214.32,
+      "text": "Oh"
+    },
+    {
+      "start": 214.32,
+      "end": 214.56,
+      "text": "and"
+    },
+    {
+      "start": 214.56,
+      "end": 215.34,
+      "text": "some"
+    },
+    {
+      "start": 215.34,
+      "end": 215.62,
+      "text": "crispy"
+    },
+    {
+      "start": 215.62,
+      "end": 216.02,
+      "text": "bacon."
+    },
+    {
+      "start": 217.42,
+      "end": 217.8,
+      "text": "This"
+    },
+    {
+      "start": 217.8,
+      "end": 217.94,
+      "text": "is"
+    },
+    {
+      "start": 217.94,
+      "end": 218.08,
+      "text": "a"
+    },
+    {
+      "start": 218.08,
+      "end": 218.3,
+      "text": "light"
+    },
+    {
+      "start": 218.3,
+      "end": 218.58,
+      "text": "coming"
+    },
+    {
+      "start": 218.58,
+      "end": 218.84,
+      "text": "from"
+    },
+    {
+      "start": 218.84,
+      "end": 219.0,
+      "text": "the"
+    },
+    {
+      "start": 219.0,
+      "end": 219.24,
+      "text": "wings."
+    },
+    {
+      "start": 222.1,
+      "end": 222.32,
+      "text": "This"
+    },
+    {
+      "start": 222.32,
+      "end": 222.44,
+      "text": "is"
+    },
+    {
+      "start": 222.44,
+      "end": 222.6,
+      "text": "the"
+    },
+    {
+      "start": 222.6,
+      "end": 222.78,
+      "text": "actor"
+    },
+    {
+      "start": 222.78,
+      "end": 223.12,
+      "text": "walking"
+    },
+    {
+      "start": 223.12,
+      "end": 223.5,
+      "text": "towards"
+    },
+    {
+      "start": 223.5,
+      "end": 223.86,
+      "text": "it."
+    },
+    {
+      "start": 228.76,
+      "end": 229.12,
+      "text": "This"
+    },
+    {
+      "start": 229.12,
+      "end": 229.54,
+      "text": "is"
+    },
+    {
+      "start": 229.54,
+      "end": 229.7,
+      "text": "a"
+    },
+    {
+      "start": 229.7,
+      "end": 230.04,
+      "text": "newly"
+    },
+    {
+      "start": 230.04,
+      "end": 230.34,
+      "text": "-bare"
+    },
+    {
+      "start": 230.34,
+      "end": 230.84,
+      "text": "stage."
+    },
+    {
+      "start": 234.01,
+      "end": 234.27,
+      "text": "This"
+    },
+    {
+      "start": 234.27,
+      "end": 234.41,
+      "text": "is"
+    },
+    {
+      "start": 234.41,
+      "end": 234.55,
+      "text": "the"
+    },
+    {
+      "start": 234.55,
+      "end": 234.81,
+      "text": "high"
+    },
+    {
+      "start": 234.81,
+      "end": 235.03,
+      "text": "-pitched"
+    },
+    {
+      "start": 235.03,
+      "end": 235.37,
+      "text": "noise"
+    },
+    {
+      "start": 235.37,
+      "end": 235.61,
+      "text": "that's"
+    },
+    {
+      "start": 235.61,
+      "end": 235.75,
+      "text": "been"
+    },
+    {
+      "start": 235.75,
+      "end": 235.93,
+      "text": "on"
+    },
+    {
+      "start": 235.93,
+      "end": 236.13,
+      "text": "since"
+    },
+    {
+      "start": 236.13,
+      "end": 236.31,
+      "text": "the"
+    },
+    {
+      "start": 236.31,
+      "end": 236.53,
+      "text": "beginning"
+    },
+    {
+      "start": 236.53,
+      "end": 236.73,
+      "text": "of"
+    },
+    {
+      "start": 236.73,
+      "end": 236.85,
+      "text": "the"
+    },
+    {
+      "start": 236.85,
+      "end": 237.11,
+      "text": "talk"
+    },
+    {
+      "start": 237.11,
+      "end": 237.43,
+      "text": "turning"
+    },
+    {
+      "start": 237.43,
+      "end": 237.77,
+      "text": "off."
+    },
+    {
+      "start": 241.54,
+      "end": 241.92,
+      "text": "This"
+    },
+    {
+      "start": 241.92,
+      "end": 242.06,
+      "text": "is"
+    },
+    {
+      "start": 242.06,
+      "end": 242.22,
+      "text": "a"
+    },
+    {
+      "start": 242.22,
+      "end": 242.56,
+      "text": "different"
+    },
+    {
+      "start": 242.56,
+      "end": 242.92,
+      "text": "actor"
+    },
+    {
+      "start": 242.92,
+      "end": 243.24,
+      "text": "walking"
+    },
+    {
+      "start": 243.24,
+      "end": 243.56,
+      "text": "across"
+    },
+    {
+      "start": 243.56,
+      "end": 243.78,
+      "text": "the"
+    },
+    {
+      "start": 243.78,
+      "end": 244.14,
+      "text": "stage."
+    },
+    {
+      "start": 253.38,
+      "end": 254.48,
+      "text": "This"
+    },
+    {
+      "start": 254.48,
+      "end": 255.16,
+      "text": "is"
+    },
+    {
+      "start": 255.16,
+      "end": 255.48,
+      "text": "two"
+    },
+    {
+      "start": 255.48,
+      "end": 255.8,
+      "text": "people"
+    },
+    {
+      "start": 255.8,
+      "end": 256.16,
+      "text": "passing"
+    },
+    {
+      "start": 256.16,
+      "end": 256.54,
+      "text": "each"
+    },
+    {
+      "start": 256.54,
+      "end": 256.7,
+      "text": "other"
+    },
+    {
+      "start": 256.7,
+      "end": 256.86,
+      "text": "on"
+    },
+    {
+      "start": 256.86,
+      "end": 257.02,
+      "text": "a"
+    },
+    {
+      "start": 257.02,
+      "end": 257.38,
+      "text": "stage."
+    },
+    {
+      "start": 265.49,
+      "end": 265.77,
+      "text": "This"
+    },
+    {
+      "start": 265.77,
+      "end": 265.95,
+      "text": "is"
+    },
+    {
+      "start": 265.95,
+      "end": 266.15,
+      "text": "them"
+    },
+    {
+      "start": 266.15,
+      "end": 266.55,
+      "text": "passing"
+    },
+    {
+      "start": 266.55,
+      "end": 266.91,
+      "text": "each"
+    },
+    {
+      "start": 266.91,
+      "end": 267.09,
+      "text": "other"
+    },
+    {
+      "start": 267.09,
+      "end": 267.35,
+      "text": "on"
+    },
+    {
+      "start": 267.35,
+      "end": 267.53,
+      "text": "a"
+    },
+    {
+      "start": 267.53,
+      "end": 267.95,
+      "text": "stage,"
+    },
+    {
+      "start": 268.29,
+      "end": 268.47,
+      "text": "making"
+    },
+    {
+      "start": 268.47,
+      "end": 268.83,
+      "text": "brief"
+    },
+    {
+      "start": 268.83,
+      "end": 269.13,
+      "text": "eye"
+    },
+    {
+      "start": 269.13,
+      "end": 269.63,
+      "text": "contact,"
+    },
+    {
+      "start": 270.05,
+      "end": 270.37,
+      "text": "smiling,"
+    },
+    {
+      "start": 270.69,
+      "end": 270.79,
+      "text": "then"
+    },
+    {
+      "start": 270.79,
+      "end": 270.95,
+      "text": "one"
+    },
+    {
+      "start": 270.95,
+      "end": 271.07,
+      "text": "of"
+    },
+    {
+      "start": 271.07,
+      "end": 271.21,
+      "text": "them"
+    },
+    {
+      "start": 271.21,
+      "end": 271.43,
+      "text": "looking"
+    },
+    {
+      "start": 271.43,
+      "end": 271.73,
+      "text": "back"
+    },
+    {
+      "start": 271.73,
+      "end": 272.01,
+      "text": "over"
+    },
+    {
+      "start": 272.01,
+      "end": 272.23,
+      "text": "their"
+    },
+    {
+      "start": 272.23,
+      "end": 272.53,
+      "text": "shoulder"
+    },
+    {
+      "start": 272.53,
+      "end": 272.79,
+      "text": "as"
+    },
+    {
+      "start": 272.79,
+      "end": 272.99,
+      "text": "they"
+    },
+    {
+      "start": 272.99,
+      "end": 273.23,
+      "text": "walk"
+    },
+    {
+      "start": 273.23,
+      "end": 273.65,
+      "text": "away."
+    },
+    {
+      "start": 276.67,
+      "end": 277.05,
+      "text": "This"
+    },
+    {
+      "start": 277.05,
+      "end": 277.47,
+      "text": "is"
+    },
+    {
+      "start": 277.47,
+      "end": 277.73,
+      "text": "them"
+    },
+    {
+      "start": 277.73,
+      "end": 278.13,
+      "text": "passing"
+    },
+    {
+      "start": 278.13,
+      "end": 278.45,
+      "text": "each"
+    },
+    {
+      "start": 278.45,
+      "end": 278.73,
+      "text": "other,"
+    },
+    {
+      "start": 279.11,
+      "end": 279.21,
+      "text": "making"
+    },
+    {
+      "start": 279.21,
+      "end": 279.57,
+      "text": "eye"
+    },
+    {
+      "start": 279.57,
+      "end": 280.11,
+      "text": "contact,"
+    },
+    {
+      "start": 280.43,
+      "end": 280.85,
+      "text": "smiling,"
+    },
+    {
+      "start": 281.53,
+      "end": 281.69,
+      "text": "both"
+    },
+    {
+      "start": 281.69,
+      "end": 282.05,
+      "text": "looking"
+    },
+    {
+      "start": 282.05,
+      "end": 282.27,
+      "text": "over"
+    },
+    {
+      "start": 282.27,
+      "end": 282.55,
+      "text": "their"
+    },
+    {
+      "start": 282.55,
+      "end": 282.87,
+      "text": "shoulders,"
+    },
+    {
+      "start": 283.65,
+      "end": 284.05,
+      "text": "looking"
+    },
+    {
+      "start": 284.05,
+      "end": 284.53,
+      "text": "away,"
+    },
+    {
+      "start": 285.25,
+      "end": 285.89,
+      "text": "stopping,"
+    },
+    {
+      "start": 286.65,
+      "end": 287.01,
+      "text": "looking"
+    },
+    {
+      "start": 287.01,
+      "end": 287.43,
+      "text": "back,"
+    },
+    {
+      "start": 288.47,
+      "end": 288.47,
+      "text": "smiling"
+    },
+    {
+      "start": 288.47,
+      "end": 288.93,
+      "text": "again,"
+    },
+    {
+      "start": 289.35,
+      "end": 289.51,
+      "text": "and"
+    },
+    {
+      "start": 289.51,
+      "end": 289.67,
+      "text": "one"
+    },
+    {
+      "start": 289.67,
+      "end": 289.79,
+      "text": "of"
+    },
+    {
+      "start": 289.79,
+      "end": 289.95,
+      "text": "them"
+    },
+    {
+      "start": 289.95,
+      "end": 290.31,
+      "text": "speaking."
+    },
+    {
+      "start": 290.31,
+      "end": 291.17,
+      "text": "Anita."
+    },
+    {
+      "start": 292.01,
+      "end": 292.25,
+      "text": "And"
+    },
+    {
+      "start": 292.25,
+      "end": 292.37,
+      "text": "the"
+    },
+    {
+      "start": 292.37,
+      "end": 292.55,
+      "text": "other"
+    },
+    {
+      "start": 292.55,
+      "end": 293.19,
+      "text": "replying."
+    },
+    {
+      "start": 293.71,
+      "end": 293.97,
+      "text": "Ewan?"
+    },
+    {
+      "start": 294.11,
+      "end": 294.37,
+      "text": "Yeah."
+    },
+    {
+      "start": 295.15,
+      "end": 295.41,
+      "text": "Oh"
+    },
+    {
+      "start": 295.41,
+      "end": 295.63,
+      "text": "my"
+    },
+    {
+      "start": 295.63,
+      "end": 295.93,
+      "text": "god."
+    },
+    {
+      "start": 296.21,
+      "end": 296.31,
+      "text": "Yeah."
+    },
+    {
+      "start": 296.53,
+      "end": 296.97,
+      "text": "Wow."
+    },
+    {
+      "start": 297.35,
+      "end": 297.45,
+      "text": "I"
+    },
+    {
+      "start": 297.45,
+      "end": 297.61,
+      "text": "didn't"
+    },
+    {
+      "start": 297.61,
+      "end": 297.73,
+      "text": "know"
+    },
+    {
+      "start": 297.73,
+      "end": 297.83,
+      "text": "you"
+    },
+    {
+      "start": 297.83,
+      "end": 297.87,
+      "text": "were"
+    },
+    {
+      "start": 297.87,
+      "end": 298.01,
+      "text": "in"
+    },
+    {
+      "start": 298.01,
+      "end": 298.21,
+      "text": "town."
+    },
+    {
+      "start": 298.33,
+      "end": 298.49,
+      "text": "I"
+    },
+    {
+      "start": 298.49,
+      "end": 298.65,
+      "text": "got"
+    },
+    {
+      "start": 298.65,
+      "end": 298.89,
+      "text": "back"
+    },
+    {
+      "start": 298.89,
+      "end": 299.13,
+      "text": "last"
+    },
+    {
+      "start": 299.13,
+      "end": 299.45,
+      "text": "year."
+    },
+    {
+      "start": 299.55,
+      "end": 299.63,
+      "text": "I"
+    },
+    {
+      "start": 299.63,
+      "end": 299.73,
+      "text": "had"
+    },
+    {
+      "start": 299.73,
+      "end": 299.87,
+      "text": "no"
+    },
+    {
+      "start": 299.87,
+      "end": 300.13,
+      "text": "idea."
+    },
+    {
+      "start": 300.47,
+      "end": 300.83,
+      "text": "Yeah,"
+    },
+    {
+      "start": 300.83,
+      "end": 301.23,
+      "text": "sorry."
+    },
+    {
+      "start": 301.43,
+      "end": 301.51,
+      "text": "I"
+    },
+    {
+      "start": 301.51,
+      "end": 301.79,
+      "text": "meant"
+    },
+    {
+      "start": 301.79,
+      "end": 301.93,
+      "text": "to"
+    },
+    {
+      "start": 301.93,
+      "end": 302.01,
+      "text": "get"
+    },
+    {
+      "start": 302.01,
+      "end": 302.13,
+      "text": "in"
+    },
+    {
+      "start": 302.13,
+      "end": 302.37,
+      "text": "touch."
+    },
+    {
+      "start": 302.53,
+      "end": 302.67,
+      "text": "It's"
+    },
+    {
+      "start": 302.67,
+      "end": 302.75,
+      "text": "good"
+    },
+    {
+      "start": 302.75,
+      "end": 302.89,
+      "text": "to"
+    },
+    {
+      "start": 302.89,
+      "end": 303.05,
+      "text": "see"
+    },
+    {
+      "start": 303.05,
+      "end": 303.33,
+      "text": "you."
+    },
+    {
+      "start": 303.73,
+      "end": 304.17,
+      "text": "Yeah."
+    },
+    {
+      "start": 305.21,
+      "end": 305.37,
+      "text": "This"
+    },
+    {
+      "start": 305.37,
+      "end": 305.53,
+      "text": "is"
+    },
+    {
+      "start": 305.53,
+      "end": 305.69,
+      "text": "the"
+    },
+    {
+      "start": 305.69,
+      "end": 305.91,
+      "text": "same"
+    },
+    {
+      "start": 305.91,
+      "end": 306.37,
+      "text": "conversation"
+    },
+    {
+      "start": 306.37,
+      "end": 306.69,
+      "text": "with"
+    },
+    {
+      "start": 306.69,
+      "end": 306.87,
+      "text": "her"
+    },
+    {
+      "start": 306.87,
+      "end": 307.17,
+      "text": "holding"
+    },
+    {
+      "start": 307.17,
+      "end": 307.43,
+      "text": "another"
+    },
+    {
+      "start": 307.43,
+      "end": 307.83,
+      "text": "man's"
+    },
+    {
+      "start": 307.83,
+      "end": 308.19,
+      "text": "hand."
+    },
+    {
+      "start": 315.08,
+      "end": 315.46,
+      "text": "Anita."
+    },
+    {
+      "start": 316.18,
+      "end": 316.6,
+      "text": "Ewan."
+    },
+    {
+      "start": 316.66,
+      "end": 316.88,
+      "text": "Yeah."
+    },
+    {
+      "start": 317.44,
+      "end": 317.68,
+      "text": "Oh"
+    },
+    {
+      "start": 317.68,
+      "end": 317.8,
+      "text": "my"
+    },
+    {
+      "start": 317.8,
+      "end": 318.04,
+      "text": "god."
+    },
+    {
+      "start": 318.12,
+      "end": 318.36,
+      "text": "Yeah."
+    },
+    {
+      "start": 318.56,
+      "end": 318.84,
+      "text": "Wow."
+    },
+    {
+      "start": 321.63,
+      "end": 321.81,
+      "text": "I"
+    },
+    {
+      "start": 321.81,
+      "end": 322.25,
+      "text": "didn't"
+    },
+    {
+      "start": 322.25,
+      "end": 322.45,
+      "text": "know"
+    },
+    {
+      "start": 322.45,
+      "end": 322.63,
+      "text": "you"
+    },
+    {
+      "start": 322.63,
+      "end": 322.73,
+      "text": "were"
+    },
+    {
+      "start": 322.73,
+      "end": 322.87,
+      "text": "in"
+    },
+    {
+      "start": 322.87,
+      "end": 323.15,
+      "text": "town."
+    },
+    {
+      "start": 323.55,
+      "end": 323.67,
+      "text": "I"
+    },
+    {
+      "start": 323.67,
+      "end": 323.87,
+      "text": "got"
+    },
+    {
+      "start": 323.87,
+      "end": 324.15,
+      "text": "back"
+    },
+    {
+      "start": 324.15,
+      "end": 324.43,
+      "text": "last"
+    },
+    {
+      "start": 324.43,
+      "end": 324.75,
+      "text": "year."
+    },
+    {
+      "start": 324.89,
+      "end": 324.99,
+      "text": "I"
+    },
+    {
+      "start": 324.99,
+      "end": 325.17,
+      "text": "had"
+    },
+    {
+      "start": 325.17,
+      "end": 325.31,
+      "text": "no"
+    },
+    {
+      "start": 325.31,
+      "end": 325.61,
+      "text": "idea."
+    },
+    {
+      "start": 325.95,
+      "end": 326.27,
+      "text": "Yeah,"
+    },
+    {
+      "start": 326.27,
+      "end": 326.33,
+      "text": "Yeah,"
+    },
+    {
+      "start": 326.39,
+      "end": 326.63,
+      "text": "sorry."
+    },
+    {
+      "start": 327.27,
+      "end": 327.39,
+      "text": "I"
+    },
+    {
+      "start": 327.39,
+      "end": 327.69,
+      "text": "meant"
+    },
+    {
+      "start": 327.69,
+      "end": 327.83,
+      "text": "to"
+    },
+    {
+      "start": 327.83,
+      "end": 327.93,
+      "text": "get"
+    },
+    {
+      "start": 327.93,
+      "end": 328.07,
+      "text": "in"
+    },
+    {
+      "start": 328.07,
+      "end": 328.39,
+      "text": "touch."
+    },
+    {
+      "start": 329.25,
+      "end": 329.37,
+      "text": "It's"
+    },
+    {
+      "start": 329.37,
+      "end": 329.47,
+      "text": "good"
+    },
+    {
+      "start": 329.47,
+      "end": 329.61,
+      "text": "to"
+    },
+    {
+      "start": 329.61,
+      "end": 329.77,
+      "text": "see"
+    },
+    {
+      "start": 329.77,
+      "end": 330.05,
+      "text": "you."
+    },
+    {
+      "start": 330.43,
+      "end": 330.77,
+      "text": "Yeah."
+    },
+    {
+      "start": 331.95,
+      "end": 331.95,
+      "text": "This"
+    },
+    {
+      "start": 331.95,
+      "end": 332.09,
+      "text": "is"
+    },
+    {
+      "start": 332.09,
+      "end": 332.23,
+      "text": "what"
+    },
+    {
+      "start": 332.23,
+      "end": 332.55,
+      "text": "happens"
+    },
+    {
+      "start": 332.55,
+      "end": 332.77,
+      "text": "if"
+    },
+    {
+      "start": 332.77,
+      "end": 333.03,
+      "text": "he's"
+    },
+    {
+      "start": 333.03,
+      "end": 333.17,
+      "text": "with"
+    },
+    {
+      "start": 333.17,
+      "end": 333.27,
+      "text": "a"
+    },
+    {
+      "start": 333.27,
+      "end": 333.41,
+      "text": "group"
+    },
+    {
+      "start": 333.41,
+      "end": 333.61,
+      "text": "of"
+    },
+    {
+      "start": 333.61,
+      "end": 333.97,
+      "text": "friends."
+    },
+    {
+      "start": 342.46,
+      "end": 342.64,
+      "text": "Anita?"
+    },
+    {
+      "start": 344.1,
+      "end": 344.5,
+      "text": "Ewan."
+    },
+    {
+      "start": 344.6,
+      "end": 344.82,
+      "text": "Yeah."
+    },
+    {
+      "start": 345.02,
+      "end": 345.2,
+      "text": "Oh,"
+    },
+    {
+      "start": 345.2,
+      "end": 345.34,
+      "text": "my"
+    },
+    {
+      "start": 345.34,
+      "end": 345.62,
+      "text": "God."
+    },
+    {
+      "start": 345.88,
+      "end": 346.08,
+      "text": "Yeah?"
+    },
+    {
+      "start": 346.36,
+      "end": 346.72,
+      "text": "Wow."
+    },
+    {
+      "start": 347.14,
+      "end": 347.4,
+      "text": "I"
+    },
+    {
+      "start": 347.4,
+      "end": 347.74,
+      "text": "didn't"
+    },
+    {
+      "start": 347.74,
+      "end": 347.9,
+      "text": "know"
+    },
+    {
+      "start": 347.9,
+      "end": 348.0,
+      "text": "you"
+    },
+    {
+      "start": 348.0,
+      "end": 348.04,
+      "text": "were"
+    },
+    {
+      "start": 348.04,
+      "end": 348.18,
+      "text": "in"
+    },
+    {
+      "start": 348.18,
+      "end": 348.4,
+      "text": "town."
+    },
+    {
+      "start": 348.58,
+      "end": 348.7,
+      "text": "I"
+    },
+    {
+      "start": 348.7,
+      "end": 348.84,
+      "text": "got"
+    },
+    {
+      "start": 348.84,
+      "end": 349.02,
+      "text": "back"
+    },
+    {
+      "start": 349.02,
+      "end": 349.3,
+      "text": "last"
+    },
+    {
+      "start": 349.3,
+      "end": 349.54,
+      "text": "year."
+    },
+    {
+      "start": 349.64,
+      "end": 349.7,
+      "text": "I"
+    },
+    {
+      "start": 349.7,
+      "end": 349.8,
+      "text": "had"
+    },
+    {
+      "start": 349.8,
+      "end": 349.92,
+      "text": "no"
+    },
+    {
+      "start": 349.92,
+      "end": 350.18,
+      "text": "idea."
+    },
+    {
+      "start": 350.38,
+      "end": 350.58,
+      "text": "Yeah,"
+    },
+    {
+      "start": 350.62,
+      "end": 350.82,
+      "text": "sorry."
+    },
+    {
+      "start": 350.9,
+      "end": 351.0,
+      "text": "I"
+    },
+    {
+      "start": 351.0,
+      "end": 351.12,
+      "text": "meant"
+    },
+    {
+      "start": 351.12,
+      "end": 351.22,
+      "text": "to"
+    },
+    {
+      "start": 351.22,
+      "end": 351.32,
+      "text": "get"
+    },
+    {
+      "start": 351.32,
+      "end": 351.46,
+      "text": "in"
+    },
+    {
+      "start": 351.46,
+      "end": 351.7,
+      "text": "touch."
+    },
+    {
+      "start": 354.76,
+      "end": 355.06,
+      "text": "It's"
+    },
+    {
+      "start": 355.06,
+      "end": 355.18,
+      "text": "good"
+    },
+    {
+      "start": 355.18,
+      "end": 355.3,
+      "text": "to"
+    },
+    {
+      "start": 355.3,
+      "end": 355.48,
+      "text": "see"
+    },
+    {
+      "start": 355.48,
+      "end": 355.62,
+      "text": "you."
+    },
+    {
+      "start": 356.1,
+      "end": 356.1,
+      "text": "Yeah."
+    },
+    {
+      "start": 358.91,
+      "end": 359.11,
+      "text": "And"
+    },
+    {
+      "start": 359.11,
+      "end": 359.37,
+      "text": "this"
+    },
+    {
+      "start": 359.37,
+      "end": 359.67,
+      "text": "is"
+    },
+    {
+      "start": 359.67,
+      "end": 359.85,
+      "text": "what"
+    },
+    {
+      "start": 359.85,
+      "end": 360.25,
+      "text": "happens"
+    },
+    {
+      "start": 360.25,
+      "end": 360.47,
+      "text": "if"
+    },
+    {
+      "start": 360.47,
+      "end": 360.61,
+      "text": "the"
+    },
+    {
+      "start": 360.61,
+      "end": 360.83,
+      "text": "same"
+    },
+    {
+      "start": 360.83,
+      "end": 361.21,
+      "text": "conversation"
+    },
+    {
+      "start": 361.21,
+      "end": 361.75,
+      "text": "happens"
+    },
+    {
+      "start": 361.75,
+      "end": 361.97,
+      "text": "in"
+    },
+    {
+      "start": 361.97,
+      "end": 362.11,
+      "text": "a"
+    },
+    {
+      "start": 362.11,
+      "end": 362.39,
+      "text": "crowded"
+    },
+    {
+      "start": 362.39,
+      "end": 362.91,
+      "text": "place."
+    },
+    {
+      "start": 404.71,
+      "end": 405.11,
+      "text": "This"
+    },
+    {
+      "start": 405.11,
+      "end": 405.25,
+      "text": "is"
+    },
+    {
+      "start": 405.25,
+      "end": 405.61,
+      "text": "also"
+    },
+    {
+      "start": 405.61,
+      "end": 405.85,
+      "text": "what"
+    },
+    {
+      "start": 405.85,
+      "end": 406.29,
+      "text": "63"
+    },
+    {
+      "start": 406.29,
+      "end": 406.85,
+      "text": "people"
+    },
+    {
+      "start": 406.85,
+      "end": 407.11,
+      "text": "look"
+    },
+    {
+      "start": 407.11,
+      "end": 407.33,
+      "text": "like"
+    },
+    {
+      "start": 407.33,
+      "end": 407.47,
+      "text": "on"
+    },
+    {
+      "start": 407.47,
+      "end": 407.61,
+      "text": "a"
+    },
+    {
+      "start": 407.61,
+      "end": 407.99,
+      "text": "stage."
+    },
+    {
+      "start": 407.99,
+      "end": 408.69,
+      "text": "Okay,"
+    },
+    {
+      "start": 424.09,
+      "end": 424.31,
+      "text": "so"
+    },
+    {
+      "start": 424.31,
+      "end": 424.47,
+      "text": "this"
+    },
+    {
+      "start": 424.47,
+      "end": 424.59,
+      "text": "is"
+    },
+    {
+      "start": 424.59,
+      "end": 424.71,
+      "text": "what"
+    },
+    {
+      "start": 424.71,
+      "end": 424.99,
+      "text": "happens"
+    },
+    {
+      "start": 424.99,
+      "end": 425.17,
+      "text": "if"
+    },
+    {
+      "start": 425.17,
+      "end": 425.31,
+      "text": "we"
+    },
+    {
+      "start": 425.31,
+      "end": 425.55,
+      "text": "raise"
+    },
+    {
+      "start": 425.55,
+      "end": 425.75,
+      "text": "the"
+    },
+    {
+      "start": 425.75,
+      "end": 426.05,
+      "text": "volume"
+    },
+    {
+      "start": 426.05,
+      "end": 426.25,
+      "text": "of"
+    },
+    {
+      "start": 426.25,
+      "end": 426.41,
+      "text": "their"
+    },
+    {
+      "start": 426.41,
+      "end": 426.95,
+      "text": "conversation."
+    },
+    {
+      "start": 427.87,
+      "end": 428.27,
+      "text": "God!"
+    },
+    {
+      "start": 428.99,
+      "end": 429.35,
+      "text": "Wow."
+    },
+    {
+      "start": 429.63,
+      "end": 429.73,
+      "text": "I"
+    },
+    {
+      "start": 429.73,
+      "end": 429.85,
+      "text": "didn't"
+    },
+    {
+      "start": 429.85,
+      "end": 430.01,
+      "text": "know"
+    },
+    {
+      "start": 430.01,
+      "end": 430.13,
+      "text": "you"
+    },
+    {
+      "start": 430.13,
+      "end": 430.17,
+      "text": "were"
+    },
+    {
+      "start": 430.17,
+      "end": 430.29,
+      "text": "in"
+    },
+    {
+      "start": 430.29,
+      "end": 430.49,
+      "text": "town."
+    },
+    {
+      "start": 430.67,
+      "end": 430.79,
+      "text": "I"
+    },
+    {
+      "start": 430.79,
+      "end": 431.03,
+      "text": "got"
+    },
+    {
+      "start": 431.03,
+      "end": 431.23,
+      "text": "back"
+    },
+    {
+      "start": 431.23,
+      "end": 431.45,
+      "text": "last"
+    },
+    {
+      "start": 431.45,
+      "end": 431.71,
+      "text": "year."
+    },
+    {
+      "start": 431.73,
+      "end": 431.77,
+      "text": "I"
+    },
+    {
+      "start": 431.77,
+      "end": 431.97,
+      "text": "had"
+    },
+    {
+      "start": 431.97,
+      "end": 432.11,
+      "text": "no"
+    },
+    {
+      "start": 432.11,
+      "end": 432.41,
+      "text": "idea."
+    },
+    {
+      "start": 432.61,
+      "end": 432.77,
+      "text": "Yeah,"
+    },
+    {
+      "start": 432.85,
+      "end": 433.05,
+      "text": "sorry."
+    },
+    {
+      "start": 433.15,
+      "end": 433.23,
+      "text": "I"
+    },
+    {
+      "start": 433.23,
+      "end": 433.35,
+      "text": "meant"
+    },
+    {
+      "start": 433.35,
+      "end": 433.49,
+      "text": "to"
+    },
+    {
+      "start": 433.49,
+      "end": 433.59,
+      "text": "get"
+    },
+    {
+      "start": 433.59,
+      "end": 433.77,
+      "text": "in"
+    },
+    {
+      "start": 433.77,
+      "end": 434.01,
+      "text": "touch."
+    },
+    {
+      "start": 434.23,
+      "end": 434.53,
+      "text": "It's"
+    },
+    {
+      "start": 434.53,
+      "end": 434.63,
+      "text": "good"
+    },
+    {
+      "start": 434.63,
+      "end": 434.77,
+      "text": "to"
+    },
+    {
+      "start": 434.77,
+      "end": 434.93,
+      "text": "see"
+    },
+    {
+      "start": 434.93,
+      "end": 435.15,
+      "text": "you."
+    },
+    {
+      "start": 435.21,
+      "end": 435.55,
+      "text": "Yeah."
+    },
+    {
+      "start": 439.6,
+      "end": 439.84,
+      "text": "This"
+    },
+    {
+      "start": 439.84,
+      "end": 439.96,
+      "text": "is"
+    },
+    {
+      "start": 439.96,
+      "end": 440.12,
+      "text": "what"
+    },
+    {
+      "start": 440.12,
+      "end": 440.48,
+      "text": "happens"
+    },
+    {
+      "start": 440.48,
+      "end": 440.7,
+      "text": "if"
+    },
+    {
+      "start": 440.7,
+      "end": 440.82,
+      "text": "the"
+    },
+    {
+      "start": 440.82,
+      "end": 441.02,
+      "text": "whole"
+    },
+    {
+      "start": 441.02,
+      "end": 441.38,
+      "text": "scene"
+    },
+    {
+      "start": 441.38,
+      "end": 441.76,
+      "text": "sounds,"
+    },
+    {
+      "start": 441.92,
+      "end": 442.4,
+      "text": "what"
+    },
+    {
+      "start": 442.4,
+      "end": 442.52,
+      "text": "the"
+    },
+    {
+      "start": 442.52,
+      "end": 442.68,
+      "text": "whole"
+    },
+    {
+      "start": 442.68,
+      "end": 442.88,
+      "text": "scene"
+    },
+    {
+      "start": 442.88,
+      "end": 443.12,
+      "text": "sounds"
+    },
+    {
+      "start": 443.12,
+      "end": 443.34,
+      "text": "like"
+    },
+    {
+      "start": 443.34,
+      "end": 443.5,
+      "text": "with"
+    },
+    {
+      "start": 443.5,
+      "end": 443.62,
+      "text": "a"
+    },
+    {
+      "start": 443.62,
+      "end": 444.08,
+      "text": "romantic"
+    },
+    {
+      "start": 444.08,
+      "end": 444.7,
+      "text": "underscore."
+    },
+    {
+      "start": 447.15,
+      "end": 447.33,
+      "text": "Anita."
+    },
+    {
+      "start": 448.73,
+      "end": 449.13,
+      "text": "Ewan."
+    },
+    {
+      "start": 452.98,
+      "end": 453.38,
+      "text": "Or"
+    },
+    {
+      "start": 453.38,
+      "end": 453.54,
+      "text": "with"
+    },
+    {
+      "start": 453.54,
+      "end": 453.72,
+      "text": "an"
+    },
+    {
+      "start": 453.72,
+      "end": 453.98,
+      "text": "avant"
+    },
+    {
+      "start": 453.98,
+      "end": 454.36,
+      "text": "-garde"
+    },
+    {
+      "start": 454.36,
+      "end": 454.88,
+      "text": "soundscape."
+    },
+    {
+      "start": 456.4,
+      "end": 456.8,
+      "text": "Yeah,"
+    },
+    {
+      "start": 456.82,
+      "end": 457.12,
+      "text": "sorry."
+    },
+    {
+      "start": 457.38,
+      "end": 457.5,
+      "text": "I"
+    },
+    {
+      "start": 457.5,
+      "end": 457.64,
+      "text": "meant"
+    },
+    {
+      "start": 457.64,
+      "end": 457.76,
+      "text": "to"
+    },
+    {
+      "start": 457.76,
+      "end": 457.84,
+      "text": "get"
+    },
+    {
+      "start": 457.84,
+      "end": 457.98,
+      "text": "in"
+    },
+    {
+      "start": 457.98,
+      "end": 458.24,
+      "text": "touch."
+    },
+    {
+      "start": 458.74,
+      "end": 458.94,
+      "text": "It's"
+    },
+    {
+      "start": 458.94,
+      "end": 459.06,
+      "text": "good"
+    },
+    {
+      "start": 459.06,
+      "end": 459.2,
+      "text": "to"
+    },
+    {
+      "start": 459.2,
+      "end": 459.4,
+      "text": "see"
+    },
+    {
+      "start": 459.4,
+      "end": 459.62,
+      "text": "you."
+    },
+    {
+      "start": 459.62,
+      "end": 460.48,
+      "text": "Or"
+    },
+    {
+      "start": 460.48,
+      "end": 462.28,
+      "text": "if"
+    },
+    {
+      "start": 462.28,
+      "end": 462.44,
+      "text": "it's"
+    },
+    {
+      "start": 462.44,
+      "end": 462.58,
+      "text": "set"
+    },
+    {
+      "start": 462.58,
+      "end": 462.72,
+      "text": "at"
+    },
+    {
+      "start": 462.72,
+      "end": 462.86,
+      "text": "a"
+    },
+    {
+      "start": 462.86,
+      "end": 463.3,
+      "text": "party."
+    },
+    {
+      "start": 465.22,
+      "end": 465.7,
+      "text": "Oh"
+    },
+    {
+      "start": 465.7,
+      "end": 465.92,
+      "text": "my"
+    },
+    {
+      "start": 465.92,
+      "end": 466.18,
+      "text": "God!"
+    },
+    {
+      "start": 467.18,
+      "end": 467.66,
+      "text": "I"
+    },
+    {
+      "start": 467.66,
+      "end": 467.76,
+      "text": "didn't"
+    },
+    {
+      "start": 467.76,
+      "end": 467.88,
+      "text": "know"
+    },
+    {
+      "start": 467.88,
+      "end": 468.02,
+      "text": "you"
+    },
+    {
+      "start": 468.02,
+      "end": 468.08,
+      "text": "were"
+    },
+    {
+      "start": 468.08,
+      "end": 468.22,
+      "text": "in"
+    },
+    {
+      "start": 468.22,
+      "end": 468.46,
+      "text": "town."
+    },
+    {
+      "start": 468.58,
+      "end": 468.86,
+      "text": "I"
+    },
+    {
+      "start": 468.86,
+      "end": 469.0,
+      "text": "got"
+    },
+    {
+      "start": 469.0,
+      "end": 469.14,
+      "text": "my"
+    },
+    {
+      "start": 469.14,
+      "end": 469.34,
+      "text": "glass"
+    },
+    {
+      "start": 469.34,
+      "end": 469.58,
+      "text": "gear."
+    },
+    {
+      "start": 469.64,
+      "end": 469.86,
+      "text": "It's"
+    },
+    {
+      "start": 469.86,
+      "end": 469.96,
+      "text": "good"
+    },
+    {
+      "start": 469.96,
+      "end": 470.14,
+      "text": "to"
+    },
+    {
+      "start": 470.14,
+      "end": 470.28,
+      "text": "see"
+    },
+    {
+      "start": 470.28,
+      "end": 470.54,
+      "text": "you."
+    },
+    {
+      "start": 474.42,
+      "end": 474.58,
+      "text": "And"
+    },
+    {
+      "start": 474.58,
+      "end": 474.98,
+      "text": "this"
+    },
+    {
+      "start": 474.98,
+      "end": 476.06,
+      "text": "is"
+    },
+    {
+      "start": 477.47,
+      "end": 477.63,
+      "text": "what"
+    },
+    {
+      "start": 477.63,
+      "end": 477.93,
+      "text": "happens"
+    },
+    {
+      "start": 477.93,
+      "end": 478.69,
+      "text": "if"
+    },
+    {
+      "start": 478.69,
+      "end": 478.87,
+      "text": "the"
+    },
+    {
+      "start": 478.87,
+      "end": 479.07,
+      "text": "whole"
+    },
+    {
+      "start": 479.07,
+      "end": 479.47,
+      "text": "scene"
+    },
+    {
+      "start": 479.47,
+      "end": 480.63,
+      "text": "takes"
+    },
+    {
+      "start": 480.63,
+      "end": 480.93,
+      "text": "place"
+    },
+    {
+      "start": 480.93,
+      "end": 481.15,
+      "text": "with"
+    },
+    {
+      "start": 481.15,
+      "end": 481.23,
+      "text": "the"
+    },
+    {
+      "start": 481.23,
+      "end": 481.63,
+      "text": "crowd"
+    },
+    {
+      "start": 481.63,
+      "end": 482.05,
+      "text": "watching"
+    },
+    {
+      "start": 482.05,
+      "end": 482.25,
+      "text": "a"
+    },
+    {
+      "start": 482.25,
+      "end": 482.63,
+      "text": "talk."
+    },
+    {
+      "start": 483.03,
+      "end": 483.21,
+      "text": "Someone"
+    },
+    {
+      "start": 483.21,
+      "end": 483.55,
+      "text": "delivering"
+    },
+    {
+      "start": 483.55,
+      "end": 483.81,
+      "text": "a"
+    },
+    {
+      "start": 483.81,
+      "end": 484.11,
+      "text": "talk."
+    },
+    {
+      "start": 484.25,
+      "end": 484.33,
+      "text": "So"
+    },
+    {
+      "start": 484.33,
+      "end": 484.73,
+      "text": "we're"
+    },
+    {
+      "start": 484.73,
+      "end": 484.73,
+      "text": "meeting"
+    },
+    {
+      "start": 487.1,
+      "end": 487.38,
+      "text": "with"
+    },
+    {
+      "start": 487.38,
+      "end": 487.58,
+      "text": "these"
+    },
+    {
+      "start": 487.58,
+      "end": 488.0,
+      "text": "people"
+    },
+    {
+      "start": 488.0,
+      "end": 488.26,
+      "text": "and"
+    },
+    {
+      "start": 488.26,
+      "end": 488.84,
+      "text": "Mango's"
+    },
+    {
+      "start": 488.84,
+      "end": 489.0,
+      "text": "got"
+    },
+    {
+      "start": 489.0,
+      "end": 489.5,
+      "text": "an"
+    },
+    {
+      "start": 489.5,
+      "end": 489.8,
+      "text": "innate"
+    },
+    {
+      "start": 489.8,
+      "end": 490.3,
+      "text": "attraction"
+    },
+    {
+      "start": 490.3,
+      "end": 490.62,
+      "text": "to"
+    },
+    {
+      "start": 490.62,
+      "end": 491.16,
+      "text": "kids"
+    },
+    {
+      "start": 491.16,
+      "end": 491.38,
+      "text": "and"
+    },
+    {
+      "start": 491.38,
+      "end": 491.52,
+      "text": "I'm"
+    },
+    {
+      "start": 491.52,
+      "end": 491.66,
+      "text": "not"
+    },
+    {
+      "start": 491.66,
+      "end": 491.8,
+      "text": "sure"
+    },
+    {
+      "start": 491.8,
+      "end": 491.94,
+      "text": "if"
+    },
+    {
+      "start": 491.94,
+      "end": 492.06,
+      "text": "it's"
+    },
+    {
+      "start": 492.06,
+      "end": 492.16,
+      "text": "the"
+    },
+    {
+      "start": 492.16,
+      "end": 492.48,
+      "text": "screams"
+    },
+    {
+      "start": 492.48,
+      "end": 492.7,
+      "text": "and"
+    },
+    {
+      "start": 492.7,
+      "end": 492.88,
+      "text": "high"
+    },
+    {
+      "start": 492.88,
+      "end": 493.08,
+      "text": "pitch"
+    },
+    {
+      "start": 493.08,
+      "end": 493.34,
+      "text": "calls"
+    },
+    {
+      "start": 493.34,
+      "end": 493.5,
+      "text": "but"
+    },
+    {
+      "start": 493.5,
+      "end": 493.78,
+      "text": "she's"
+    },
+    {
+      "start": 493.78,
+      "end": 494.14,
+      "text": "fascinated"
+    },
+    {
+      "start": 494.14,
+      "end": 494.54,
+      "text": "by"
+    },
+    {
+      "start": 494.54,
+      "end": 494.74,
+      "text": "them."
+    },
+    {
+      "start": 494.74,
+      "end": 495.32,
+      "text": "It"
+    },
+    {
+      "start": 495.32,
+      "end": 495.5,
+      "text": "could"
+    },
+    {
+      "start": 495.5,
+      "end": 495.94,
+      "text": "be"
+    },
+    {
+      "start": 495.94,
+      "end": 496.08,
+      "text": "the"
+    },
+    {
+      "start": 496.08,
+      "end": 496.26,
+      "text": "fact"
+    },
+    {
+      "start": 496.26,
+      "end": 496.54,
+      "text": "that"
+    },
+    {
+      "start": 496.54,
+      "end": 496.7,
+      "text": "the"
+    },
+    {
+      "start": 496.7,
+      "end": 496.92,
+      "text": "local"
+    },
+    {
+      "start": 496.92,
+      "end": 497.26,
+      "text": "school"
+    },
+    {
+      "start": 497.26,
+      "end": 497.56,
+      "text": "kids"
+    },
+    {
+      "start": 497.56,
+      "end": 497.78,
+      "text": "have"
+    },
+    {
+      "start": 497.78,
+      "end": 497.88,
+      "text": "a"
+    },
+    {
+      "start": 497.88,
+      "end": 498.04,
+      "text": "blue"
+    },
+    {
+      "start": 498.04,
+      "end": 498.14,
+      "text": "and"
+    },
+    {
+      "start": 498.14,
+      "end": 498.36,
+      "text": "yellow"
+    },
+    {
+      "start": 498.36,
+      "end": 498.94,
+      "text": "uniform."
+    },
+    {
+      "start": 499.98,
+      "end": 500.34,
+      "text": "So,"
+    },
+    {
+      "start": 500.78,
+      "end": 501.08,
+      "text": "she"
+    },
+    {
+      "start": 501.08,
+      "end": 501.3,
+      "text": "might"
+    },
+    {
+      "start": 501.3,
+      "end": 501.74,
+      "text": "think"
+    },
+    {
+      "start": 501.74,
+      "end": 501.96,
+      "text": "they're"
+    },
+    {
+      "start": 501.96,
+      "end": 502.12,
+      "text": "like"
+    },
+    {
+      "start": 502.12,
+      "end": 502.32,
+      "text": "a"
+    },
+    {
+      "start": 502.32,
+      "end": 502.46,
+      "text": "little"
+    },
+    {
+      "start": 502.46,
+      "end": 502.68,
+      "text": "flock"
+    },
+    {
+      "start": 502.68,
+      "end": 502.84,
+      "text": "on"
+    },
+    {
+      "start": 502.84,
+      "end": 502.92,
+      "text": "the"
+    },
+    {
+      "start": 502.92,
+      "end": 503.12,
+      "text": "course,"
+    },
+    {
+      "start": 503.28,
+      "end": 503.28,
+      "text": "but"
+    },
+    {
+      "start": 503.28,
+      "end": 503.62,
+      "text": "whatever"
+    },
+    {
+      "start": 503.62,
+      "end": 503.82,
+      "text": "it"
+    },
+    {
+      "start": 503.82,
+      "end": 504.36,
+      "text": "is,"
+    },
+    {
+      "start": 504.44,
+      "end": 504.46,
+      "text": "it"
+    },
+    {
+      "start": 504.46,
+      "end": 504.94,
+      "text": "engages"
+    },
+    {
+      "start": 504.94,
+      "end": 505.46,
+      "text": "this"
+    },
+    {
+      "start": 505.46,
+      "end": 506.6,
+      "text": "interaction."
+    },
+    {
+      "start": 507.9,
+      "end": 507.96,
+      "text": "I"
+    },
+    {
+      "start": 507.96,
+      "end": 508.14,
+      "text": "didn't"
+    },
+    {
+      "start": 508.14,
+      "end": 508.3,
+      "text": "know"
+    },
+    {
+      "start": 508.3,
+      "end": 508.42,
+      "text": "you"
+    },
+    {
+      "start": 508.42,
+      "end": 508.48,
+      "text": "were"
+    },
+    {
+      "start": 508.48,
+      "end": 508.64,
+      "text": "in"
+    },
+    {
+      "start": 508.64,
+      "end": 508.7,
+      "text": "town."
+    },
+    {
+      "start": 509.22,
+      "end": 509.24,
+      "text": "I"
+    },
+    {
+      "start": 509.24,
+      "end": 509.38,
+      "text": "got"
+    },
+    {
+      "start": 509.38,
+      "end": 509.5,
+      "text": "back"
+    },
+    {
+      "start": 509.5,
+      "end": 509.8,
+      "text": "enough"
+    },
+    {
+      "start": 509.8,
+      "end": 509.92,
+      "text": "to"
+    },
+    {
+      "start": 509.92,
+      "end": 510.12,
+      "text": "you."
+    },
+    {
+      "start": 510.38,
+      "end": 510.52,
+      "text": "I"
+    },
+    {
+      "start": 510.52,
+      "end": 510.64,
+      "text": "had"
+    },
+    {
+      "start": 510.64,
+      "end": 510.8,
+      "text": "no"
+    },
+    {
+      "start": 510.8,
+      "end": 511.08,
+      "text": "idea."
+    },
+    {
+      "start": 511.6,
+      "end": 511.72,
+      "text": "Yeah,"
+    },
+    {
+      "start": 511.88,
+      "end": 511.96,
+      "text": "sorry."
+    },
+    {
+      "start": 512.28,
+      "end": 512.28,
+      "text": "I"
+    },
+    {
+      "start": 512.28,
+      "end": 512.46,
+      "text": "meant"
+    },
+    {
+      "start": 512.46,
+      "end": 512.58,
+      "text": "to"
+    },
+    {
+      "start": 512.58,
+      "end": 512.68,
+      "text": "get"
+    },
+    {
+      "start": 512.68,
+      "end": 512.84,
+      "text": "into"
+    },
+    {
+      "start": 512.84,
+      "end": 512.92,
+      "text": "college."
+    },
+    {
+      "start": 512.94,
+      "end": 513.06,
+      "text": "Well,"
+    },
+    {
+      "start": 513.22,
+      "end": 513.5,
+      "text": "it's"
+    },
+    {
+      "start": 513.5,
+      "end": 513.62,
+      "text": "good"
+    },
+    {
+      "start": 513.62,
+      "end": 513.76,
+      "text": "to"
+    },
+    {
+      "start": 513.76,
+      "end": 513.96,
+      "text": "see"
+    },
+    {
+      "start": 513.96,
+      "end": 514.18,
+      "text": "you."
+    },
+    {
+      "start": 514.38,
+      "end": 514.38,
+      "text": "Thank"
+    },
+    {
+      "start": 514.38,
+      "end": 514.72,
+      "text": "you."
+    },
+    {
+      "start": 523.06,
+      "end": 523.3,
+      "text": "You're"
+    },
+    {
+      "start": 523.3,
+      "end": 523.46,
+      "text": "welcome."
+    },
+    {
+      "start": 524.38,
+      "end": 524.44,
+      "text": "Oh,"
+    },
+    {
+      "start": 524.62,
+      "end": 525.42,
+      "text": "I..."
+    },
+    {
+      "start": 541.55,
+      "end": 541.95,
+      "text": "We're"
+    },
+    {
+      "start": 541.95,
+      "end": 541.97,
+      "text": "gonna"
+    },
+    {
+      "start": 541.97,
+      "end": 542.09,
+      "text": "need"
+    },
+    {
+      "start": 542.09,
+      "end": 542.27,
+      "text": "these"
+    },
+    {
+      "start": 542.27,
+      "end": 542.45,
+      "text": "quicker."
+    },
+    {
+      "start": 542.65,
+      "end": 542.79,
+      "text": "Oh,"
+    },
+    {
+      "start": 542.81,
+      "end": 542.97,
+      "text": "okay."
+    },
+    {
+      "start": 543.13,
+      "end": 543.21,
+      "text": "Thanks."
+    },
+    {
+      "start": 545.73,
+      "end": 546.03,
+      "text": "Maybe"
+    },
+    {
+      "start": 546.03,
+      "end": 546.27,
+      "text": "we"
+    },
+    {
+      "start": 546.27,
+      "end": 546.39,
+      "text": "could"
+    },
+    {
+      "start": 546.39,
+      "end": 546.53,
+      "text": "have"
+    },
+    {
+      "start": 546.53,
+      "end": 546.63,
+      "text": "a"
+    },
+    {
+      "start": 546.63,
+      "end": 546.79,
+      "text": "coffee"
+    },
+    {
+      "start": 546.79,
+      "end": 547.05,
+      "text": "sometime."
+    },
+    {
+      "start": 547.43,
+      "end": 547.57,
+      "text": "Yeah,"
+    },
+    {
+      "start": 547.67,
+      "end": 547.71,
+      "text": "yeah."
+    },
+    {
+      "start": 547.77,
+      "end": 547.87,
+      "text": "No,"
+    },
+    {
+      "start": 547.89,
+      "end": 548.03,
+      "text": "that'd"
+    },
+    {
+      "start": 548.03,
+      "end": 548.13,
+      "text": "be"
+    },
+    {
+      "start": 548.13,
+      "end": 548.35,
+      "text": "great."
+    },
+    {
+      "start": 548.35,
+      "end": 548.53,
+      "text": "Alright,"
+    },
+    {
+      "start": 549.23,
+      "end": 549.61,
+      "text": "alright,"
+    },
+    {
+      "start": 549.81,
+      "end": 549.91,
+      "text": "there"
+    },
+    {
+      "start": 549.91,
+      "end": 549.97,
+      "text": "you"
+    },
+    {
+      "start": 549.97,
+      "end": 550.11,
+      "text": "go."
+    },
+    {
+      "start": 550.43,
+      "end": 550.45,
+      "text": "Okay,"
+    },
+    {
+      "start": 550.85,
+      "end": 551.21,
+      "text": "thanks."
+    },
+    {
+      "start": 552.85,
+      "end": 553.31,
+      "text": "Alright,"
+    },
+    {
+      "start": 553.31,
+      "end": 553.77,
+      "text": "it's"
+    },
+    {
+      "start": 553.77,
+      "end": 553.77,
+      "text": "good"
+    },
+    {
+      "start": 553.77,
+      "end": 553.97,
+      "text": "to"
+    },
+    {
+      "start": 553.97,
+      "end": 554.13,
+      "text": "see"
+    },
+    {
+      "start": 554.13,
+      "end": 554.36,
+      "text": "you."
+    },
+    {
+      "start": 555.11,
+      "end": 555.53,
+      "text": "It's"
+    },
+    {
+      "start": 555.53,
+      "end": 555.53,
+      "text": "good"
+    },
+    {
+      "start": 555.53,
+      "end": 555.53,
+      "text": "to"
+    },
+    {
+      "start": 555.53,
+      "end": 555.63,
+      "text": "see"
+    },
+    {
+      "start": 555.63,
+      "end": 556.55,
+      "text": "you."
+    },
+    {
+      "start": 561.37,
+      "end": 561.47,
+      "text": "This"
+    },
+    {
+      "start": 561.47,
+      "end": 562.27,
+      "text": "is"
+    },
+    {
+      "start": 562.27,
+      "end": 562.41,
+      "text": "a"
+    },
+    {
+      "start": 562.41,
+      "end": 562.61,
+      "text": "woman"
+    },
+    {
+      "start": 562.61,
+      "end": 563.13,
+      "text": "smiling."
+    },
+    {
+      "start": 566.26,
+      "end": 566.52,
+      "text": "This"
+    },
+    {
+      "start": 566.52,
+      "end": 566.68,
+      "text": "is"
+    },
+    {
+      "start": 566.68,
+      "end": 566.82,
+      "text": "a"
+    },
+    {
+      "start": 566.82,
+      "end": 567.1,
+      "text": "blackout."
+    }
+  ],
+  "sentences": [
+    {
+      "number": 1,
+      "first_word": 0,
+      "last_word": 9,
+      "start": 12.85,
+      "end": 16.01,
+      "text": "My name's Simon Stone, and this is a bare stage."
+    },
+    {
+      "number": 2,
+      "first_word": 10,
+      "last_word": 23,
+      "start": 17.79,
+      "end": 22.21,
+      "text": "Theatre director Peter Brook opened his seminal book, The Empty Space, with this statement."
+    },
+    {
+      "number": 3,
+      "first_word": 24,
+      "last_word": 35,
+      "start": 23.17,
+      "end": 26.01,
+      "text": "I can take any empty space and call it a bare stage."
+    },
+    {
+      "number": 4,
+      "first_word": 36,
+      "last_word": 63,
+      "start": 26.85,
+      "end": 33.47,
+      "text": "A man walks across this empty space while someone else is watching him, and this is all that is needed for an act of theatre to be engaged."
+    },
+    {
+      "number": 5,
+      "first_word": 64,
+      "last_word": 73,
+      "start": 45.55,
+      "end": 47.89,
+      "text": "There, you all just engaged in an act of theatre."
+    },
+    {
+      "number": 6,
+      "first_word": 74,
+      "last_word": 83,
+      "start": 50.77,
+      "end": 54.59,
+      "text": "Emptiness is an unnatural but common state for a theatre."
+    },
+    {
+      "number": 7,
+      "first_word": 84,
+      "last_word": 100,
+      "start": 54.59,
+      "end": 61.15,
+      "text": "before the theatre makers come to transform it with design, movement and language, the stage is bare."
+    },
+    {
+      "number": 8,
+      "first_word": 101,
+      "last_word": 119,
+      "start": 61.91,
+      "end": 67.01,
+      "text": "Before an audience arrives in the auditorium, it's just an empty set of chairs waiting to be sat in."
+    },
+    {
+      "number": 9,
+      "first_word": 120,
+      "last_word": 133,
+      "start": 67.59,
+      "end": 72.03,
+      "text": "These two spaces face each other without humans to make sense of them yet."
+    },
+    {
+      "number": 10,
+      "first_word": 134,
+      "last_word": 145,
+      "start": 72.89,
+      "end": 76.51,
+      "text": "There's a sadness to an empty theatre, to its not yet being."
+    },
+    {
+      "number": 11,
+      "first_word": 146,
+      "last_word": 164,
+      "start": 77.15,
+      "end": 82.69,
+      "text": "But there's also an exhilarating sense of potential, a sense that anything at all could unfold in this space."
+    },
+    {
+      "number": 12,
+      "first_word": 165,
+      "last_word": 173,
+      "start": 83.37,
+      "end": 85.57,
+      "text": "and that's what I want to look at today."
+    },
+    {
+      "number": 13,
+      "first_word": 174,
+      "last_word": 192,
+      "start": 86.27,
+      "end": 92.87,
+      "text": "The genesis of a moment of theatre, the first principles of the art form, what theatre is capable of."
+    },
+    {
+      "number": 14,
+      "first_word": 193,
+      "last_word": 199,
+      "start": 93.81,
+      "end": 96.69,
+      "text": "So, you're all watching an empty stage."
+    },
+    {
+      "number": 15,
+      "first_word": 200,
+      "last_word": 208,
+      "start": 97.69,
+      "end": 100.31,
+      "text": "This is what happens when someone walks onto it."
+    },
+    {
+      "number": 16,
+      "first_word": 209,
+      "last_word": 214,
+      "start": 107.61,
+      "end": 109.33,
+      "text": "This is the actor up close."
+    },
+    {
+      "number": 17,
+      "first_word": 215,
+      "last_word": 221,
+      "start": 112.95,
+      "end": 114.59,
+      "text": "This is him facing the back corner."
+    },
+    {
+      "number": 18,
+      "first_word": 222,
+      "last_word": 233,
+      "start": 119.16,
+      "end": 121.84,
+      "text": "This is him lying face down in the middle of the stage."
+    },
+    {
+      "number": 19,
+      "first_word": 234,
+      "last_word": 247,
+      "start": 128.16,
+      "end": 131.7,
+      "text": "This is him speaking, this is him telling us what he had for breakfast."
+    },
+    {
+      "number": 20,
+      "first_word": 248,
+      "last_word": 255,
+      "start": 132.04,
+      "end": 133.98,
+      "text": "Two poached eggs and a slice of toast."
+    },
+    {
+      "number": 21,
+      "first_word": 256,
+      "last_word": 271,
+      "start": 135.98,
+      "end": 139.58,
+      "text": "This is him telling us what he had for breakfast with his face turned to us."
+    },
+    {
+      "number": 22,
+      "first_word": 272,
+      "last_word": 279,
+      "start": 139.88,
+      "end": 141.98,
+      "text": "Two poached eggs and a slice of toast."
+    },
+    {
+      "number": 23,
+      "first_word": 280,
+      "last_word": 284,
+      "start": 142.9,
+      "end": 144.18,
+      "text": "This is him standing up."
+    },
+    {
+      "number": 24,
+      "first_word": 285,
+      "last_word": 297,
+      "start": 146.48,
+      "end": 149.4,
+      "text": "This is what it looks like when only half the stage is lit."
+    },
+    {
+      "number": 25,
+      "first_word": 298,
+      "last_word": 311,
+      "start": 153.9,
+      "end": 157.1,
+      "text": "This is what it looks like when only quarter of the stage is lit."
+    },
+    {
+      "number": 26,
+      "first_word": 312,
+      "last_word": 326,
+      "start": 159.66,
+      "end": 163.5,
+      "text": "This is what the stage looks like when only the person on it is lit."
+    },
+    {
+      "number": 27,
+      "first_word": 327,
+      "last_word": 338,
+      "start": 163.5,
+      "end": 175.05,
+      "text": "when only his face is lit, when only his lips are lit."
+    },
+    {
+      "number": 28,
+      "first_word": 339,
+      "last_word": 354,
+      "start": 179.07,
+      "end": 182.03,
+      "text": "This is what his lips look like when he tells us what he had for breakfast."
+    },
+    {
+      "number": 29,
+      "first_word": 355,
+      "last_word": 362,
+      "start": 182.27,
+      "end": 184.01,
+      "text": "Two poached eggs and a slice of toast."
+    },
+    {
+      "number": 30,
+      "first_word": 363,
+      "last_word": 371,
+      "start": 184.87,
+      "end": 188.11,
+      "text": "This is the actor lit only from one side."
+    },
+    {
+      "number": 31,
+      "first_word": 372,
+      "last_word": 380,
+      "start": 190.07,
+      "end": 192.43,
+      "text": "This is the actor lit from the other side."
+    },
+    {
+      "number": 32,
+      "first_word": 381,
+      "last_word": 389,
+      "start": 194.13,
+      "end": 196.29,
+      "text": "This is the actor lit in a different colour."
+    },
+    {
+      "number": 33,
+      "first_word": 390,
+      "last_word": 401,
+      "start": 198.56,
+      "end": 201.44,
+      "text": "This is him lit in one colour and the stage in another."
+    },
+    {
+      "number": 34,
+      "first_word": 402,
+      "last_word": 407,
+      "start": 203.89,
+      "end": 205.29,
+      "text": "This is the actor in darkness."
+    },
+    {
+      "number": 35,
+      "first_word": 408,
+      "last_word": 419,
+      "start": 207.46,
+      "end": 210.22,
+      "text": "This is him in darkness telling us what he had for breakfast."
+    },
+    {
+      "number": 36,
+      "first_word": 420,
+      "last_word": 427,
+      "start": 211.64,
+      "end": 213.4,
+      "text": "Two poached eggs and a slice of toast."
+    },
+    {
+      "number": 37,
+      "first_word": 428,
+      "last_word": 432,
+      "start": 214.28,
+      "end": 216.02,
+      "text": "Oh and some crispy bacon."
+    },
+    {
+      "number": 38,
+      "first_word": 433,
+      "last_word": 440,
+      "start": 217.42,
+      "end": 219.24,
+      "text": "This is a light coming from the wings."
+    },
+    {
+      "number": 39,
+      "first_word": 441,
+      "last_word": 447,
+      "start": 222.1,
+      "end": 223.86,
+      "text": "This is the actor walking towards it."
+    },
+    {
+      "number": 40,
+      "first_word": 448,
+      "last_word": 453,
+      "start": 228.76,
+      "end": 230.84,
+      "text": "This is a newly -bare stage."
+    },
+    {
+      "number": 41,
+      "first_word": 454,
+      "last_word": 470,
+      "start": 234.01,
+      "end": 237.77,
+      "text": "This is the high -pitched noise that's been on since the beginning of the talk turning off."
+    },
+    {
+      "number": 42,
+      "first_word": 471,
+      "last_word": 479,
+      "start": 241.54,
+      "end": 244.14,
+      "text": "This is a different actor walking across the stage."
+    },
+    {
+      "number": 43,
+      "first_word": 480,
+      "last_word": 489,
+      "start": 253.38,
+      "end": 257.38,
+      "text": "This is two people passing each other on a stage."
+    },
+    {
+      "number": 44,
+      "first_word": 490,
+      "last_word": 516,
+      "start": 265.49,
+      "end": 273.65,
+      "text": "This is them passing each other on a stage, making brief eye contact, smiling, then one of them looking back over their shoulder as they walk away."
+    },
+    {
+      "number": 45,
+      "first_word": 517,
+      "last_word": 543,
+      "start": 276.67,
+      "end": 290.31,
+      "text": "This is them passing each other, making eye contact, smiling, both looking over their shoulders, looking away, stopping, looking back, smiling again, and one of them speaking."
+    },
+    {
+      "number": 46,
+      "first_word": 544,
+      "last_word": 544,
+      "start": 290.31,
+      "end": 291.17,
+      "text": "Anita."
+    },
+    {
+      "number": 47,
+      "first_word": 545,
+      "last_word": 548,
+      "start": 292.01,
+      "end": 293.19,
+      "text": "And the other replying."
+    },
+    {
+      "number": 48,
+      "first_word": 549,
+      "last_word": 549,
+      "start": 293.71,
+      "end": 293.97,
+      "text": "Ewan?"
+    },
+    {
+      "number": 49,
+      "first_word": 550,
+      "last_word": 550,
+      "start": 294.11,
+      "end": 294.37,
+      "text": "Yeah."
+    },
+    {
+      "number": 50,
+      "first_word": 551,
+      "last_word": 553,
+      "start": 295.15,
+      "end": 295.93,
+      "text": "Oh my god."
+    },
+    {
+      "number": 51,
+      "first_word": 554,
+      "last_word": 554,
+      "start": 296.21,
+      "end": 296.31,
+      "text": "Yeah."
+    },
+    {
+      "number": 52,
+      "first_word": 555,
+      "last_word": 555,
+      "start": 296.53,
+      "end": 296.97,
+      "text": "Wow."
+    },
+    {
+      "number": 53,
+      "first_word": 556,
+      "last_word": 562,
+      "start": 297.35,
+      "end": 298.21,
+      "text": "I didn't know you were in town."
+    },
+    {
+      "number": 54,
+      "first_word": 563,
+      "last_word": 567,
+      "start": 298.33,
+      "end": 299.45,
+      "text": "I got back last year."
+    },
+    {
+      "number": 55,
+      "first_word": 568,
+      "last_word": 571,
+      "start": 299.55,
+      "end": 300.13,
+      "text": "I had no idea."
+    },
+    {
+      "number": 56,
+      "first_word": 572,
+      "last_word": 573,
+      "start": 300.47,
+      "end": 301.23,
+      "text": "Yeah, sorry."
+    },
+    {
+      "number": 57,
+      "first_word": 574,
+      "last_word": 579,
+      "start": 301.43,
+      "end": 302.37,
+      "text": "I meant to get in touch."
+    },
+    {
+      "number": 58,
+      "first_word": 580,
+      "last_word": 584,
+      "start": 302.53,
+      "end": 303.33,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 59,
+      "first_word": 585,
+      "last_word": 585,
+      "start": 303.73,
+      "end": 304.17,
+      "text": "Yeah."
+    },
+    {
+      "number": 60,
+      "first_word": 586,
+      "last_word": 596,
+      "start": 305.21,
+      "end": 308.19,
+      "text": "This is the same conversation with her holding another man's hand."
+    },
+    {
+      "number": 61,
+      "first_word": 597,
+      "last_word": 597,
+      "start": 315.08,
+      "end": 315.46,
+      "text": "Anita."
+    },
+    {
+      "number": 62,
+      "first_word": 598,
+      "last_word": 598,
+      "start": 316.18,
+      "end": 316.6,
+      "text": "Ewan."
+    },
+    {
+      "number": 63,
+      "first_word": 599,
+      "last_word": 599,
+      "start": 316.66,
+      "end": 316.88,
+      "text": "Yeah."
+    },
+    {
+      "number": 64,
+      "first_word": 600,
+      "last_word": 602,
+      "start": 317.44,
+      "end": 318.04,
+      "text": "Oh my god."
+    },
+    {
+      "number": 65,
+      "first_word": 603,
+      "last_word": 603,
+      "start": 318.12,
+      "end": 318.36,
+      "text": "Yeah."
+    },
+    {
+      "number": 66,
+      "first_word": 604,
+      "last_word": 604,
+      "start": 318.56,
+      "end": 318.84,
+      "text": "Wow."
+    },
+    {
+      "number": 67,
+      "first_word": 605,
+      "last_word": 611,
+      "start": 321.63,
+      "end": 323.15,
+      "text": "I didn't know you were in town."
+    },
+    {
+      "number": 68,
+      "first_word": 612,
+      "last_word": 616,
+      "start": 323.55,
+      "end": 324.75,
+      "text": "I got back last year."
+    },
+    {
+      "number": 69,
+      "first_word": 617,
+      "last_word": 620,
+      "start": 324.89,
+      "end": 325.61,
+      "text": "I had no idea."
+    },
+    {
+      "number": 70,
+      "first_word": 621,
+      "last_word": 623,
+      "start": 325.95,
+      "end": 326.63,
+      "text": "Yeah, Yeah, sorry."
+    },
+    {
+      "number": 71,
+      "first_word": 624,
+      "last_word": 629,
+      "start": 327.27,
+      "end": 328.39,
+      "text": "I meant to get in touch."
+    },
+    {
+      "number": 72,
+      "first_word": 630,
+      "last_word": 634,
+      "start": 329.25,
+      "end": 330.05,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 73,
+      "first_word": 635,
+      "last_word": 635,
+      "start": 330.43,
+      "end": 330.77,
+      "text": "Yeah."
+    },
+    {
+      "number": 74,
+      "first_word": 636,
+      "last_word": 646,
+      "start": 331.95,
+      "end": 333.97,
+      "text": "This is what happens if he's with a group of friends."
+    },
+    {
+      "number": 75,
+      "first_word": 647,
+      "last_word": 647,
+      "start": 342.46,
+      "end": 342.64,
+      "text": "Anita?"
+    },
+    {
+      "number": 76,
+      "first_word": 648,
+      "last_word": 648,
+      "start": 344.1,
+      "end": 344.5,
+      "text": "Ewan."
+    },
+    {
+      "number": 77,
+      "first_word": 649,
+      "last_word": 649,
+      "start": 344.6,
+      "end": 344.82,
+      "text": "Yeah."
+    },
+    {
+      "number": 78,
+      "first_word": 650,
+      "last_word": 652,
+      "start": 345.02,
+      "end": 345.62,
+      "text": "Oh, my God."
+    },
+    {
+      "number": 79,
+      "first_word": 653,
+      "last_word": 653,
+      "start": 345.88,
+      "end": 346.08,
+      "text": "Yeah?"
+    },
+    {
+      "number": 80,
+      "first_word": 654,
+      "last_word": 654,
+      "start": 346.36,
+      "end": 346.72,
+      "text": "Wow."
+    },
+    {
+      "number": 81,
+      "first_word": 655,
+      "last_word": 661,
+      "start": 347.14,
+      "end": 348.4,
+      "text": "I didn't know you were in town."
+    },
+    {
+      "number": 82,
+      "first_word": 662,
+      "last_word": 666,
+      "start": 348.58,
+      "end": 349.54,
+      "text": "I got back last year."
+    },
+    {
+      "number": 83,
+      "first_word": 667,
+      "last_word": 670,
+      "start": 349.64,
+      "end": 350.18,
+      "text": "I had no idea."
+    },
+    {
+      "number": 84,
+      "first_word": 671,
+      "last_word": 672,
+      "start": 350.38,
+      "end": 350.82,
+      "text": "Yeah, sorry."
+    },
+    {
+      "number": 85,
+      "first_word": 673,
+      "last_word": 678,
+      "start": 350.9,
+      "end": 351.7,
+      "text": "I meant to get in touch."
+    },
+    {
+      "number": 86,
+      "first_word": 679,
+      "last_word": 683,
+      "start": 354.76,
+      "end": 355.62,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 87,
+      "first_word": 684,
+      "last_word": 684,
+      "start": 356.1,
+      "end": 356.1,
+      "text": "Yeah."
+    },
+    {
+      "number": 88,
+      "first_word": 685,
+      "last_word": 698,
+      "start": 358.91,
+      "end": 362.91,
+      "text": "And this is what happens if the same conversation happens in a crowded place."
+    },
+    {
+      "number": 89,
+      "first_word": 699,
+      "last_word": 709,
+      "start": 404.71,
+      "end": 407.99,
+      "text": "This is also what 63 people look like on a stage."
+    },
+    {
+      "number": 90,
+      "first_word": 710,
+      "last_word": 723,
+      "start": 407.99,
+      "end": 426.95,
+      "text": "Okay, so this is what happens if we raise the volume of their conversation."
+    },
+    {
+      "number": 91,
+      "first_word": 724,
+      "last_word": 724,
+      "start": 427.87,
+      "end": 428.27,
+      "text": "God!"
+    },
+    {
+      "number": 92,
+      "first_word": 725,
+      "last_word": 725,
+      "start": 428.99,
+      "end": 429.35,
+      "text": "Wow."
+    },
+    {
+      "number": 93,
+      "first_word": 726,
+      "last_word": 732,
+      "start": 429.63,
+      "end": 430.49,
+      "text": "I didn't know you were in town."
+    },
+    {
+      "number": 94,
+      "first_word": 733,
+      "last_word": 737,
+      "start": 430.67,
+      "end": 431.71,
+      "text": "I got back last year."
+    },
+    {
+      "number": 95,
+      "first_word": 738,
+      "last_word": 741,
+      "start": 431.73,
+      "end": 432.41,
+      "text": "I had no idea."
+    },
+    {
+      "number": 96,
+      "first_word": 742,
+      "last_word": 743,
+      "start": 432.61,
+      "end": 433.05,
+      "text": "Yeah, sorry."
+    },
+    {
+      "number": 97,
+      "first_word": 744,
+      "last_word": 749,
+      "start": 433.15,
+      "end": 434.01,
+      "text": "I meant to get in touch."
+    },
+    {
+      "number": 98,
+      "first_word": 750,
+      "last_word": 754,
+      "start": 434.23,
+      "end": 435.15,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 99,
+      "first_word": 755,
+      "last_word": 755,
+      "start": 435.21,
+      "end": 435.55,
+      "text": "Yeah."
+    },
+    {
+      "number": 100,
+      "first_word": 756,
+      "last_word": 774,
+      "start": 439.6,
+      "end": 444.7,
+      "text": "This is what happens if the whole scene sounds, what the whole scene sounds like with a romantic underscore."
+    },
+    {
+      "number": 101,
+      "first_word": 775,
+      "last_word": 775,
+      "start": 447.15,
+      "end": 447.33,
+      "text": "Anita."
+    },
+    {
+      "number": 102,
+      "first_word": 776,
+      "last_word": 776,
+      "start": 448.73,
+      "end": 449.13,
+      "text": "Ewan."
+    },
+    {
+      "number": 103,
+      "first_word": 777,
+      "last_word": 782,
+      "start": 452.98,
+      "end": 454.88,
+      "text": "Or with an avant -garde soundscape."
+    },
+    {
+      "number": 104,
+      "first_word": 783,
+      "last_word": 784,
+      "start": 456.4,
+      "end": 457.12,
+      "text": "Yeah, sorry."
+    },
+    {
+      "number": 105,
+      "first_word": 785,
+      "last_word": 790,
+      "start": 457.38,
+      "end": 458.24,
+      "text": "I meant to get in touch."
+    },
+    {
+      "number": 106,
+      "first_word": 791,
+      "last_word": 795,
+      "start": 458.74,
+      "end": 459.62,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 107,
+      "first_word": 796,
+      "last_word": 802,
+      "start": 459.62,
+      "end": 463.3,
+      "text": "Or if it's set at a party."
+    },
+    {
+      "number": 108,
+      "first_word": 803,
+      "last_word": 805,
+      "start": 465.22,
+      "end": 466.18,
+      "text": "Oh my God!"
+    },
+    {
+      "number": 109,
+      "first_word": 806,
+      "last_word": 812,
+      "start": 467.18,
+      "end": 468.46,
+      "text": "I didn't know you were in town."
+    },
+    {
+      "number": 110,
+      "first_word": 813,
+      "last_word": 817,
+      "start": 468.58,
+      "end": 469.58,
+      "text": "I got my glass gear."
+    },
+    {
+      "number": 111,
+      "first_word": 818,
+      "last_word": 822,
+      "start": 469.64,
+      "end": 470.54,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 112,
+      "first_word": 823,
+      "last_word": 839,
+      "start": 474.42,
+      "end": 482.63,
+      "text": "And this is what happens if the whole scene takes place with the crowd watching a talk."
+    },
+    {
+      "number": 113,
+      "first_word": 840,
+      "last_word": 843,
+      "start": 483.03,
+      "end": 484.11,
+      "text": "Someone delivering a talk."
+    },
+    {
+      "number": 114,
+      "first_word": 844,
+      "last_word": 874,
+      "start": 484.25,
+      "end": 494.74,
+      "text": "So we're meeting with these people and Mango's got an innate attraction to kids and I'm not sure if it's the screams and high pitch calls but she's fascinated by them."
+    },
+    {
+      "number": 115,
+      "first_word": 875,
+      "last_word": 890,
+      "start": 494.74,
+      "end": 498.94,
+      "text": "It could be the fact that the local school kids have a blue and yellow uniform."
+    },
+    {
+      "number": 116,
+      "first_word": 891,
+      "last_word": 910,
+      "start": 499.98,
+      "end": 506.6,
+      "text": "So, she might think they're like a little flock on the course, but whatever it is, it engages this interaction."
+    },
+    {
+      "number": 117,
+      "first_word": 911,
+      "last_word": 917,
+      "start": 507.9,
+      "end": 508.7,
+      "text": "I didn't know you were in town."
+    },
+    {
+      "number": 118,
+      "first_word": 918,
+      "last_word": 923,
+      "start": 509.22,
+      "end": 510.12,
+      "text": "I got back enough to you."
+    },
+    {
+      "number": 119,
+      "first_word": 924,
+      "last_word": 927,
+      "start": 510.38,
+      "end": 511.08,
+      "text": "I had no idea."
+    },
+    {
+      "number": 120,
+      "first_word": 928,
+      "last_word": 929,
+      "start": 511.6,
+      "end": 511.96,
+      "text": "Yeah, sorry."
+    },
+    {
+      "number": 121,
+      "first_word": 930,
+      "last_word": 935,
+      "start": 512.28,
+      "end": 512.92,
+      "text": "I meant to get into college."
+    },
+    {
+      "number": 122,
+      "first_word": 936,
+      "last_word": 941,
+      "start": 512.94,
+      "end": 514.18,
+      "text": "Well, it's good to see you."
+    },
+    {
+      "number": 123,
+      "first_word": 942,
+      "last_word": 943,
+      "start": 514.38,
+      "end": 514.72,
+      "text": "Thank you."
+    },
+    {
+      "number": 124,
+      "first_word": 944,
+      "last_word": 945,
+      "start": 523.06,
+      "end": 523.46,
+      "text": "You're welcome."
+    },
+    {
+      "number": 125,
+      "first_word": 946,
+      "last_word": 947,
+      "start": 524.38,
+      "end": 525.42,
+      "text": "Oh, I..."
+    },
+    {
+      "number": 126,
+      "first_word": 948,
+      "last_word": 952,
+      "start": 541.55,
+      "end": 542.45,
+      "text": "We're gonna need these quicker."
+    },
+    {
+      "number": 127,
+      "first_word": 953,
+      "last_word": 954,
+      "start": 542.65,
+      "end": 542.97,
+      "text": "Oh, okay."
+    },
+    {
+      "number": 128,
+      "first_word": 955,
+      "last_word": 955,
+      "start": 543.13,
+      "end": 543.21,
+      "text": "Thanks."
+    },
+    {
+      "number": 129,
+      "first_word": 956,
+      "last_word": 962,
+      "start": 545.73,
+      "end": 547.05,
+      "text": "Maybe we could have a coffee sometime."
+    },
+    {
+      "number": 130,
+      "first_word": 963,
+      "last_word": 964,
+      "start": 547.43,
+      "end": 547.71,
+      "text": "Yeah, yeah."
+    },
+    {
+      "number": 131,
+      "first_word": 965,
+      "last_word": 968,
+      "start": 547.77,
+      "end": 548.35,
+      "text": "No, that'd be great."
+    },
+    {
+      "number": 132,
+      "first_word": 969,
+      "last_word": 973,
+      "start": 548.35,
+      "end": 550.11,
+      "text": "Alright, alright, there you go."
+    },
+    {
+      "number": 133,
+      "first_word": 974,
+      "last_word": 975,
+      "start": 550.43,
+      "end": 551.21,
+      "text": "Okay, thanks."
+    },
+    {
+      "number": 134,
+      "first_word": 976,
+      "last_word": 981,
+      "start": 552.85,
+      "end": 554.36,
+      "text": "Alright, it's good to see you."
+    },
+    {
+      "number": 135,
+      "first_word": 982,
+      "last_word": 986,
+      "start": 555.11,
+      "end": 556.55,
+      "text": "It's good to see you."
+    },
+    {
+      "number": 136,
+      "first_word": 987,
+      "last_word": 991,
+      "start": 561.37,
+      "end": 563.13,
+      "text": "This is a woman smiling."
+    },
+    {
+      "number": 137,
+      "first_word": 992,
+      "last_word": 995,
+      "start": 566.26,
+      "end": 567.1,
+      "text": "This is a blackout."
+    }
+  ]
+}
