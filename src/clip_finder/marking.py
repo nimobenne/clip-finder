@@ -59,7 +59,7 @@ Set the first and last sentence, explain your choice, then add the moment.</p>
 <p id="status" role="status" aria-live="polite"></p>
 <p>Export saves <strong>__NAME__.json</strong>. Move it into
 <code>data/marks/__NAME__.json</code> in this project. The page never uploads anything.
-Keep this page open until you export. Refreshing clears unsaved marks.</p>
+Keep this page open until you export. Refreshing clears marks you have not exported.</p>
 <h2>Your moments</h2><ol id="marks"></ol></section>
 <section aria-label="Numbered sentences"><h2>Sentences</h2><div id="sentences"></div></section>
 </div></main>
@@ -70,7 +70,8 @@ const data=JSON.parse(document.getElementById('data').textContent);
 const player=document.getElementById('video'), sentenceList=document.getElementById('sentences');
 const status=document.getElementById('status'), reason=document.getElementById('reason');
 let selected=null, first=null, last=null, stopAt=null;
-const marks=[];
+const marks=[]; let unsaved=false;
+addEventListener('beforeunload',event=>{if(unsaved)event.preventDefault()});
 function say(text){status.textContent=text}
 function refresh(){
   document.getElementById('range').textContent=first&&last?
@@ -125,7 +126,7 @@ document.getElementById('add').onclick=()=>{
     return say('This overlaps an existing moment.');
   marks.push({start_sentence:first.number,end_sentence:last.number,
     start:first.start,end:last.end,reason:reason.value.trim()});
-  showMarks();reason.value='';say('Moment added. Export when you finish.');
+  unsaved=true;showMarks();reason.value='';say('Moment added. Export when you finish.');
 };
 document.getElementById('export').onclick=()=>{
   if(!marks.length)return say('Add at least one moment before exporting.');
@@ -134,7 +135,7 @@ document.getElementById('export').onclick=()=>{
   const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)+'\\n'],
     {type:'application/json'}));
   const link=document.createElement('a');link.href=url;link.download=data.video_id+'.json';
-  link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  link.click();unsaved=false;setTimeout(()=>URL.revokeObjectURL(url),1000);
   say('Exported. Move the file to data/marks/.');
 };
 </script></html>

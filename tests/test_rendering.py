@@ -21,6 +21,14 @@ def test_ass_groups_use_relative_word_times_and_safe_area():
     assert "{\\" not in text
 
 
+def test_split_word_pieces_stay_joined_in_captions():
+    words = [Word(0, 1, "$100"), Word(1, 2, ",000"), Word(2, 3, "gluten"), Word(3, 4, "-free"),
+             Word(4, 5, "is"), Word(5, 6, "50"), Word(6, 7, "%"), Word(7, 8, "R"),
+             Word(8, 9, "&D.")]
+    text = ass_captions(words, 0, 9)
+    assert ",,$100,000 gluten-free is 50% R&D." in text
+
+
 def test_ass_control_characters_cannot_inject_styles_or_new_events():
     assert escape_ass("a{\\pos(0,0)}\nb\\Nc") == "a(pos(0,0)) bNc"
 

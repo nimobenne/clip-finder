@@ -2,6 +2,7 @@
 
 import json
 import math
+import re
 import subprocess
 import uuid
 from dataclasses import asdict
@@ -55,6 +56,18 @@ def ass_time(seconds: float) -> str:
     return f"{hours}:{minutes:02}:{secs:02}.{centis:02}"
 
 
+def join_pieces(words: list[Word]) -> list[Word]:
+    """Whisper splits "$100,000" and "gluten-free" into pieces; caption them as one word."""
+    joined: list[Word] = []
+    for word in words:
+        if joined and re.match(r"%|[,.&-]\w", word.text):
+            last = joined[-1]
+            joined[-1] = Word(last.start, word.end, last.text + word.text)
+        else:
+            joined.append(word)
+    return joined
+
+
 def ass_captions(words: list[Word], start: float, end: float) -> str:
     header = """[Script Info]
 ScriptType: v4.00+
@@ -70,9 +83,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """  # noqa: E501 - ASS format and style records must occupy one line.
     groups: list[list[Word]] = []
     current: list[Word] = []
-    for word in words:
-        if word.start < start or word.end > end:
-            continue
+    for word in join_pieces([w for w in words if w.start >= start and w.end <= end]):
         if current and (len(current) >= 5
                         or len(" ".join(w.text for w in [*current, word])) > 32
                         or word.start - current[-1].end > 0.45):
