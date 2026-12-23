@@ -1,7 +1,7 @@
 import sys
 
 import pytest
-from anthropic import AnthropicError
+from openai import OpenAIError
 
 from clip_finder.cli import main
 from clip_finder.sources import write_json
@@ -16,7 +16,7 @@ def test_api_configuration_failure_is_a_clear_cli_error(tmp_path, monkeypatch, c
     monkeypatch.setattr("clip_finder.cli.transcribe", lambda *args: transcript)
 
     def fake_missing_key(*args, **kwargs):
-        raise AnthropicError("No API credential supplied (fake test error)")
+        raise OpenAIError("No API credential supplied (fake test error)")
 
     monkeypatch.setattr("clip_finder.cli.pick", fake_missing_key)
     monkeypatch.setattr(sys, "argv", ["clip-finder", "make", str(video)])

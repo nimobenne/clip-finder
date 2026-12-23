@@ -2,7 +2,7 @@ import argparse
 import json
 from pathlib import Path
 
-from anthropic import AnthropicError
+from openai import OpenAIError
 
 from clip_finder.marking import mark_page
 from clip_finder.picking import pick, validate_saved_picks
@@ -89,5 +89,5 @@ def main() -> None:
                     clips = validate_saved_picks(stored, sentences, transcript["media_sha1"])
                 folder = render(path, transcript, clips, args.x_offset, selection=selection)
                 print(f"Rendered: {folder}")
-    except (ValueError, OSError, AnthropicError) as error:
+    except (ValueError, OSError, OpenAIError) as error:
         parser.exit(1, f"Error: {error}\n")

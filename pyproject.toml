@@ -3,7 +3,10 @@ name = "clip-finder"
 version = "0.1.0"
 description = "Find and render sentence-aligned clips from talking videos."
 requires-python = ">=3.12,<3.13"
-dependencies = ["anthropic>=2,<3", "faster-whisper>=1.2,<2"]
+dependencies = [
+ "faster-whisper>=1.2,<2",
+ "openai>=2",
+]
 
 [tool.uv]
 # faster-whisper 1.2.1 still passes metadata_errors to av.open.

@@ -8,7 +8,7 @@ owner approves publishing.
 flowchart LR
     V[Local video] --> W[Whisper word timings]
     W --> S[Numbered sentences]
-    S --> P[Claude suggests sentence ranges]
+    S --> P[GPT-6 Luna suggests sentence ranges]
     P --> C[Code checks ranges and budget]
     C --> R[ffmpeg crop and captions]
     S --> M[Owner marks moments before seeing picks]
@@ -58,7 +58,7 @@ marking page contains no picks. Only the owner creates these annotations.
 
 ## Pick and render
 
-Provide `ANTHROPIC_API_KEY` in your shell environment for picking. Do not put a key
+Provide `OPENAI_API_KEY` in your shell environment for picking. Do not put a key
 in the repository. The CLI does not load `.env` files.
 
 ```sh
@@ -80,13 +80,14 @@ reply gets one corrective retry. A second bad reply fails before any new picks
 or clips are written. All generation attempts save tokens, estimated dollars,
 latency and status under `data/runs/`.
 
-`CLIP_FINDER_MODEL` defaults to `claude-haiku-5-5`. The known rate is $0.10 per
-million input tokens and $0.50 per million output tokens, for prompts up to
-100,000 tokens. The CLI counts tokens and reserves the maximum output cost before
-each request, with an input overhead allowance. It refuses unknown model prices,
-long-context prompts and requests that cannot fit the remaining run cap. SDK
-generation retries are disabled. See the official [pricing](https://platform.claude.com/docs/en/about-claude/pricing)
-and [structured output](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+`CLIP_FINDER_MODEL` defaults to `gpt-6-luna` and `CLIP_FINDER_EFFORT` to `low`. The
+known rate is $0.10 per million input tokens and $0.50 per million output tokens,
+including reasoning, for prompts up to 272,000 tokens. Before each request the CLI
+reserves the highest possible cost, counting every byte as a token. It refuses
+unknown model prices, longer prompts and requests that cannot fit the remaining
+run cap. SDK generation retries are disabled. See the official
+[pricing](https://developers.openai.com/api/docs/models/gpt-6-luna) and
+[structured output](https://developers.openai.com/api/docs/guides/structured-outputs)
 documentation. Review the pinned price before changing models.
 
 Renders go into a separate folder under `out/<video>/` for each run. Each folder
@@ -119,7 +120,7 @@ reported separately. Dollars cover the model API, not local electricity or hardw
 
 | Method | Recall | Precision | Cost | Time |
 | --- | --- | --- | --- | --- |
-| Claude | Pending owner marks and API run | Pending | Pending | Pending |
+| GPT-6 Luna | Pending owner marks and API run | Pending | Pending | Pending |
 | Random valid windows | Pending same marks | Pending | $0 API | Pending |
 | Loudest valid windows | Pending same marks | Pending | $0 API | Pending |
 

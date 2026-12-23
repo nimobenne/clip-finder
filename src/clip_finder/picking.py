@@ -14,10 +14,12 @@ from typing import Any
 from clip_finder.sources import write_json
 from clip_finder.transcript import Clip, Sentence
 
-DEFAULT_MODEL = "claude-haiku-5-5"
-# https://platform.claude.com/docs/en/about-claude/pricing, <=100k prompt tokens only.
-PRICES = {DEFAULT_MODEL: (0.10, 0.50)}
-MAX_OUTPUT = 2048
+DEFAULT_MODEL = "gpt-6-luna"
+PRICING_URL = "https://developers.openai.com/api/docs/models/gpt-6-luna"
+# USD per million tokens. Longer prompts than MAX_INPUT cost more, so they are refused.
+PRICES = {DEFAULT_MODEL: {"input": 0.10, "cached": 0.01, "cache_write": 0.125, "output": 0.50}}
+MAX_INPUT = 272_000
+MAX_OUTPUT = 8192  # Includes reasoning tokens.
 SCHEMA = {
     "type": "object", "additionalProperties": False, "required": ["clips"],
     "properties": {"clips": {"type": "array", "items": {
@@ -100,18 +102,19 @@ def pick(
     if not sentences:
         raise ValueError("No complete sentences to pick from")
     if client is None:
-        import anthropic
+        import openai
 
         # No SDK retries: every generation attempt must fit this run's budget.
-        client = anthropic.Anthropic(max_retries=0, timeout=120)
-    input_price, output_price = PRICES[model]
+        client = openai.OpenAI(max_retries=0, timeout=120)
+    price = PRICES[model]
+    effort = os.environ.get("CLIP_FINDER_EFFORT", "low")
     run_id = uuid.uuid4().hex
     run: dict[str, Any] = {
-        "run_id": run_id, "media_sha1": digest, "model": model,
+        "run_id": run_id, "media_sha1": digest, "model": model, "effort": effort,
         "sentences_sha1": sentence_fingerprint(sentences),
         "started_at": datetime.now(UTC).isoformat(), "cap_usd": cap,
         "input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "attempts": [],
-        "status": "started", "pricing_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "status": "started", "pricing_url": PRICING_URL,
     }
     run_path = data / "runs" / f"{run_id}.json"
     write_json(run_path, run)
@@ -122,43 +125,47 @@ def pick(
     ]}, ensure_ascii=False)}]
     try:
         for attempt in range(2):
-            request = {
-                "model": model, "system": SYSTEM, "messages": messages,
-                "output_config": {"format": {"type": "json_schema", "schema": SCHEMA}},
+            request: dict[str, Any] = {
+                "model": model, "instructions": SYSTEM, "input": messages, "store": False,
+                "reasoning": {"effort": effort}, "max_output_tokens": MAX_OUTPUT,
+                "text": {"format": {
+                    "type": "json_schema", "name": "clips", "strict": True, "schema": SCHEMA,
+                }},
             }
-            counted = client.messages.count_tokens(**request).input_tokens
-            # Reserve schema compilation/system overhead beyond the count endpoint estimate.
-            reserved_input = counted + 4096
-            if reserved_input > 100_000:
-                raise ValueError("Prompt exceeds 100,000 tokens with reserve; price is unsupported")
-            reservation = (reserved_input * input_price + MAX_OUTPUT * output_price) / 1_000_000
+            # A token is at least one UTF-8 byte, so this never underestimates the input.
+            reserved_input = len(json.dumps(request, ensure_ascii=False).encode("utf-8")) + 4096
+            if reserved_input > MAX_INPUT:
+                raise ValueError(f"Prompt may exceed {MAX_INPUT:,} tokens; price is unsupported")
+            reservation = (
+                reserved_input * price["cache_write"] + MAX_OUTPUT * price["output"]
+            ) / 1_000_000
             if run["cost_usd"] + reservation > cap:
                 raise ValueError(f"Dollar cap ${cap:g} cannot cover the next request")
-            response = client.messages.create(**request, max_tokens=MAX_OUTPUT)
+            response = client.responses.create(**request)
             usage = response.usage
-            input_tokens = usage.input_tokens
-            output_tokens = usage.output_tokens
-            cache_write = getattr(usage, "cache_creation_input_tokens", 0) or 0
-            cache_read = getattr(usage, "cache_read_input_tokens", 0) or 0
-            total_input = input_tokens + cache_write + cache_read
-            tier = 5 if total_input > 100_000 else 1
-            cost = tier * (
-                (input_tokens + 2 * cache_write + 0.1 * cache_read) * input_price
-                + output_tokens * output_price
+            details = usage.input_tokens_details
+            cached = details.cached_tokens
+            written = getattr(details, "cache_write_tokens", 0) or 0
+            cost = (
+                (usage.input_tokens - cached - written) * price["input"]
+                + cached * price["cached"] + written * price["cache_write"]
+                + usage.output_tokens * price["output"]
             ) / 1_000_000
-            run["input_tokens"] += total_input
-            run["output_tokens"] += output_tokens
+            run["input_tokens"] += usage.input_tokens
+            run["output_tokens"] += usage.output_tokens
             run["cost_usd"] += cost
             run["attempts"].append({
-                "input_tokens": input_tokens, "output_tokens": output_tokens,
-                "cache_write_tokens": cache_write, "cache_read_tokens": cache_read,
-                "cost_usd": cost, "stop_reason": response.stop_reason,
+                "input_tokens": usage.input_tokens, "output_tokens": usage.output_tokens,
+                "cache_write_tokens": written, "cache_read_tokens": cached,
+                "cost_usd": cost, "status": response.status,
             })
             write_json(run_path, run)
-            text = "".join(block.text for block in response.content if block.type == "text")
+            text = response.output_text
             try:
-                if response.stop_reason != "end_turn":
-                    raise ValueError(f"Model stopped with {response.stop_reason}")
+                if response.status != "completed":
+                    raise ValueError(f"Model reply was {response.status}")
+                if not text:
+                    raise ValueError("Model refused or sent no text")
                 if run["cost_usd"] > cap:
                     raise ValueError("Actual usage exceeded the dollar cap; no picks written")
                 clips = validate_picks(json.loads(text), sentences)

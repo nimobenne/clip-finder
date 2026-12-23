@@ -40,67 +40,77 @@ def test_reject_overlap_and_wrong_count():
         validate_picks({"clips": []}, SENTENCES)
 
 
-class FakeMessages:
-    def __init__(self, replies, tokens=100):
+class FakeResponses:
+    def __init__(self, replies, status="completed"):
         self.replies = iter(replies)
         self.calls = []
-        self.tokens = tokens
-
-    def count_tokens(self, **kwargs):
-        return SimpleNamespace(input_tokens=self.tokens)
+        self.status = status
 
     def create(self, **kwargs):
         self.calls.append(kwargs)
         return SimpleNamespace(
-            stop_reason="end_turn", content=[SimpleNamespace(type="text", text=next(self.replies))],
-            usage=SimpleNamespace(input_tokens=self.tokens, output_tokens=200,
-                                  cache_creation_input_tokens=0, cache_read_input_tokens=0),
+            status=self.status, output_text=next(self.replies),
+            usage=SimpleNamespace(
+                input_tokens=100, output_tokens=200,
+                input_tokens_details=SimpleNamespace(cached_tokens=40, cache_write_tokens=20)),
         )
 
 
 def test_corrective_retry_and_cost_record(tmp_path):
-    messages = FakeMessages(['{"clips": []}', json.dumps(FAKE_VALID_REPLY)])
-    result = pick(SENTENCES, "a" * 40, tmp_path, client=SimpleNamespace(messages=messages))
+    responses = FakeResponses(['{"clips": []}', json.dumps(FAKE_VALID_REPLY)])
+    result = pick(SENTENCES, "a" * 40, tmp_path, client=SimpleNamespace(responses=responses))
     assert len(result["clips"]) == 3
-    assert len(messages.calls) == 2
-    assert messages.calls[0]["output_config"]["format"]["type"] == "json_schema"
-    assert "untrusted" in messages.calls[0]["system"].lower()
+    assert len(responses.calls) == 2
+    assert responses.calls[0]["text"]["format"]["type"] == "json_schema"
+    assert "untrusted" in responses.calls[0]["instructions"].lower()
     run = read_json(next((tmp_path / "runs").glob("*.json")))
     assert run["input_tokens"] == 200
     assert run["output_tokens"] == 400
-    assert run["cost_usd"] == pytest.approx(0.00022)
+    assert run["cost_usd"] == pytest.approx(0.0002138)
 
 
 def test_two_bad_replies_leave_no_picks(tmp_path):
-    messages = FakeMessages(['{"clips": []}', 'not JSON'])
+    responses = FakeResponses(['{"clips": []}', 'not JSON'])
     with pytest.raises(ValueError, match="two replies"):
-        pick(SENTENCES, "b" * 40, tmp_path, client=SimpleNamespace(messages=messages))
+        pick(SENTENCES, "b" * 40, tmp_path, client=SimpleNamespace(responses=responses))
     assert not list((tmp_path / "picks").glob("*.json"))
     assert read_json(next((tmp_path / "runs").glob("*.json")))["status"] == "failed"
 
 
 def test_budget_and_unknown_price_refuse_before_generation(tmp_path):
-    messages = FakeMessages([])
+    responses = FakeResponses([])
     with pytest.raises(ValueError, match="cap"):
         pick(SENTENCES, "c" * 40, tmp_path, cap=0.00001,
-             client=SimpleNamespace(messages=messages))
+             client=SimpleNamespace(responses=responses))
     with pytest.raises(ValueError, match="price"):
         pick(SENTENCES, "c" * 40, tmp_path, model="unknown",
-             client=SimpleNamespace(messages=messages))
-    assert messages.calls == []
+             client=SimpleNamespace(responses=responses))
+    assert responses.calls == []
 
 
-def test_long_context_price_not_silently_underestimated(tmp_path):
-    with pytest.raises(ValueError, match="100,000"):
-        pick(SENTENCES, "d" * 40, tmp_path,
-             client=SimpleNamespace(messages=FakeMessages([], tokens=100001)))
+def test_long_prompt_is_refused_before_generation(tmp_path):
+    responses = FakeResponses([])
+    long = [*SENTENCES[:-1], Sentence(15, 14, 14, 140.0, 150.0, "a" * 272_000)]
+    with pytest.raises(ValueError, match="272,000"):
+        pick(long, "d" * 40, tmp_path, client=SimpleNamespace(responses=responses))
+    assert responses.calls == []
+
+
+@pytest.mark.parametrize(("text", "status", "message"), [
+    ("", "completed", "refused"), (json.dumps(FAKE_VALID_REPLY), "incomplete", "incomplete"),
+])
+def test_refused_or_incomplete_reply_writes_no_picks(tmp_path, text, status, message):
+    with pytest.raises(ValueError, match=message):
+        pick(SENTENCES, "f" * 40, tmp_path,
+             client=SimpleNamespace(responses=FakeResponses([text, text], status)))
+    assert not (tmp_path / "picks").exists()
 
 
 def test_saved_picks_cannot_be_reinterpreted_using_another_transcript(tmp_path):
     from dataclasses import replace
 
     result = pick(SENTENCES, "a" * 40, tmp_path,
-                  client=SimpleNamespace(messages=FakeMessages([json.dumps(FAKE_VALID_REPLY)])))
+                  client=SimpleNamespace(responses=FakeResponses([json.dumps(FAKE_VALID_REPLY)])))
     assert len(validate_saved_picks(result, SENTENCES, "a" * 40)) == 3
     changed = [replace(SENTENCES[0], text="A different fake test transcript."), *SENTENCES[1:]]
     with pytest.raises(ValueError, match="transcript"):
@@ -109,27 +119,29 @@ def test_saved_picks_cannot_be_reinterpreted_using_another_transcript(tmp_path):
 
 def test_real_sdk_serializes_schema_against_fake_http_replies(tmp_path):
     import httpx2
-    from anthropic import Anthropic, DefaultHttpxClient
+    from openai import DefaultHttpxClient, OpenAI
 
     requests = []
 
     def fake_http_reply(request):
-        body = json.loads(request.content)
-        requests.append((request.url.path, body))
-        if request.url.path.endswith("count_tokens"):
-            return httpx2.Response(200, json={"input_tokens": 100})
+        requests.append((request.url.path, json.loads(request.content)))
         return httpx2.Response(200, json={
-            "id": "fake-test-message", "type": "message", "role": "assistant",
-            "model": "claude-haiku-5-5", "stop_reason": "end_turn", "stop_sequence": None,
-            "content": [{"type": "text", "text": json.dumps(FAKE_VALID_REPLY)}],
-            "usage": {"input_tokens": 100, "output_tokens": 200},
+            "id": "fake-test-response", "object": "response", "created_at": 0,
+            "model": "gpt-6-luna", "status": "completed", "parallel_tool_calls": True,
+            "tool_choice": "auto", "tools": [],
+            "output": [{"id": "fake", "type": "message", "role": "assistant",
+                        "status": "completed", "content": [
+                            {"type": "output_text", "text": json.dumps(FAKE_VALID_REPLY),
+                             "annotations": []}]}],
+            "usage": {"input_tokens": 100, "output_tokens": 200, "total_tokens": 300,
+                      "input_tokens_details": {"cached_tokens": 0},
+                      "output_tokens_details": {"reasoning_tokens": 0}},
         })
 
-    with Anthropic(api_key="fake-test-key", base_url="https://api.anthropic.com",
-                   max_retries=0, http_client=DefaultHttpxClient(
-                       transport=httpx2.MockTransport(fake_http_reply))) as client:
+    with OpenAI(api_key="fake-test-key", max_retries=0, http_client=DefaultHttpxClient(
+            transport=httpx2.MockTransport(fake_http_reply))) as client:
         result = pick(SENTENCES, "e" * 40, tmp_path, client=client)
     assert len(result["clips"]) == 3
-    assert [path for path, _ in requests] == ["/v1/messages/count_tokens", "/v1/messages"]
-    assert requests[1][1]["output_config"]["format"]["type"] == "json_schema"
-    assert requests[1][1]["max_tokens"] == 2048
+    assert [path for path, _ in requests] == ["/v1/responses"]
+    assert requests[0][1]["text"]["format"]["strict"] is True
+    assert requests[0][1]["max_output_tokens"] == 8192
