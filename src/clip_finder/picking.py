@@ -1,5 +1,6 @@
 """Structured sentence selection with local validation and a hard request budget."""
 
+import hashlib
 import json
 import math
 import os
@@ -65,6 +66,28 @@ def validate_picks(reply: Any, sentences: list[Sentence]) -> list[Clip]:
     return clips
 
 
+def sentence_fingerprint(sentences: list[Sentence]) -> str:
+    text = json.dumps([asdict(s) for s in sentences], sort_keys=True, ensure_ascii=False)
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()
+
+
+def validate_saved_picks(
+    stored: Any, sentences: list[Sentence], digest: str,
+) -> list[Clip]:
+    if not isinstance(stored, dict) or stored.get("media_sha1") != digest:
+        raise ValueError("Picks belong to different media")
+    if stored.get("sentences_sha1") != sentence_fingerprint(sentences):
+        raise ValueError("Picks belong to another transcript; run pick with this Whisper model")
+    rows = stored.get("clips")
+    if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+        raise ValueError("Saved picks need a list of clips")
+    keys = ("start_sentence", "end_sentence", "title", "reason")
+    clips = validate_picks({"clips": [{k: row.get(k) for k in keys} for row in rows]}, sentences)
+    if [(r.get("start"), r.get("end")) for r in rows] != [(c.start, c.end) for c in clips]:
+        raise ValueError("Saved pick times disagree with the transcript")
+    return clips
+
+
 def pick(
     sentences: list[Sentence], digest: str, data: Path = Path("data"),
     model: str | None = None, cap: float = 0.05, client: Any = None,
@@ -85,6 +108,7 @@ def pick(
     run_id = uuid.uuid4().hex
     run: dict[str, Any] = {
         "run_id": run_id, "media_sha1": digest, "model": model,
+        "sentences_sha1": sentence_fingerprint(sentences),
         "started_at": datetime.now(UTC).isoformat(), "cap_usd": cap,
         "input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "attempts": [],
         "status": "started", "pricing_url": "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -151,6 +175,7 @@ def pick(
                 continue
             result = {
                 "media_sha1": digest, "model": model, "run_id": run_id,
+                "sentences_sha1": sentence_fingerprint(sentences),
                 "clips": [asdict(clip) for clip in clips],
             }
             write_json(data / "picks" / f"{digest}.json", result)

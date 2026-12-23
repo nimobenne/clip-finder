@@ -3,7 +3,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from clip_finder.picking import pick, validate_picks
+from clip_finder.picking import pick, validate_picks, validate_saved_picks
 from clip_finder.sources import read_json
 from clip_finder.transcript import Sentence
 
@@ -94,3 +94,14 @@ def test_long_context_price_not_silently_underestimated(tmp_path):
     with pytest.raises(ValueError, match="100,000"):
         pick(SENTENCES, "d" * 40, tmp_path,
              client=SimpleNamespace(messages=FakeMessages([], tokens=100001)))
+
+
+def test_saved_picks_cannot_be_reinterpreted_using_another_transcript(tmp_path):
+    from dataclasses import replace
+
+    result = pick(SENTENCES, "a" * 40, tmp_path,
+                  client=SimpleNamespace(messages=FakeMessages([json.dumps(FAKE_VALID_REPLY)])))
+    assert len(validate_saved_picks(result, SENTENCES, "a" * 40)) == 3
+    changed = [replace(SENTENCES[0], text="A different fake test transcript."), *SENTENCES[1:]]
+    with pytest.raises(ValueError, match="transcript"):
+        validate_saved_picks(result, changed, "a" * 40)
