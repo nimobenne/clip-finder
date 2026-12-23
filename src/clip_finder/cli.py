@@ -37,7 +37,8 @@ def main() -> None:
             command.add_argument("--dollar-cap", type=float, default=0.05)
         if name in ("render", "make"):
             command.add_argument(
-                "--x-offset", type=int, default=0, help="Source pixels from centre",
+                "--x-offset", type=int,
+                help="Fixed crop, in source pixels from centre; default follows faces",
             )
         if name == "render":
             command.add_argument("--sentences", nargs=2, type=int, metavar=("START", "END"),

@@ -94,7 +94,10 @@ Renders go into a separate folder under `out/<video>/` for each run. Each folder
 contains MP4 clips, ASS captions, a credit manifest and start/middle/end PNGs.
 Output is 1080×1920, H.264/AAC, with square pixels, short caption groups and
 loudness normalisation near -16 LUFS. Padding is at most 80 ms and stops at the
-neighboring word. `--x-offset` moves the crop in source pixels; positive moves right.
+neighboring word. The crop
+follows the speaker's face within each shot and jumps at camera cuts. Shots without a
+face, such as slides, use the centre. `--x-offset` fixes the crop instead, in source
+pixels from the centre; positive moves right.
 
 This reproducible render check needs no model API call and creates no owner marks:
 

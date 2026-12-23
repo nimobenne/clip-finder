@@ -9,6 +9,7 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
+from clip_finder.framing import crop_commands, face_centres, follow, shot_starts
 from clip_finder.sources import file_hash, write_json
 from clip_finder.transcript import Clip, Word
 
@@ -105,7 +106,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def render(
-    video: Path, transcript: dict[str, Any], clips: list[Clip], x_offset: int = 0,
+    video: Path, transcript: dict[str, Any], clips: list[Clip], x_offset: int | None = None,
     output: Path = Path("out"), selection: str = "model",
 ) -> Path:
     if file_hash(video) != transcript["media_sha1"]:
@@ -115,6 +116,10 @@ def render(
         raise ValueError("Clips must span 20-75 seconds")
     info = probe(video)
     duration = float(info["format"]["duration"])
+    picture = next(s for s in info["streams"] if s["codec_type"] == "video")
+    width, height = int(picture["width"]), int(picture["height"])
+    crop_width = min(width, height * 9 // 16) // 2 * 2
+    crop_height = min(height, width * 16 // 9) // 2 * 2
     words = [Word(**word) for word in transcript["words"]]
     bounds = [padded_bounds(clip, words, duration) for clip in clips]
     folder = output / video.stem / uuid.uuid4().hex[:12]
@@ -127,9 +132,20 @@ def render(
     for index, (clip, (start, end)) in enumerate(zip(clips, bounds, strict=True), 1):
         name = f"clip-{index:02}"
         (folder / f"{name}.ass").write_text(ass_captions(words, start, end), encoding="utf-8")
+        moves = ""
+        if x_offset is None:
+            shots = shot_starts(video, start, end - start)
+            faces = face_centres(video, start, end - start, (width, height))
+            left, commands = crop_commands(
+                follow(faces, shots, crop_width / width), shots, width, crop_width,
+            )
+            if commands.strip():
+                (folder / f"{name}.cmd").write_text(commands, encoding="utf-8")
+                moves = f"sendcmd=f={name}.cmd,"
+        else:
+            left = max(0, min(width - crop_width, (width - crop_width) // 2 + x_offset))
         filters = (
-            "crop=w='trunc(min(iw,ih*9/16)/2)*2':h='trunc(min(ih,iw*16/9)/2)*2':"
-            f"x='max(0,min(iw-ow,(iw-ow)/2+{x_offset}))',"
+            f"{moves}crop=w={crop_width}:h={crop_height}:x={left}:y=(ih-oh)/2,"
             f"scale=1080:1920,setsar=1,ass={name}.ass"
         )
         run_ffmpeg([
