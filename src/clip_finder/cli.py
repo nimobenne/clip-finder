@@ -1,9 +1,12 @@
 import argparse
 from pathlib import Path
 
-from clip_finder.picking import pick
+from anthropic import AnthropicError
+
+from clip_finder.picking import pick, validate_saved_picks
+from clip_finder.rendering import render
 from clip_finder.sources import fetch, read_json
-from clip_finder.transcript import sentences_from, transcribe
+from clip_finder.transcript import Clip, sentences_from, transcribe
 
 
 def video_path(value: str) -> Path:
@@ -24,12 +27,19 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
     download = sub.add_parser("fetch", help="Download a licensed video by ID, or all")
     download.add_argument("video", nargs="?", default="all")
-    for name in ("transcribe", "pick"):
+    for name in ("transcribe", "pick", "render", "make"):
         command = sub.add_parser(name)
         command.add_argument("video", help="Path or catalogue ID; transcribe also accepts all")
         command.add_argument("--whisper-model", default="small.en")
-        if name == "pick":
+        if name in ("pick", "make"):
             command.add_argument("--dollar-cap", type=float, default=0.05)
+        if name in ("render", "make"):
+            command.add_argument(
+                "--x-offset", type=int, default=0, help="Source pixels from centre",
+            )
+        if name == "render":
+            command.add_argument("--sentences", nargs=2, type=int, metavar=("START", "END"),
+                                 help="A manual render check; does not create owner marks")
     args = parser.parse_args()
     try:
         if args.command == "fetch":
@@ -41,11 +51,28 @@ def main() -> None:
             path = video_path(value)
             transcript_path = transcribe(path, args.whisper_model)
             print(f"Transcript: {transcript_path}", flush=True)
-            if args.command == "pick":
-                transcript = read_json(transcript_path)
+            transcript = read_json(transcript_path)
+            sentences = sentences_from(transcript)
+            if args.command in ("pick", "make"):
                 result = pick(
-                    sentences_from(transcript), transcript["media_sha1"], cap=args.dollar_cap,
+                    sentences, transcript["media_sha1"], cap=args.dollar_cap,
                 )
                 print(f"Saved {len(result['clips'])} picks; run {result['run_id']}")
-    except (ValueError, OSError) as error:
+            if args.command in ("render", "make"):
+                selection = "model"
+                if args.command == "render" and args.sentences:
+                    start, end = args.sentences
+                    if not 1 <= start <= end <= len(sentences):
+                        raise ValueError("Manual sentence range is out of bounds")
+                    clips = [Clip(
+                        start, end, sentences[start - 1].start, sentences[end - 1].end,
+                        "Hand-chosen render check", "Manual range for visual verification",
+                    )]
+                    selection = "manual-render-check"
+                else:
+                    stored = read_json(Path("data/picks") / f"{transcript['media_sha1']}.json")
+                    clips = validate_saved_picks(stored, sentences, transcript["media_sha1"])
+                folder = render(path, transcript, clips, args.x_offset, selection=selection)
+                print(f"Rendered: {folder}")
+    except (ValueError, OSError, AnthropicError) as error:
         parser.exit(1, f"Error: {error}\n")
