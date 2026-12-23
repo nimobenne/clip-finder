@@ -12,7 +12,8 @@ Takes a long talking video, finds the best moments and makes captioned vertical 
 
 ## Check and vital flows
 
-Not built yet. The first build issue adds one `check` command (lint, types, tests). Proposed vital flows, waiting for Nimo's approval:
+Run `uv run check` for Ruff, mypy and pytest. The checks need no API key or model download.
+Proposed vital flows, waiting for Nimo's approval:
 
 1. One command turns the sample video into captioned clips.
 2. Clips start and end on full sentences.

@@ -1,6 +1,14 @@
-.env*
-!.env.example
 .venv/
 __pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
 media/
 out/
+.cache/
+.env*
+!.env.example
+data/picks/
+data/marks/
+data/runs/
