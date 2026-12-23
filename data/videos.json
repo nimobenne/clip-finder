@@ -15,7 +15,7 @@
     "extension": ".webm",
     "commons_page_id": 66465940,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AInterview+with+Steve+Wozniak.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:14.927538+00:00",
+    "licence_verified_at": "2026-12-23T18:28:24.332556+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:01.156948+00:00",
@@ -27,30 +27,30 @@
     }
   },
   {
-    "id": "wikimania",
+    "id": "nasa-earth",
     "split": "dev",
-    "title": "Wikimania 2014 Interview - Part One (CC-BY-SA).webm",
-    "page_url": "https://commons.wikimedia.org/wiki/File:Wikimania_2014_Interview_-_Part_One_(CC-BY-SA).webm",
-    "author": "Nkansah Rexford",
-    "licence": "CC BY 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by/3.0",
-    "attribution": "Nkansah Rexford",
-    "duration": 384.571,
-    "sha1": "bf13e3f5de3c110fd237b33cca8c958623fc1697",
-    "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Wikimania_2014_Interview_-_Part_One_%28CC-BY-SA%29.webm",
-    "size": 148055722,
+    "title": "NASA Interview Opportunity- Ready for Takeoff - Trailblazing Satellite Will Kick Off New Era Of Earth Observations (SVS14844 - Karen St Germain).webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Ready_for_Takeoff_-_Trailblazing_Satellite_Will_Kick_Off_New_Era_Of_Earth_Observations_(SVS14844_-_Karen_St_Germain).webm",
+    "author": "NASA's Scientific Visualization Studio - eMITS/Michelle Handleman, NASA/GSFC/Angel Kumari, Telophase/Maria-Jose Vinas Garcia, eMITS/Gloriana Wills, ADNET Systems, Inc./Noelia Gonzalez Moreira, ADNET Systems, Inc./Aaron E. Lepsch",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Ready_for_Takeoff_-_Trailblazing_Satellite_Will_Kick_Off_New_Era_Of_Earth_Observations_(SVS14844_-_Karen_St_Germain).webm#Licensing",
+    "attribution": "NASA's Scientific Visualization Studio - eMITS/Michelle Handleman, NASA/GSFC/Angel Kumari, Telophase/Maria-Jose Vinas Garcia, eMITS/Gloriana Wills, ADNET Systems, Inc./Noelia Gonzalez Moreira, ADNET Systems, Inc./Aaron E. Lepsch",
+    "duration": 548.424,
+    "sha1": "90f1ded3cf34321bf44e72c872606b5dc250fcb3",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Interview_Opportunity-_Ready_for_Takeoff_-_Trailblazing_Satellite_Will_Kick_Off_New_Era_Of_Earth_Observations_%28SVS14844_-_Karen_St_Germain%29.webm",
+    "size": 70331548,
     "extension": ".webm",
-    "commons_page_id": 49716644,
-    "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AWikimania+2014+Interview+-+Part+One+%28CC-BY-SA%29.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:17.043347+00:00",
+    "commons_page_id": 171439728,
+    "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ANASA+Interview+Opportunity-+Ready+for+Takeoff+-+Trailblazing+Satellite+Will+Kick+Off+New+Era+Of+Earth+Observations+%28SVS14844+-+Karen+St+Germain%29.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
+    "licence_verified_at": "2026-12-23T18:28:26.456155+00:00",
     "download": {
       "status": "verified",
-      "started_at": "2026-12-23T18:07:09.406343+00:00",
-      "path": "media\\wikimania.webm",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Wikimania_2014_Interview_-_Part_One_%28CC-BY-SA%29.webm",
-      "completed_at": "2026-12-23T18:07:14.795240+00:00",
-      "sha1": "bf13e3f5de3c110fd237b33cca8c958623fc1697",
-      "bytes": 148055722
+      "started_at": "2026-12-23T18:29:18.518657+00:00",
+      "path": "media\\nasa-earth.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Interview_Opportunity-_Ready_for_Takeoff_-_Trailblazing_Satellite_Will_Kick_Off_New_Era_Of_Earth_Observations_%28SVS14844_-_Karen_St_Germain%29.webm",
+      "completed_at": "2026-12-23T18:29:21.478638+00:00",
+      "sha1": "90f1ded3cf34321bf44e72c872606b5dc250fcb3",
+      "bytes": 70331548
     }
   },
   {
@@ -69,7 +69,7 @@
     "extension": ".webm",
     "commons_page_id": 55325568,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ATEDxHouston+2011+-+Constance+Adams+-+Space+Architect.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:19.174207+00:00",
+    "licence_verified_at": "2026-12-23T18:28:28.536407+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:16.800088+00:00",
@@ -96,7 +96,7 @@
     "extension": ".webm",
     "commons_page_id": 59089206,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AClimate+change+is+simple+David+Roberts+at+TEDxTheEvergreenStateCollege.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:21.321777+00:00",
+    "licence_verified_at": "2026-12-23T18:28:30.620416+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:28.540079+00:00",
@@ -123,7 +123,7 @@
     "extension": ".webm",
     "commons_page_id": 55346395,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AFree+software%2C+free+society+Richard+Stallman+at+TEDxGeneva+2014.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:23.465061+00:00",
+    "licence_verified_at": "2026-12-23T18:28:32.700902+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:37.989657+00:00",
@@ -150,7 +150,7 @@
     "extension": ".webm",
     "commons_page_id": 55324070,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AHappiness+is+all+in+your+mind+Gen+Kelsang+Nyema+at+TEDxGreenville+2014.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:25.569448+00:00",
+    "licence_verified_at": "2026-12-23T18:28:34.778913+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:42.761146+00:00",
@@ -177,7 +177,7 @@
     "extension": ".webm",
     "commons_page_id": 27060228,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AJack+Andraka+-+Detecting+pancreatic+cancer+at+15.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:27.710757+00:00",
+    "licence_verified_at": "2026-12-23T18:28:36.854608+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:50.724198+00:00",
@@ -204,7 +204,7 @@
     "extension": ".webm",
     "commons_page_id": 61906656,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+impact+of+divorce+on+children+Tamara+D.+Afifi+at+TEDxUCSB.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:29.852654+00:00",
+    "licence_verified_at": "2026-12-23T18:28:38.930682+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:07:54.606267+00:00",
@@ -231,7 +231,7 @@
     "extension": ".webm",
     "commons_page_id": 55345383,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ATEDxSydney+-+Richard+Gill+-+The+Value+of+Music+Education.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:31.955937+00:00",
+    "licence_verified_at": "2026-12-23T18:28:41.008596+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:08:05.644312+00:00",
@@ -258,7 +258,7 @@
     "extension": ".webm",
     "commons_page_id": 55344973,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AWhat+is+theatre+capable+of+Simon+Stone+at+TEDxSydney.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-23T18:06:34.126655+00:00",
+    "licence_verified_at": "2026-12-23T18:28:43.086185+00:00",
     "download": {
       "status": "verified",
       "started_at": "2026-12-23T18:12:30.841952+00:00",

@@ -11,7 +11,8 @@ from clip_finder.sources import open_url, read_json, verify_license, write_json
 
 SOURCES = [
     ("wozniak", "Interview with Steve Wozniak.webm"),
-    ("wikimania", "Wikimania 2014 Interview - Part One (CC-BY-SA).webm"),
+    ("nasa-earth", "NASA Interview Opportunity- Ready for Takeoff - Trailblazing Satellite Will "
+     "Kick Off New Era Of Earth Observations (SVS14844 - Karen St Germain).webm"),
     ("space-architect", "TEDxHouston 2011 - Constance Adams - Space Architect.webm"),
     ("climate", "Climate change is simple David Roberts at TEDxTheEvergreenStateCollege.webm"),
     ("free-software", "Free software, free society Richard Stallman at TEDxGeneva 2014.webm"),
@@ -54,7 +55,8 @@ def main() -> None:
         record = {
             "id": video_id, "split": "dev" if index < 3 else "test", "title": title,
             "page_url": info["descriptionurl"], "author": author, "licence": licence,
-            "licence_url": metadata.get("LicenseUrl", {}).get("value", ""),
+            "licence_url": (metadata.get("LicenseUrl", {}).get("value")
+                            or info["descriptionurl"] + "#Licensing"),
             "attribution": attribution, "duration": info["duration"], "sha1": info["sha1"],
             "download_url": urlunsplit((parts.scheme, parts.netloc, parts.path, "", "")),
             "size": info["size"], "extension": ".webm", "commons_page_id": page["pageid"],
