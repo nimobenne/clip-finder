@@ -1,11 +1,13 @@
 import argparse
+import json
 from pathlib import Path
 
 from anthropic import AnthropicError
 
+from clip_finder.marking import mark_page
 from clip_finder.picking import pick, validate_saved_picks
 from clip_finder.rendering import render
-from clip_finder.sources import fetch, read_json
+from clip_finder.sources import fetch, read_json, write_json
 from clip_finder.transcript import Clip, sentences_from, transcribe
 
 
@@ -27,7 +29,7 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
     download = sub.add_parser("fetch", help="Download a licensed video by ID, or all")
     download.add_argument("video", nargs="?", default="all")
-    for name in ("transcribe", "pick", "render", "make"):
+    for name in ("transcribe", "pick", "render", "make", "mark"):
         command = sub.add_parser(name)
         command.add_argument("video", help="Path or catalogue ID; transcribe also accepts all")
         command.add_argument("--whisper-model", default="small.en")
@@ -40,10 +42,21 @@ def main() -> None:
         if name == "render":
             command.add_argument("--sentences", nargs=2, type=int, metavar=("START", "END"),
                                  help="A manual render check; does not create owner marks")
+    evaluation = sub.add_parser("eval", help="Score test videos against owner-saved marks")
+    evaluation.add_argument("--draws", type=int, default=200)
+    evaluation.add_argument("--whisper-model", default="small.en")
     args = parser.parse_args()
     try:
         if args.command == "fetch":
             fetch(Path("data/videos.json"), args.video, Path("media"))
+            return
+        if args.command == "eval":
+            from evals.score import evaluate
+
+            report = evaluate(read_json(Path("data/videos.json")), draws=args.draws,
+                              whisper_model=args.whisper_model)
+            write_json(Path("out/evaluation.json"), report)
+            print(json.dumps(report, indent=2))
             return
         values = ([v["id"] for v in read_json(Path("data/videos.json"))]
                   if args.command == "transcribe" and args.video == "all" else [args.video])
@@ -53,6 +66,8 @@ def main() -> None:
             print(f"Transcript: {transcript_path}", flush=True)
             transcript = read_json(transcript_path)
             sentences = sentences_from(transcript)
+            if args.command == "mark":
+                print(f"Marking page: {mark_page(path, transcript).resolve().as_uri()}")
             if args.command in ("pick", "make"):
                 result = pick(
                     sentences, transcript["media_sha1"], cap=args.dollar_cap,
