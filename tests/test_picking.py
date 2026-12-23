@@ -105,3 +105,31 @@ def test_saved_picks_cannot_be_reinterpreted_using_another_transcript(tmp_path):
     changed = [replace(SENTENCES[0], text="A different fake test transcript."), *SENTENCES[1:]]
     with pytest.raises(ValueError, match="transcript"):
         validate_saved_picks(result, changed, "a" * 40)
+
+
+def test_real_sdk_serializes_schema_against_fake_http_replies(tmp_path):
+    import httpx2
+    from anthropic import Anthropic, DefaultHttpxClient
+
+    requests = []
+
+    def fake_http_reply(request):
+        body = json.loads(request.content)
+        requests.append((request.url.path, body))
+        if request.url.path.endswith("count_tokens"):
+            return httpx2.Response(200, json={"input_tokens": 100})
+        return httpx2.Response(200, json={
+            "id": "fake-test-message", "type": "message", "role": "assistant",
+            "model": "claude-haiku-5-5", "stop_reason": "end_turn", "stop_sequence": None,
+            "content": [{"type": "text", "text": json.dumps(FAKE_VALID_REPLY)}],
+            "usage": {"input_tokens": 100, "output_tokens": 200},
+        })
+
+    with Anthropic(api_key="fake-test-key", base_url="https://api.anthropic.com",
+                   max_retries=0, http_client=DefaultHttpxClient(
+                       transport=httpx2.MockTransport(fake_http_reply))) as client:
+        result = pick(SENTENCES, "e" * 40, tmp_path, client=client)
+    assert len(result["clips"]) == 3
+    assert [path for path, _ in requests] == ["/v1/messages/count_tokens", "/v1/messages"]
+    assert requests[1][1]["output_config"]["format"]["type"] == "json_schema"
+    assert requests[1][1]["max_tokens"] == 2048
