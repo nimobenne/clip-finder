@@ -1,0 +1,205 @@
+{
+  "seed": 20261223,
+  "clips": [
+    {
+      "number": 1,
+      "video": "maher",
+      "group": "model",
+      "start_sentence": 28,
+      "end_sentence": 31,
+      "start": 162.45,
+      "end": 184.76,
+      "file": "out/maher/a04192ec64b5/clip-02.mp4"
+    },
+    {
+      "number": 2,
+      "video": "maher",
+      "group": "random",
+      "start_sentence": 40,
+      "end_sentence": 47,
+      "start": 219.7,
+      "end": 253.24,
+      "file": "out/maher/a04192ec64b5/clip-01.mp4"
+    },
+    {
+      "number": 3,
+      "video": "kannan",
+      "group": "random",
+      "start_sentence": 6,
+      "end_sentence": 9,
+      "start": 61.09,
+      "end": 98.87,
+      "file": "out/kannan/133d481bd410/clip-02.mp4"
+    },
+    {
+      "number": 4,
+      "video": "space-crew",
+      "group": "model",
+      "start_sentence": 12,
+      "end_sentence": 15,
+      "start": 63.84,
+      "end": 102.82,
+      "file": "out/space-crew/c3020543069f/clip-01.mp4"
+    },
+    {
+      "number": 5,
+      "video": "butty",
+      "group": "model",
+      "start_sentence": 40,
+      "end_sentence": 47,
+      "start": 291.67,
+      "end": 322.83,
+      "file": "out/butty/df3a1df50a35/clip-02.mp4"
+    },
+    {
+      "number": 6,
+      "video": "residente",
+      "group": "model",
+      "start_sentence": 54,
+      "end_sentence": 59,
+      "start": 352.18,
+      "end": 386.68,
+      "file": "out/residente/17c088480160/clip-01.mp4"
+    },
+    {
+      "number": 7,
+      "video": "space-crew",
+      "group": "random",
+      "start_sentence": 23,
+      "end_sentence": 25,
+      "start": 174.32,
+      "end": 213.39,
+      "file": "out/space-crew/c3020543069f/clip-02.mp4"
+    },
+    {
+      "number": 8,
+      "video": "daniels",
+      "group": "model",
+      "start_sentence": 35,
+      "end_sentence": 37,
+      "start": 309.6,
+      "end": 336.54,
+      "file": "out/daniels/01c9e71fdc9a/clip-01.mp4"
+    },
+    {
+      "number": 9,
+      "video": "riley",
+      "group": "random",
+      "start_sentence": 19,
+      "end_sentence": 22,
+      "start": 152.72,
+      "end": 182.6,
+      "file": "out/riley/80d68644d30a/clip-01.mp4"
+    },
+    {
+      "number": 10,
+      "video": "baydoun",
+      "group": "random",
+      "start_sentence": 9,
+      "end_sentence": 13,
+      "start": 84.66,
+      "end": 106.4,
+      "file": "out/baydoun/3d416537d2a8/clip-01.mp4"
+    },
+    {
+      "number": 11,
+      "video": "carter",
+      "group": "random",
+      "start_sentence": 26,
+      "end_sentence": 31,
+      "start": 172.92,
+      "end": 215.64,
+      "file": "out/carter/99e0c578fb7e/clip-01.mp4"
+    },
+    {
+      "number": 12,
+      "video": "marsalis",
+      "group": "random",
+      "start_sentence": 94,
+      "end_sentence": 102,
+      "start": 651.81,
+      "end": 690.43,
+      "file": "out/marsalis/5ec6869005fb/clip-02.mp4"
+    },
+    {
+      "number": 13,
+      "video": "baydoun",
+      "group": "model",
+      "start_sentence": 37,
+      "end_sentence": 42,
+      "start": 281.53,
+      "end": 304.3,
+      "file": "out/baydoun/3d416537d2a8/clip-02.mp4"
+    },
+    {
+      "number": 14,
+      "video": "riley",
+      "group": "model",
+      "start_sentence": 11,
+      "end_sentence": 14,
+      "start": 67.7,
+      "end": 107.38,
+      "file": "out/riley/80d68644d30a/clip-02.mp4"
+    },
+    {
+      "number": 15,
+      "video": "butty",
+      "group": "random",
+      "start_sentence": 3,
+      "end_sentence": 10,
+      "start": 16.09,
+      "end": 65.45,
+      "file": "out/butty/df3a1df50a35/clip-01.mp4"
+    },
+    {
+      "number": 16,
+      "video": "daniels",
+      "group": "random",
+      "start_sentence": 60,
+      "end_sentence": 63,
+      "start": 606.79,
+      "end": 654.13,
+      "file": "out/daniels/01c9e71fdc9a/clip-02.mp4"
+    },
+    {
+      "number": 17,
+      "video": "carter",
+      "group": "model",
+      "start_sentence": 35,
+      "end_sentence": 37,
+      "start": 232.54,
+      "end": 263.92,
+      "file": "out/carter/99e0c578fb7e/clip-02.mp4"
+    },
+    {
+      "number": 18,
+      "video": "kannan",
+      "group": "model",
+      "start_sentence": 21,
+      "end_sentence": 23,
+      "start": 191.84,
+      "end": 221.22,
+      "file": "out/kannan/133d481bd410/clip-01.mp4"
+    },
+    {
+      "number": 19,
+      "video": "residente",
+      "group": "random",
+      "start_sentence": 95,
+      "end_sentence": 103,
+      "start": 610.86,
+      "end": 638.04,
+      "file": "out/residente/17c088480160/clip-02.mp4"
+    },
+    {
+      "number": 20,
+      "video": "marsalis",
+      "group": "model",
+      "start_sentence": 53,
+      "end_sentence": 57,
+      "start": 366.74,
+      "end": 395.48,
+      "file": "out/marsalis/5ec6869005fb/clip-01.mp4"
+    }
+  ]
+}

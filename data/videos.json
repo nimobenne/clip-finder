@@ -384,6 +384,15 @@
       "completed_at": "2026-12-24T01:17:34.582666+00:00",
       "sha1": "8c19cce5ba28a4d00a56cde91c1642c581657ea5",
       "bytes": 99440389
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:37.714004+00:00",
+      "transcript": "data/transcripts/8c19cce5ba28a4d00a56cde91c1642c581657ea5.small.en.json",
+      "language": "English",
+      "word_count": 984,
+      "largest_internal_gap_seconds": 16.2,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -411,6 +420,15 @@
       "completed_at": "2026-12-24T01:19:18.389338+00:00",
       "sha1": "d1b148fa533abacd279c43bf7f61566af4c5369f",
       "bytes": 254976751
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:37.779188+00:00",
+      "transcript": "data/transcripts/d1b148fa533abacd279c43bf7f61566af4c5369f.small.en.json",
+      "language": "English",
+      "word_count": 1796,
+      "largest_internal_gap_seconds": 13.96,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -438,6 +456,15 @@
       "completed_at": "2026-12-24T01:19:35.998592+00:00",
       "sha1": "86933e28424845980e7f2cd2062c89dc7b20000c",
       "bytes": 141952967
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:37.846853+00:00",
+      "transcript": "data/transcripts/86933e28424845980e7f2cd2062c89dc7b20000c.small.en.json",
+      "language": "English",
+      "word_count": 1996,
+      "largest_internal_gap_seconds": 19.24,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -465,6 +492,15 @@
       "completed_at": "2026-12-24T01:18:36.085239+00:00",
       "sha1": "43cf1d81c813242a8ae13201b372c389fd09e067",
       "bytes": 153871286
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:37.919307+00:00",
+      "transcript": "data/transcripts/43cf1d81c813242a8ae13201b372c389fd09e067.small.en.json",
+      "language": "English",
+      "word_count": 1623,
+      "largest_internal_gap_seconds": 13.09,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -492,6 +528,15 @@
       "completed_at": "2026-12-24T01:18:04.881506+00:00",
       "sha1": "12a1c0814201a83e0cfb6c06e5cb25841689de37",
       "bytes": 258872475
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:37.975903+00:00",
+      "transcript": "data/transcripts/12a1c0814201a83e0cfb6c06e5cb25841689de37.small.en.json",
+      "language": "English",
+      "word_count": 1103,
+      "largest_internal_gap_seconds": 14.89,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -519,6 +564,15 @@
       "completed_at": "2026-12-24T01:19:51.994426+00:00",
       "sha1": "f82be3ad18c0af7825b55187fa4bb560c5acb370",
       "bytes": 97299416
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:38.040406+00:00",
+      "transcript": "data/transcripts/f82be3ad18c0af7825b55187fa4bb560c5acb370.small.en.json",
+      "language": "English",
+      "word_count": 2838,
+      "largest_internal_gap_seconds": 2.8,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -546,6 +600,15 @@
       "completed_at": "2026-12-24T01:18:18.347153+00:00",
       "sha1": "6ad4a1e333568784552df45f072dcfd464a5e463",
       "bytes": 118167819
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:38.068422+00:00",
+      "transcript": "data/transcripts/6ad4a1e333568784552df45f072dcfd464a5e463.small.en.json",
+      "language": "English",
+      "word_count": 1447,
+      "largest_internal_gap_seconds": 21.03,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -573,6 +636,15 @@
       "completed_at": "2026-12-24T01:17:46.781712+00:00",
       "sha1": "e0745d6887c00f3c0cfdaac939b638b5706e010c",
       "bytes": 82601881
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:38.115613+00:00",
+      "transcript": "data/transcripts/e0745d6887c00f3c0cfdaac939b638b5706e010c.small.en.json",
+      "language": "English",
+      "word_count": 1112,
+      "largest_internal_gap_seconds": 4.31,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   },
   {
@@ -600,6 +672,15 @@
       "completed_at": "2026-12-24T01:18:53.720867+00:00",
       "sha1": "3ce157cfed7c71170e95424a17aff46deac8b021",
       "bytes": 145777018
+    },
+    "speech_review": {
+      "status": "limited",
+      "reviewed_at": "2026-12-24T03:49:38.170493+00:00",
+      "transcript": "data/transcripts/3ce157cfed7c71170e95424a17aff46deac8b021.small.en.json",
+      "language": "English and Spanish",
+      "word_count": 1998,
+      "largest_internal_gap_seconds": 12.68,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. The English-only model skips or garbles the Spanish speech."
     }
   },
   {
@@ -627,6 +708,15 @@
       "completed_at": "2026-12-24T01:17:21.758362+00:00",
       "sha1": "1d2cbfe9b149f6b9b2ed8f963d34c3227d491fc4",
       "bytes": 26019853
+    },
+    "speech_review": {
+      "status": "accepted",
+      "reviewed_at": "2026-12-24T03:49:38.240888+00:00",
+      "transcript": "data/transcripts/1d2cbfe9b149f6b9b2ed8f963d34c3227d491fc4.small.en.json",
+      "language": "English",
+      "word_count": 839,
+      "largest_internal_gap_seconds": 2.56,
+      "basis": "Read opening, quarter, middle, three-quarter and closing sentence samples and measured all word gaps. English speech; some names are misheard. The longest pauses were not listened to."
     }
   }
 ]

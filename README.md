@@ -30,7 +30,7 @@ uv run clip-finder --help
 uv run clip-finder fetch wozniak
 ```
 
-`fetch all` downloads the fixed ten-video set under `media/`. It checks SHA-1 and
+`fetch all` downloads the fixed 20-video set under `media/`. It checks SHA-1 and
 size, waits between downloads, honours server retry instructions, and refuses to
 exceed 4 GB. The catalogue records download times and hashes. If a download leaves
 a `.part` file, inspect it and remove it before retrying. No media is committed.
@@ -66,7 +66,8 @@ uv run clip-finder render wozniak
 
 Paths such as `media/wozniak.webm` work anywhere a video ID is accepted. Each pick
 contains a title, reason and start/end sentence numbers. Code maps those numbers
-to word times. It requires 3-5 clips, each 20-75 seconds, without overlap. A bad
+to word times. It keeps up to 5 clips, each 20-50 seconds, without overlap. Clips that
+show no face in the first second, or too rarely, are dropped. A bad
 reply gets one corrective retry. A second bad reply fails before any new picks
 or clips are written. All generation attempts save tokens, estimated dollars,
 latency and status under `data/runs/`.
@@ -98,35 +99,45 @@ uv run clip-finder render wozniak --sentences 30 36 --x-offset 220
 
 ## Results
 
-An editor who runs a short-form channel watched 20 clips without knowing which were
-picked by the model: 10 model picks and 10 random clips from the same seven videos.
-Random clips also start and end on full sentences and last 20-75 seconds.
+An editor who runs a short-form channel watched two sets of 20 clips without knowing which
+were picked by the model. Each set had 10 model picks and 10 random clips from the same
+videos. Random clips also start and end on full sentences and follow the same length limits:
+20-75 seconds in test 1 and 20-50 in test 2.
 The question was "would you post this?"
 
-| Method | Would post | If unclear votes count as yes |
-| --- | --- | --- |
-| GPT-6 Luna | 6 of 10 | 7 of 10 |
-| Random clips | 4 of 10 | 6 of 10 |
+| Test | Videos | GPT-6 Luna | Random clips | Chance of a gap this large by luck |
+| --- | --- | --- | --- | --- |
+| 1. First version | 7 | 6 of 10 | 4 of 10 | 0.33 |
+| 2. Improved picker, new videos | 10 | 6 of 10 | 2 of 10 | 0.08 |
 
-**The model did slightly better, but this does not show that it beats random.** A gap this
-size or larger would appear by chance about one time in three (Fisher's exact test,
-one-sided, p = 0.33). It is one person and 20 clips. Three votes were unclear and
-count as no in the main column.
+**The model looks better than random, but this is not proof.** The last column is Fisher's
+exact test, one-sided; 0.05 or lower is the usual bar. It is one person and 20 clips per test.
+The model's own score did not rise between the tests. The gap grew because the random clips
+did worse on the new videos, so this does not show that the improved picker is better than
+the first one.
 
-What the notes showed:
+Unclear votes count as no. Counting them as yes gives 7 against 6 in test 1 and 6 against 3
+in test 2.
 
-- The speaker mattered a lot. All six clips from one strong speaker got a yes, and three of
-  those were random. Without that video the model has 3 of 7 and random has 1 of 7.
-- Several rejected clips had picture problems: slides cut off at the sides, or an opening
-  without the speaker. The picker reads only the transcript, so it cannot see these.
-- Weak openings and late endings came up in both groups.
+What broke and what changed:
 
-Finding picks for all seven videos cost under $0.01. The answer key, votes and notes are
-in `data/blind/test/`. `uv run python -m evals.blind score --split test` prints the main column.
+- **After test 1:** slides were cut off, some clips opened without the speaker, and openings
+  and endings were weak. The picker got rules for hooks and endings and a check for a visible
+  face, and slides are now shown whole.
+- **Before the test 2 vote:** two clips had lost their first 2-3 seconds of sound, because
+  seeking in that WebM file skipped audio. Both were rendered again with the same moments.
+- **After test 2:** captions sat too low and covered subtitles already in the picture. They
+  are now higher. The voted clips had the old position.
+- **Still open:** one model pick showed only the audience, not the speaker. One liked model
+  pick needed more context. In one video with Spanish speech, the captions skip that part.
+
+Finding picks for the seven videos in test 1 cost under $0.01. Answer keys, votes and notes
+are in `data/blind/`. `uv run python -m evals.blind score --split test2` prints the second
+result; use `--split test` for the first.
 
 ## Video credits
 
-The fixed split has three development videos and seven test videos. Commons API
+The fixed split has three development videos, seven videos for test 1 and ten for test 2. Commons API
 licence checks, full attribution, durations, source hashes and download URLs live
 in [data/videos.json](data/videos.json). `uv run python tools/curate.py` refreshes
 that metadata. Each video can be fetched with `uv run clip-finder fetch <ID>`.
@@ -143,6 +154,16 @@ that metadata. Each video can be fetched with `uv run clip-finder fetch <ID>`.
 | `children-divorce` | test | [The impact of divorce on children Tamara D. Afifi at TEDxUCSB](https://commons.wikimedia.org/wiki/File:The_impact_of_divorce_on_children_Tamara_D._Afifi_at_TEDxUCSB.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `music-education` | test | [TEDxSydney - Richard Gill - The Value of Music Education](https://commons.wikimedia.org/wiki/File:TEDxSydney_-_Richard_Gill_-_The_Value_of_Music_Education.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `theatre` | test | [What is theatre capable of Simon Stone at TEDxSydney](https://commons.wikimedia.org/wiki/File:What_is_theatre_capable_of_Simon_Stone_at_TEDxSydney.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `baydoun` | test2 | [.@fordschool - 2017 Commencement - Bilal Baydoun](https://commons.wikimedia.org/wiki/File:.@fordschool_-_2017_Commencement_-_Bilal_Baydoun.webm) | Ford School | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `maher` | test2 | [Bill Maher @ Berkeley 2014 Winter Commencement](https://commons.wikimedia.org/wiki/File:Bill_Maher_@_Berkeley_2014_Winter_Commencement.webm) | UC Berkeley | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `marsalis` | test2 | [Wynton Marsalis' 2013 UVM Commencement Speech](https://commons.wikimedia.org/wiki/File:Wynton_Marsalis%27_2013_UVM_Commencement_Speech.webm) | University of Vermont | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `daniels` | test2 | [President Mitch Daniels’ Spring 2021 Commencement Speech](https://commons.wikimedia.org/wiki/File:President_Mitch_Daniels%E2%80%99_Spring_2021_Commencement_Speech.webm) | Purdue University | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `kannan` | test2 | [UC Berkeley Medalist Radhika Kannan Speaks at Commencement](https://commons.wikimedia.org/wiki/File:UC_Berkeley_Medalist_Radhika_Kannan_Speaks_at_Commencement.webm) | UC Berkeley | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `carter` | test2 | [President Jimmy Carter Interview September 2019](https://commons.wikimedia.org/wiki/File:President_Jimmy_Carter_Interview_September_2019.webm) | Voice of America | [Public domain](https://commons.wikimedia.org/wiki/File:President_Jimmy_Carter_Interview_September_2019.webm#Licensing) |
+| `riley` | test2 | [Boots Riley- Resistance and Organizing - Part 1 of 2](https://commons.wikimedia.org/wiki/File:Boots_Riley-_Resistance_and_Organizing_-_Part_1_of_2.webm) | Laura Flanders & Friends | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `space-crew` | test2 | [One-Year Crew Talks About Start of -YearInSpace](https://commons.wikimedia.org/wiki/File:One-Year_Crew_Talks_About_Start_of_-YearInSpace.webm) | NASA Johnson | [Public domain](https://commons.wikimedia.org/wiki/File:One-Year_Crew_Talks_About_Start_of_-YearInSpace.webm#Licensing) |
+| `residente` | test2 | [A Conversation with Residente - Bernie Sanders](https://commons.wikimedia.org/wiki/File:A_Conversation_with_Residente_-_Bernie_Sanders.webm) | Bernie 2016 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `butty` | test2 | [VOA'S E2A 60th Anniversary- Reflections from Daybreak Africa Host James Butty](https://commons.wikimedia.org/wiki/File:VOA%27S_E2A_60th_Anniversary-_Reflections_from_Daybreak_Africa_Host_James_Butty.webm) | VOA Africa | [Public domain](https://commons.wikimedia.org/wiki/File:VOA%27S_E2A_60th_Anniversary-_Reflections_from_Daybreak_Africa_Host_James_Butty.webm#Licensing) |
 
 Automatic transcripts are adaptations. Rendered clips also crop, excerpt,
 caption and normalise audio. Keep the original credits and licence link with any
@@ -150,15 +171,15 @@ shared adaptation. CC BY-SA sources, if added, keep their share-alike terms.
 
 ## Limits
 
-- English speech only. Whisper can mishear words, repeat phrases and place a
+- English speech only. Speech in another language is skipped or garbled. Whisper can mishear words, repeat phrases and place a
   sentence boundary badly. Captions and punctuation need human review.
-- Centre crop can miss a speaker in a wide shot. A fixed offset helps one
-  framing, but cannot follow people or camera changes. Inspect the saved frames.
+- The crop follows a face, which may be someone in the audience instead of the speaker.
+  Inspect the saved frames.
 - Caption groups follow word timestamps. They are not manually corrected or
   word-by-word animated.
 - Loudness uses one ffmpeg normalisation pass, so measured output can differ
   slightly from the target.
-- Ten videos are a small, talk-heavy sample. Results do not establish quality on
+- Twenty videos are a small, talk-heavy sample. Results do not establish quality on
   podcasts, noisy audio, other languages or unfamiliar topics.
 - Licence metadata comes from Commons. This project does not claim ownership of
   videos, transcripts or the people shown.
