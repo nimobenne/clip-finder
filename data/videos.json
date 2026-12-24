@@ -375,7 +375,16 @@
     "extension": ".webm",
     "commons_page_id": 60021723,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3A.%40fordschool+-+2017+Commencement+-+Bilal+Baydoun.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:06.584157+00:00"
+    "licence_verified_at": "2026-12-24T01:16:06.584157+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:17:31.047373+00:00",
+      "path": "media\\baydoun.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/.%40fordschool_-_2017_Commencement_-_Bilal_Baydoun.webm",
+      "completed_at": "2026-12-24T01:17:34.582666+00:00",
+      "sha1": "8c19cce5ba28a4d00a56cde91c1642c581657ea5",
+      "bytes": 99440389
+    }
   },
   {
     "id": "maher",
@@ -393,7 +402,16 @@
     "extension": ".webm",
     "commons_page_id": 54302406,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABill+Maher+%40+Berkeley+2014+Winter+Commencement.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:08.690480+00:00"
+    "licence_verified_at": "2026-12-24T01:16:08.690480+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:19:05.881569+00:00",
+      "path": "media\\maher.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bill_Maher_%40_Berkeley_2014_Winter_Commencement.webm",
+      "completed_at": "2026-12-24T01:19:18.389338+00:00",
+      "sha1": "d1b148fa533abacd279c43bf7f61566af4c5369f",
+      "bytes": 254976751
+    }
   },
   {
     "id": "marsalis",
@@ -411,7 +429,16 @@
     "extension": ".webm",
     "commons_page_id": 60022319,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AWynton+Marsalis%27+2013+UVM+Commencement+Speech.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:10.803648+00:00"
+    "licence_verified_at": "2026-12-24T01:16:10.803648+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:19:30.650200+00:00",
+      "path": "media\\marsalis.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Wynton_Marsalis%27_2013_UVM_Commencement_Speech.webm",
+      "completed_at": "2026-12-24T01:19:35.998592+00:00",
+      "sha1": "86933e28424845980e7f2cd2062c89dc7b20000c",
+      "bytes": 141952967
+    }
   },
   {
     "id": "daniels",
@@ -429,7 +456,16 @@
     "extension": ".webm",
     "commons_page_id": 125633057,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APresident+Mitch+Daniels%E2%80%99+Spring+2021+Commencement+Speech.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:12.902797+00:00"
+    "licence_verified_at": "2026-12-24T01:16:12.902797+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:18:30.359559+00:00",
+      "path": "media\\daniels.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/President_Mitch_Daniels%E2%80%99_Spring_2021_Commencement_Speech.webm",
+      "completed_at": "2026-12-24T01:18:36.085239+00:00",
+      "sha1": "43cf1d81c813242a8ae13201b372c389fd09e067",
+      "bytes": 153871286
+    }
   },
   {
     "id": "kannan",
@@ -447,7 +483,16 @@
     "extension": ".webm",
     "commons_page_id": 60022819,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AUC+Berkeley+Medalist+Radhika+Kannan+Speaks+at+Commencement.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:15.006667+00:00"
+    "licence_verified_at": "2026-12-24T01:16:15.006667+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:17:56.032481+00:00",
+      "path": "media\\kannan.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/UC_Berkeley_Medalist_Radhika_Kannan_Speaks_at_Commencement.webm",
+      "completed_at": "2026-12-24T01:18:04.881506+00:00",
+      "sha1": "12a1c0814201a83e0cfb6c06e5cb25841689de37",
+      "bytes": 258872475
+    }
   },
   {
     "id": "carter",
@@ -465,7 +510,16 @@
     "extension": ".webm",
     "commons_page_id": 82775366,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3APresident+Jimmy+Carter+Interview+September+2019.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:17.137785+00:00"
+    "licence_verified_at": "2026-12-24T01:16:17.137785+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:19:48.214303+00:00",
+      "path": "media\\carter.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/President_Jimmy_Carter_Interview_September_2019.webm",
+      "completed_at": "2026-12-24T01:19:51.994426+00:00",
+      "sha1": "f82be3ad18c0af7825b55187fa4bb560c5acb370",
+      "bytes": 97299416
+    }
   },
   {
     "id": "riley",
@@ -483,7 +537,16 @@
     "extension": ".webm",
     "commons_page_id": 193402909,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3ABoots+Riley-+Resistance+and+Organizing+-+Part+1+of+2.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:19.243361+00:00"
+    "licence_verified_at": "2026-12-24T01:16:19.243361+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:18:14.127065+00:00",
+      "path": "media\\riley.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Boots_Riley-_Resistance_and_Organizing_-_Part_1_of_2.webm",
+      "completed_at": "2026-12-24T01:18:18.347153+00:00",
+      "sha1": "6ad4a1e333568784552df45f072dcfd464a5e463",
+      "bytes": 118167819
+    }
   },
   {
     "id": "space-crew",
@@ -501,7 +564,16 @@
     "extension": ".webm",
     "commons_page_id": 143035320,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AOne-Year+Crew+Talks+About+Start+of+-YearInSpace.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:16:59.432004+00:00"
+    "licence_verified_at": "2026-12-24T01:16:59.432004+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:17:43.850785+00:00",
+      "path": "media\\space-crew.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/One-Year_Crew_Talks_About_Start_of_-YearInSpace.webm",
+      "completed_at": "2026-12-24T01:17:46.781712+00:00",
+      "sha1": "e0745d6887c00f3c0cfdaac939b638b5706e010c",
+      "bytes": 82601881
+    }
   },
   {
     "id": "residente",
@@ -519,7 +591,16 @@
     "extension": ".webm",
     "commons_page_id": 48259770,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AA+Conversation+with+Residente+-+Bernie+Sanders.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:17:01.557530+00:00"
+    "licence_verified_at": "2026-12-24T01:17:01.557530+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:18:48.248775+00:00",
+      "path": "media\\residente.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/A_Conversation_with_Residente_-_Bernie_Sanders.webm",
+      "completed_at": "2026-12-24T01:18:53.720867+00:00",
+      "sha1": "3ce157cfed7c71170e95424a17aff46deac8b021",
+      "bytes": 145777018
+    }
   },
   {
     "id": "butty",
@@ -537,6 +618,15 @@
     "extension": ".webm",
     "commons_page_id": 142909572,
     "licence_api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AVOA%27S+E2A+60th+Anniversary-+Reflections+from+Daybreak+Africa+Host+James+Butty.webm&prop=videoinfo&viprop=url%7Csize%7Csha1%7Cextmetadata%7Cderivatives",
-    "licence_verified_at": "2026-12-24T01:17:03.683249+00:00"
+    "licence_verified_at": "2026-12-24T01:17:03.683249+00:00",
+    "download": {
+      "status": "verified",
+      "started_at": "2026-12-24T01:17:20.658889+00:00",
+      "path": "media\\butty.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/VOA%27S_E2A_60th_Anniversary-_Reflections_from_Daybreak_Africa_Host_James_Butty.webm",
+      "completed_at": "2026-12-24T01:17:21.758362+00:00",
+      "sha1": "1d2cbfe9b149f6b9b2ed8f963d34c3227d491fc4",
+      "bytes": 26019853
+    }
   }
 ]

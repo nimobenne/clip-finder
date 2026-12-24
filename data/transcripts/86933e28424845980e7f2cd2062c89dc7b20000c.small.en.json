@@ -1,0 +1,11034 @@
+{
+  "version": 1,
+  "media_sha1": "86933e28424845980e7f2cd2062c89dc7b20000c",
+  "video_id": "marsalis",
+  "model": "small.en",
+  "language": "en",
+  "duration": 1067.374875,
+  "credits": {
+    "title": "Wynton Marsalis' 2013 UVM Commencement Speech.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Wynton_Marsalis%27_2013_UVM_Commencement_Speech.webm",
+    "author": "University of Vermont",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "University of Vermont",
+    "changes": "Automatic English speech transcription."
+  },
+  "processing_seconds": 772.239,
+  "words": [
+    {
+      "start": 2.1,
+      "end": 2.62,
+      "text": "Thank"
+    },
+    {
+      "start": 2.62,
+      "end": 2.74,
+      "text": "you"
+    },
+    {
+      "start": 2.74,
+      "end": 2.92,
+      "text": "very"
+    },
+    {
+      "start": 2.92,
+      "end": 3.44,
+      "text": "much,"
+    },
+    {
+      "start": 4.36,
+      "end": 4.54,
+      "text": "President"
+    },
+    {
+      "start": 4.54,
+      "end": 4.98,
+      "text": "Sullivan,"
+    },
+    {
+      "start": 5.94,
+      "end": 6.5,
+      "text": "Provost"
+    },
+    {
+      "start": 6.5,
+      "end": 6.74,
+      "text": "Lowe,"
+    },
+    {
+      "start": 7.38,
+      "end": 7.84,
+      "text": "Chairperson"
+    },
+    {
+      "start": 7.84,
+      "end": 8.56,
+      "text": "Chaffee,"
+    },
+    {
+      "start": 9.22,
+      "end": 9.7,
+      "text": "distinguished"
+    },
+    {
+      "start": 9.7,
+      "end": 10.9,
+      "text": "honorees,"
+    },
+    {
+      "start": 11.98,
+      "end": 12.48,
+      "text": "faculty,"
+    },
+    {
+      "start": 12.64,
+      "end": 13.1,
+      "text": "staff,"
+    },
+    {
+      "start": 14.64,
+      "end": 14.64,
+      "text": "graduates"
+    },
+    {
+      "start": 14.64,
+      "end": 15.06,
+      "text": "of"
+    },
+    {
+      "start": 15.06,
+      "end": 15.2,
+      "text": "the"
+    },
+    {
+      "start": 15.2,
+      "end": 15.44,
+      "text": "class"
+    },
+    {
+      "start": 15.44,
+      "end": 15.9,
+      "text": "of"
+    },
+    {
+      "start": 15.9,
+      "end": 16.74,
+      "text": "2013."
+    },
+    {
+      "start": 19.16,
+      "end": 19.52,
+      "text": "Because"
+    },
+    {
+      "start": 19.52,
+      "end": 19.76,
+      "text": "of"
+    },
+    {
+      "start": 19.76,
+      "end": 20.04,
+      "text": "you,"
+    },
+    {
+      "start": 21.26,
+      "end": 21.74,
+      "text": "we"
+    },
+    {
+      "start": 21.74,
+      "end": 21.86,
+      "text": "are"
+    },
+    {
+      "start": 21.86,
+      "end": 22.22,
+      "text": "assembled"
+    },
+    {
+      "start": 22.22,
+      "end": 22.5,
+      "text": "here"
+    },
+    {
+      "start": 22.5,
+      "end": 22.94,
+      "text": "today."
+    },
+    {
+      "start": 24.16,
+      "end": 24.62,
+      "text": "Because"
+    },
+    {
+      "start": 24.62,
+      "end": 24.84,
+      "text": "you"
+    },
+    {
+      "start": 24.84,
+      "end": 25.32,
+      "text": "survived"
+    },
+    {
+      "start": 25.32,
+      "end": 25.8,
+      "text": "freshman"
+    },
+    {
+      "start": 25.8,
+      "end": 26.12,
+      "text": "tap"
+    },
+    {
+      "start": 26.12,
+      "end": 26.68,
+      "text": "classes."
+    },
+    {
+      "start": 28.38,
+      "end": 28.84,
+      "text": "Because"
+    },
+    {
+      "start": 28.84,
+      "end": 29.02,
+      "text": "you"
+    },
+    {
+      "start": 29.02,
+      "end": 29.14,
+      "text": "were"
+    },
+    {
+      "start": 29.14,
+      "end": 29.46,
+      "text": "holed"
+    },
+    {
+      "start": 29.46,
+      "end": 29.62,
+      "text": "up"
+    },
+    {
+      "start": 29.62,
+      "end": 29.8,
+      "text": "in"
+    },
+    {
+      "start": 29.8,
+      "end": 30.3,
+      "text": "cubicles"
+    },
+    {
+      "start": 30.3,
+      "end": 30.48,
+      "text": "it"
+    },
+    {
+      "start": 30.48,
+      "end": 30.82,
+      "text": "barely"
+    },
+    {
+      "start": 30.82,
+      "end": 31.28,
+      "text": "howl"
+    },
+    {
+      "start": 31.28,
+      "end": 31.48,
+      "text": "until"
+    },
+    {
+      "start": 31.48,
+      "end": 31.66,
+      "text": "your"
+    },
+    {
+      "start": 31.66,
+      "end": 31.94,
+      "text": "eyes"
+    },
+    {
+      "start": 31.94,
+      "end": 32.24,
+      "text": "shut"
+    },
+    {
+      "start": 32.24,
+      "end": 32.42,
+      "text": "you"
+    },
+    {
+      "start": 32.42,
+      "end": 32.78,
+      "text": "down."
+    },
+    {
+      "start": 34.08,
+      "end": 34.38,
+      "text": "Because"
+    },
+    {
+      "start": 34.38,
+      "end": 34.6,
+      "text": "you"
+    },
+    {
+      "start": 34.6,
+      "end": 34.88,
+      "text": "drank"
+    },
+    {
+      "start": 34.88,
+      "end": 35.4,
+      "text": "so"
+    },
+    {
+      "start": 35.4,
+      "end": 35.66,
+      "text": "much"
+    },
+    {
+      "start": 35.66,
+      "end": 35.84,
+      "text": "of"
+    },
+    {
+      "start": 35.84,
+      "end": 36.36,
+      "text": "Henderson's"
+    },
+    {
+      "start": 36.36,
+      "end": 36.62,
+      "text": "free"
+    },
+    {
+      "start": 36.62,
+      "end": 37.1,
+      "text": "coffee,"
+    },
+    {
+      "start": 37.38,
+      "end": 37.46,
+      "text": "they"
+    },
+    {
+      "start": 37.46,
+      "end": 37.78,
+      "text": "started"
+    },
+    {
+      "start": 37.78,
+      "end": 38.28,
+      "text": "charging"
+    },
+    {
+      "start": 38.28,
+      "end": 38.64,
+      "text": "during"
+    },
+    {
+      "start": 38.64,
+      "end": 39.02,
+      "text": "final"
+    },
+    {
+      "start": 39.02,
+      "end": 39.36,
+      "text": "week."
+    },
+    {
+      "start": 41.05,
+      "end": 41.38,
+      "text": "Because"
+    },
+    {
+      "start": 41.38,
+      "end": 41.54,
+      "text": "you"
+    },
+    {
+      "start": 41.54,
+      "end": 42.04,
+      "text": "perfected"
+    },
+    {
+      "start": 42.04,
+      "end": 42.36,
+      "text": "your"
+    },
+    {
+      "start": 42.36,
+      "end": 42.88,
+      "text": "personal"
+    },
+    {
+      "start": 42.88,
+      "end": 43.48,
+      "text": "posture"
+    },
+    {
+      "start": 43.48,
+      "end": 44.26,
+      "text": "for"
+    },
+    {
+      "start": 44.26,
+      "end": 44.38,
+      "text": "the"
+    },
+    {
+      "start": 44.38,
+      "end": 44.66,
+      "text": "naked"
+    },
+    {
+      "start": 44.66,
+      "end": 45.04,
+      "text": "bike"
+    },
+    {
+      "start": 45.04,
+      "end": 45.44,
+      "text": "ride."
+    },
+    {
+      "start": 47.1,
+      "end": 47.26,
+      "text": "And"
+    },
+    {
+      "start": 47.26,
+      "end": 47.42,
+      "text": "you"
+    },
+    {
+      "start": 47.42,
+      "end": 47.94,
+      "text": "still"
+    },
+    {
+      "start": 47.94,
+      "end": 49.14,
+      "text": "completed"
+    },
+    {
+      "start": 49.14,
+      "end": 49.36,
+      "text": "what"
+    },
+    {
+      "start": 49.36,
+      "end": 49.54,
+      "text": "you"
+    },
+    {
+      "start": 49.54,
+      "end": 49.78,
+      "text": "came"
+    },
+    {
+      "start": 49.78,
+      "end": 49.96,
+      "text": "here"
+    },
+    {
+      "start": 49.96,
+      "end": 50.1,
+      "text": "to"
+    },
+    {
+      "start": 50.1,
+      "end": 50.34,
+      "text": "do."
+    },
+    {
+      "start": 51.52,
+      "end": 51.96,
+      "text": "All"
+    },
+    {
+      "start": 51.96,
+      "end": 52.12,
+      "text": "of"
+    },
+    {
+      "start": 52.12,
+      "end": 52.28,
+      "text": "us"
+    },
+    {
+      "start": 52.28,
+      "end": 52.46,
+      "text": "are"
+    },
+    {
+      "start": 52.46,
+      "end": 52.8,
+      "text": "assembled"
+    },
+    {
+      "start": 52.8,
+      "end": 53.14,
+      "text": "here"
+    },
+    {
+      "start": 53.14,
+      "end": 53.32,
+      "text": "in"
+    },
+    {
+      "start": 53.32,
+      "end": 53.76,
+      "text": "recognition"
+    },
+    {
+      "start": 53.76,
+      "end": 54.26,
+      "text": "and"
+    },
+    {
+      "start": 54.26,
+      "end": 54.72,
+      "text": "support"
+    },
+    {
+      "start": 54.72,
+      "end": 55.94,
+      "text": "to"
+    },
+    {
+      "start": 55.94,
+      "end": 56.4,
+      "text": "express"
+    },
+    {
+      "start": 56.4,
+      "end": 57.5,
+      "text": "respect"
+    },
+    {
+      "start": 57.5,
+      "end": 57.8,
+      "text": "and"
+    },
+    {
+      "start": 57.8,
+      "end": 57.92,
+      "text": "to"
+    },
+    {
+      "start": 57.92,
+      "end": 58.42,
+      "text": "celebrate"
+    },
+    {
+      "start": 58.42,
+      "end": 58.68,
+      "text": "with"
+    },
+    {
+      "start": 58.68,
+      "end": 58.88,
+      "text": "a"
+    },
+    {
+      "start": 58.88,
+      "end": 59.28,
+      "text": "communal"
+    },
+    {
+      "start": 59.28,
+      "end": 60.06,
+      "text": "demonstration"
+    },
+    {
+      "start": 60.06,
+      "end": 60.72,
+      "text": "of"
+    },
+    {
+      "start": 60.72,
+      "end": 61.44,
+      "text": "undying"
+    },
+    {
+      "start": 61.44,
+      "end": 62.02,
+      "text": "interest"
+    },
+    {
+      "start": 62.02,
+      "end": 62.54,
+      "text": "in"
+    },
+    {
+      "start": 62.54,
+      "end": 62.9,
+      "text": "you"
+    },
+    {
+      "start": 62.9,
+      "end": 63.66,
+      "text": "and"
+    },
+    {
+      "start": 63.66,
+      "end": 63.8,
+      "text": "a"
+    },
+    {
+      "start": 63.8,
+      "end": 64.38,
+      "text": "showering"
+    },
+    {
+      "start": 64.38,
+      "end": 64.62,
+      "text": "of"
+    },
+    {
+      "start": 64.62,
+      "end": 64.96,
+      "text": "love"
+    },
+    {
+      "start": 64.96,
+      "end": 65.8,
+      "text": "upon"
+    },
+    {
+      "start": 65.8,
+      "end": 66.42,
+      "text": "you."
+    },
+    {
+      "start": 67.48,
+      "end": 67.68,
+      "text": "And"
+    },
+    {
+      "start": 67.68,
+      "end": 67.88,
+      "text": "because"
+    },
+    {
+      "start": 67.88,
+      "end": 68.2,
+      "text": "there's"
+    },
+    {
+      "start": 68.2,
+      "end": 68.44,
+      "text": "such"
+    },
+    {
+      "start": 68.44,
+      "end": 69.4,
+      "text": "excitement"
+    },
+    {
+      "start": 69.4,
+      "end": 69.66,
+      "text": "and"
+    },
+    {
+      "start": 69.66,
+      "end": 70.12,
+      "text": "emotion"
+    },
+    {
+      "start": 70.12,
+      "end": 70.5,
+      "text": "coming"
+    },
+    {
+      "start": 70.5,
+      "end": 70.76,
+      "text": "at"
+    },
+    {
+      "start": 70.76,
+      "end": 71.0,
+      "text": "you"
+    },
+    {
+      "start": 71.0,
+      "end": 71.5,
+      "text": "from"
+    },
+    {
+      "start": 71.5,
+      "end": 71.82,
+      "text": "every"
+    },
+    {
+      "start": 71.82,
+      "end": 72.34,
+      "text": "direction,"
+    },
+    {
+      "start": 73.12,
+      "end": 73.64,
+      "text": "you"
+    },
+    {
+      "start": 73.64,
+      "end": 73.78,
+      "text": "could"
+    },
+    {
+      "start": 73.78,
+      "end": 74.04,
+      "text": "easily"
+    },
+    {
+      "start": 74.04,
+      "end": 74.4,
+      "text": "pass"
+    },
+    {
+      "start": 74.4,
+      "end": 74.68,
+      "text": "on"
+    },
+    {
+      "start": 74.68,
+      "end": 74.88,
+      "text": "from"
+    },
+    {
+      "start": 74.88,
+      "end": 75.12,
+      "text": "this"
+    },
+    {
+      "start": 75.12,
+      "end": 75.5,
+      "text": "moment"
+    },
+    {
+      "start": 75.5,
+      "end": 76.14,
+      "text": "without"
+    },
+    {
+      "start": 76.14,
+      "end": 76.54,
+      "text": "fully"
+    },
+    {
+      "start": 76.54,
+      "end": 77.28,
+      "text": "appreciating"
+    },
+    {
+      "start": 77.28,
+      "end": 77.5,
+      "text": "and"
+    },
+    {
+      "start": 77.5,
+      "end": 77.88,
+      "text": "feeling"
+    },
+    {
+      "start": 77.88,
+      "end": 78.18,
+      "text": "the"
+    },
+    {
+      "start": 78.18,
+      "end": 78.42,
+      "text": "weight"
+    },
+    {
+      "start": 78.42,
+      "end": 78.66,
+      "text": "of"
+    },
+    {
+      "start": 78.66,
+      "end": 79.2,
+      "text": "it."
+    },
+    {
+      "start": 79.84,
+      "end": 80.18,
+      "text": "Sit"
+    },
+    {
+      "start": 80.18,
+      "end": 81.1,
+      "text": "in"
+    },
+    {
+      "start": 81.1,
+      "end": 81.22,
+      "text": "the"
+    },
+    {
+      "start": 81.22,
+      "end": 81.56,
+      "text": "majesty"
+    },
+    {
+      "start": 81.56,
+      "end": 81.96,
+      "text": "of"
+    },
+    {
+      "start": 81.96,
+      "end": 82.18,
+      "text": "this"
+    },
+    {
+      "start": 82.18,
+      "end": 82.54,
+      "text": "moment."
+    },
+    {
+      "start": 83.6,
+      "end": 84.44,
+      "text": "Standing"
+    },
+    {
+      "start": 84.44,
+      "end": 84.86,
+      "text": "right"
+    },
+    {
+      "start": 84.86,
+      "end": 85.08,
+      "text": "here"
+    },
+    {
+      "start": 85.08,
+      "end": 85.48,
+      "text": "alongside"
+    },
+    {
+      "start": 85.48,
+      "end": 86.02,
+      "text": "you"
+    },
+    {
+      "start": 86.02,
+      "end": 86.16,
+      "text": "is"
+    },
+    {
+      "start": 86.16,
+      "end": 86.36,
+      "text": "the"
+    },
+    {
+      "start": 86.36,
+      "end": 86.88,
+      "text": "entire"
+    },
+    {
+      "start": 86.88,
+      "end": 87.38,
+      "text": "sweep"
+    },
+    {
+      "start": 87.38,
+      "end": 88.28,
+      "text": "of"
+    },
+    {
+      "start": 88.28,
+      "end": 88.72,
+      "text": "your"
+    },
+    {
+      "start": 88.72,
+      "end": 89.0,
+      "text": "and"
+    },
+    {
+      "start": 89.0,
+      "end": 89.42,
+      "text": "our"
+    },
+    {
+      "start": 89.42,
+      "end": 89.96,
+      "text": "collective"
+    },
+    {
+      "start": 89.96,
+      "end": 90.56,
+      "text": "knowledge."
+    },
+    {
+      "start": 91.52,
+      "end": 91.86,
+      "text": "We"
+    },
+    {
+      "start": 91.86,
+      "end": 92.0,
+      "text": "have"
+    },
+    {
+      "start": 92.0,
+      "end": 92.28,
+      "text": "come"
+    },
+    {
+      "start": 92.28,
+      "end": 92.92,
+      "text": "from"
+    },
+    {
+      "start": 92.92,
+      "end": 93.32,
+      "text": "all"
+    },
+    {
+      "start": 93.32,
+      "end": 93.68,
+      "text": "over"
+    },
+    {
+      "start": 93.68,
+      "end": 93.9,
+      "text": "this"
+    },
+    {
+      "start": 93.9,
+      "end": 94.3,
+      "text": "planet"
+    },
+    {
+      "start": 94.3,
+      "end": 95.16,
+      "text": "to"
+    },
+    {
+      "start": 95.16,
+      "end": 95.44,
+      "text": "share"
+    },
+    {
+      "start": 95.44,
+      "end": 95.72,
+      "text": "this"
+    },
+    {
+      "start": 95.72,
+      "end": 96.38,
+      "text": "experience"
+    },
+    {
+      "start": 96.38,
+      "end": 97.18,
+      "text": "today"
+    },
+    {
+      "start": 97.18,
+      "end": 99.12,
+      "text": "with"
+    },
+    {
+      "start": 99.12,
+      "end": 99.4,
+      "text": "you."
+    },
+    {
+      "start": 101.66,
+      "end": 102.0,
+      "text": "We're"
+    },
+    {
+      "start": 102.0,
+      "end": 102.42,
+      "text": "parents"
+    },
+    {
+      "start": 102.42,
+      "end": 103.44,
+      "text": "and"
+    },
+    {
+      "start": 103.44,
+      "end": 103.72,
+      "text": "we're"
+    },
+    {
+      "start": 103.72,
+      "end": 103.92,
+      "text": "step"
+    },
+    {
+      "start": 103.92,
+      "end": 104.36,
+      "text": "-parents."
+    },
+    {
+      "start": 105.42,
+      "end": 105.84,
+      "text": "Because"
+    },
+    {
+      "start": 105.84,
+      "end": 106.06,
+      "text": "of"
+    },
+    {
+      "start": 106.06,
+      "end": 106.34,
+      "text": "you,"
+    },
+    {
+      "start": 108.5,
+      "end": 108.88,
+      "text": "we"
+    },
+    {
+      "start": 108.88,
+      "end": 109.1,
+      "text": "learned"
+    },
+    {
+      "start": 109.1,
+      "end": 109.32,
+      "text": "how"
+    },
+    {
+      "start": 109.32,
+      "end": 109.42,
+      "text": "to"
+    },
+    {
+      "start": 109.42,
+      "end": 109.84,
+      "text": "animate"
+    },
+    {
+      "start": 109.84,
+      "end": 110.38,
+      "text": "bedtime"
+    },
+    {
+      "start": 110.38,
+      "end": 110.84,
+      "text": "stories."
+    },
+    {
+      "start": 113.46,
+      "end": 114.34,
+      "text": "We"
+    },
+    {
+      "start": 114.34,
+      "end": 114.58,
+      "text": "learned"
+    },
+    {
+      "start": 114.58,
+      "end": 114.76,
+      "text": "an"
+    },
+    {
+      "start": 114.76,
+      "end": 115.24,
+      "text": "emotion"
+    },
+    {
+      "start": 115.24,
+      "end": 116.36,
+      "text": "much"
+    },
+    {
+      "start": 116.36,
+      "end": 116.7,
+      "text": "deeper"
+    },
+    {
+      "start": 116.7,
+      "end": 116.94,
+      "text": "than"
+    },
+    {
+      "start": 116.94,
+      "end": 117.1,
+      "text": "we"
+    },
+    {
+      "start": 117.1,
+      "end": 117.32,
+      "text": "thought"
+    },
+    {
+      "start": 117.32,
+      "end": 117.96,
+      "text": "possible."
+    },
+    {
+      "start": 119.1,
+      "end": 119.5,
+      "text": "You"
+    },
+    {
+      "start": 119.5,
+      "end": 119.96,
+      "text": "entertained"
+    },
+    {
+      "start": 119.96,
+      "end": 120.22,
+      "text": "us"
+    },
+    {
+      "start": 120.22,
+      "end": 120.36,
+      "text": "with"
+    },
+    {
+      "start": 120.36,
+      "end": 120.52,
+      "text": "your"
+    },
+    {
+      "start": 120.52,
+      "end": 120.9,
+      "text": "humor"
+    },
+    {
+      "start": 120.9,
+      "end": 121.46,
+      "text": "and"
+    },
+    {
+      "start": 121.46,
+      "end": 121.58,
+      "text": "your"
+    },
+    {
+      "start": 121.58,
+      "end": 122.06,
+      "text": "exploits."
+    },
+    {
+      "start": 122.9,
+      "end": 123.14,
+      "text": "You"
+    },
+    {
+      "start": 123.14,
+      "end": 123.38,
+      "text": "took"
+    },
+    {
+      "start": 123.38,
+      "end": 123.66,
+      "text": "us"
+    },
+    {
+      "start": 123.66,
+      "end": 124.28,
+      "text": "on"
+    },
+    {
+      "start": 124.28,
+      "end": 124.44,
+      "text": "a"
+    },
+    {
+      "start": 124.44,
+      "end": 124.7,
+      "text": "journey"
+    },
+    {
+      "start": 124.7,
+      "end": 124.98,
+      "text": "of"
+    },
+    {
+      "start": 124.98,
+      "end": 125.2,
+      "text": "you,"
+    },
+    {
+      "start": 125.32,
+      "end": 125.44,
+      "text": "and"
+    },
+    {
+      "start": 125.44,
+      "end": 125.72,
+      "text": "through"
+    },
+    {
+      "start": 125.72,
+      "end": 126.14,
+      "text": "you,"
+    },
+    {
+      "start": 126.22,
+      "end": 127.1,
+      "text": "we"
+    },
+    {
+      "start": 127.1,
+      "end": 127.38,
+      "text": "learned"
+    },
+    {
+      "start": 127.38,
+      "end": 127.58,
+      "text": "to"
+    },
+    {
+      "start": 127.58,
+      "end": 127.78,
+      "text": "better"
+    },
+    {
+      "start": 127.78,
+      "end": 128.38,
+      "text": "understand"
+    },
+    {
+      "start": 128.38,
+      "end": 129.02,
+      "text": "ourselves."
+    },
+    {
+      "start": 129.92,
+      "end": 130.18,
+      "text": "You"
+    },
+    {
+      "start": 130.18,
+      "end": 130.4,
+      "text": "took"
+    },
+    {
+      "start": 130.4,
+      "end": 130.62,
+      "text": "us"
+    },
+    {
+      "start": 130.62,
+      "end": 130.8,
+      "text": "to"
+    },
+    {
+      "start": 130.8,
+      "end": 131.1,
+      "text": "school."
+    },
+    {
+      "start": 131.96,
+      "end": 132.5,
+      "text": "You"
+    },
+    {
+      "start": 132.5,
+      "end": 132.74,
+      "text": "taught"
+    },
+    {
+      "start": 132.74,
+      "end": 132.92,
+      "text": "us"
+    },
+    {
+      "start": 132.92,
+      "end": 133.48,
+      "text": "empathy,"
+    },
+    {
+      "start": 134.06,
+      "end": 134.56,
+      "text": "patience,"
+    },
+    {
+      "start": 134.76,
+      "end": 134.86,
+      "text": "and"
+    },
+    {
+      "start": 134.86,
+      "end": 135.52,
+      "text": "forbearance,"
+    },
+    {
+      "start": 136.04,
+      "end": 136.28,
+      "text": "and"
+    },
+    {
+      "start": 136.28,
+      "end": 136.4,
+      "text": "you"
+    },
+    {
+      "start": 136.4,
+      "end": 136.68,
+      "text": "still"
+    },
+    {
+      "start": 136.68,
+      "end": 136.96,
+      "text": "teach"
+    },
+    {
+      "start": 136.96,
+      "end": 137.32,
+      "text": "us,"
+    },
+    {
+      "start": 137.32,
+      "end": 137.7,
+      "text": "to"
+    },
+    {
+      "start": 137.7,
+      "end": 137.92,
+      "text": "this"
+    },
+    {
+      "start": 137.92,
+      "end": 138.16,
+      "text": "very"
+    },
+    {
+      "start": 138.16,
+      "end": 138.62,
+      "text": "moment,"
+    },
+    {
+      "start": 139.28,
+      "end": 139.5,
+      "text": "the"
+    },
+    {
+      "start": 139.5,
+      "end": 139.84,
+      "text": "meaning"
+    },
+    {
+      "start": 139.84,
+      "end": 140.3,
+      "text": "of"
+    },
+    {
+      "start": 140.3,
+      "end": 140.64,
+      "text": "love."
+    },
+    {
+      "start": 142.18,
+      "end": 143.16,
+      "text": "we"
+    },
+    {
+      "start": 143.16,
+      "end": 143.28,
+      "text": "are"
+    },
+    {
+      "start": 143.28,
+      "end": 143.68,
+      "text": "teachers"
+    },
+    {
+      "start": 143.68,
+      "end": 145.62,
+      "text": "because"
+    },
+    {
+      "start": 145.62,
+      "end": 145.84,
+      "text": "of"
+    },
+    {
+      "start": 145.84,
+      "end": 145.98,
+      "text": "you"
+    },
+    {
+      "start": 145.98,
+      "end": 146.2,
+      "text": "we"
+    },
+    {
+      "start": 146.2,
+      "end": 146.48,
+      "text": "too"
+    },
+    {
+      "start": 146.48,
+      "end": 146.86,
+      "text": "survived"
+    },
+    {
+      "start": 146.86,
+      "end": 147.16,
+      "text": "those"
+    },
+    {
+      "start": 147.16,
+      "end": 147.52,
+      "text": "freshman"
+    },
+    {
+      "start": 147.52,
+      "end": 147.82,
+      "text": "tap"
+    },
+    {
+      "start": 147.82,
+      "end": 148.3,
+      "text": "classes"
+    },
+    {
+      "start": 148.3,
+      "end": 150.28,
+      "text": "we"
+    },
+    {
+      "start": 150.28,
+      "end": 150.58,
+      "text": "stayed"
+    },
+    {
+      "start": 150.58,
+      "end": 150.76,
+      "text": "up"
+    },
+    {
+      "start": 150.76,
+      "end": 151.32,
+      "text": "preparing"
+    },
+    {
+      "start": 151.32,
+      "end": 151.82,
+      "text": "lesson"
+    },
+    {
+      "start": 151.82,
+      "end": 152.24,
+      "text": "plans"
+    },
+    {
+      "start": 152.24,
+      "end": 152.56,
+      "text": "reading"
+    },
+    {
+      "start": 152.56,
+      "end": 153.04,
+      "text": "papers"
+    },
+    {
+      "start": 153.04,
+      "end": 153.28,
+      "text": "and"
+    },
+    {
+      "start": 153.28,
+      "end": 153.52,
+      "text": "given"
+    },
+    {
+      "start": 153.52,
+      "end": 154.12,
+      "text": "that"
+    },
+    {
+      "start": 154.12,
+      "end": 154.5,
+      "text": "extra"
+    },
+    {
+      "start": 154.5,
+      "end": 154.94,
+      "text": "umptium"
+    },
+    {
+      "start": 154.94,
+      "end": 155.26,
+      "text": "to"
+    },
+    {
+      "start": 155.26,
+      "end": 155.76,
+      "text": "maintain"
+    },
+    {
+      "start": 155.76,
+      "end": 156.46,
+      "text": "UVM's"
+    },
+    {
+      "start": 156.46,
+      "end": 156.84,
+      "text": "tradition"
+    },
+    {
+      "start": 156.84,
+      "end": 157.06,
+      "text": "of"
+    },
+    {
+      "start": 157.06,
+      "end": 157.4,
+      "text": "mental"
+    },
+    {
+      "start": 157.4,
+      "end": 157.78,
+      "text": "style"
+    },
+    {
+      "start": 157.78,
+      "end": 158.52,
+      "text": "education"
+    },
+    {
+      "start": 158.52,
+      "end": 160.04,
+      "text": "you"
+    },
+    {
+      "start": 160.04,
+      "end": 160.34,
+      "text": "tested"
+    },
+    {
+      "start": 160.34,
+      "end": 160.62,
+      "text": "our"
+    },
+    {
+      "start": 160.62,
+      "end": 161.12,
+      "text": "nerves"
+    },
+    {
+      "start": 161.12,
+      "end": 162.98,
+      "text": "you"
+    },
+    {
+      "start": 162.98,
+      "end": 163.18,
+      "text": "did"
+    },
+    {
+      "start": 163.18,
+      "end": 163.38,
+      "text": "do"
+    },
+    {
+      "start": 163.38,
+      "end": 163.66,
+      "text": "that"
+    },
+    {
+      "start": 165.0,
+      "end": 165.98,
+      "text": "but"
+    },
+    {
+      "start": 165.98,
+      "end": 166.22,
+      "text": "you're"
+    },
+    {
+      "start": 166.22,
+      "end": 166.74,
+      "text": "debating"
+    },
+    {
+      "start": 166.74,
+      "end": 167.02,
+      "text": "and"
+    },
+    {
+      "start": 167.02,
+      "end": 167.38,
+      "text": "questioning"
+    },
+    {
+      "start": 167.38,
+      "end": 167.74,
+      "text": "kept"
+    },
+    {
+      "start": 167.74,
+      "end": 168.0,
+      "text": "our"
+    },
+    {
+      "start": 168.0,
+      "end": 168.38,
+      "text": "minds"
+    },
+    {
+      "start": 168.38,
+      "end": 168.8,
+      "text": "sharp"
+    },
+    {
+      "start": 168.8,
+      "end": 169.02,
+      "text": "and"
+    },
+    {
+      "start": 169.02,
+      "end": 169.42,
+      "text": "nimble."
+    },
+    {
+      "start": 170.32,
+      "end": 170.94,
+      "text": "We"
+    },
+    {
+      "start": 170.94,
+      "end": 171.28,
+      "text": "followed"
+    },
+    {
+      "start": 171.28,
+      "end": 171.54,
+      "text": "your"
+    },
+    {
+      "start": 171.54,
+      "end": 171.94,
+      "text": "struggles"
+    },
+    {
+      "start": 171.94,
+      "end": 172.18,
+      "text": "and"
+    },
+    {
+      "start": 172.18,
+      "end": 172.88,
+      "text": "tribulations,"
+    },
+    {
+      "start": 173.54,
+      "end": 173.82,
+      "text": "pulled"
+    },
+    {
+      "start": 173.82,
+      "end": 174.08,
+      "text": "for"
+    },
+    {
+      "start": 174.08,
+      "end": 174.26,
+      "text": "you"
+    },
+    {
+      "start": 174.26,
+      "end": 174.38,
+      "text": "in"
+    },
+    {
+      "start": 174.38,
+      "end": 174.52,
+      "text": "your"
+    },
+    {
+      "start": 174.52,
+      "end": 174.86,
+      "text": "hours"
+    },
+    {
+      "start": 174.86,
+      "end": 175.08,
+      "text": "of"
+    },
+    {
+      "start": 175.08,
+      "end": 175.36,
+      "text": "deepest"
+    },
+    {
+      "start": 175.36,
+      "end": 176.04,
+      "text": "uncertainty,"
+    },
+    {
+      "start": 176.52,
+      "end": 176.9,
+      "text": "and"
+    },
+    {
+      "start": 176.9,
+      "end": 177.3,
+      "text": "now"
+    },
+    {
+      "start": 177.3,
+      "end": 178.38,
+      "text": "we"
+    },
+    {
+      "start": 178.38,
+      "end": 178.98,
+      "text": "celebrate"
+    },
+    {
+      "start": 178.98,
+      "end": 179.52,
+      "text": "and"
+    },
+    {
+      "start": 179.52,
+      "end": 179.88,
+      "text": "salute"
+    },
+    {
+      "start": 179.88,
+      "end": 180.14,
+      "text": "your"
+    },
+    {
+      "start": 180.14,
+      "end": 180.66,
+      "text": "successful"
+    },
+    {
+      "start": 180.66,
+      "end": 181.34,
+      "text": "negotiation"
+    },
+    {
+      "start": 181.34,
+      "end": 181.9,
+      "text": "of"
+    },
+    {
+      "start": 181.9,
+      "end": 182.12,
+      "text": "this"
+    },
+    {
+      "start": 182.12,
+      "end": 182.46,
+      "text": "most"
+    },
+    {
+      "start": 182.46,
+      "end": 183.04,
+      "text": "difficult"
+    },
+    {
+      "start": 183.04,
+      "end": 183.54,
+      "text": "journey."
+    },
+    {
+      "start": 184.88,
+      "end": 185.42,
+      "text": "We"
+    },
+    {
+      "start": 185.42,
+      "end": 185.56,
+      "text": "are"
+    },
+    {
+      "start": 185.56,
+      "end": 185.92,
+      "text": "friends."
+    },
+    {
+      "start": 188.4,
+      "end": 188.68,
+      "text": "Because"
+    },
+    {
+      "start": 188.68,
+      "end": 188.9,
+      "text": "of"
+    },
+    {
+      "start": 188.9,
+      "end": 189.12,
+      "text": "you,"
+    },
+    {
+      "start": 189.46,
+      "end": 189.82,
+      "text": "we"
+    },
+    {
+      "start": 189.82,
+      "end": 190.12,
+      "text": "parted"
+    },
+    {
+      "start": 190.12,
+      "end": 190.38,
+      "text": "harder"
+    },
+    {
+      "start": 190.38,
+      "end": 190.62,
+      "text": "than"
+    },
+    {
+      "start": 190.62,
+      "end": 190.76,
+      "text": "we"
+    },
+    {
+      "start": 190.76,
+      "end": 190.92,
+      "text": "knew"
+    },
+    {
+      "start": 190.92,
+      "end": 191.1,
+      "text": "was"
+    },
+    {
+      "start": 191.1,
+      "end": 191.56,
+      "text": "possible."
+    },
+    {
+      "start": 194.33,
+      "end": 194.55,
+      "text": "We"
+    },
+    {
+      "start": 194.55,
+      "end": 194.77,
+      "text": "jumped"
+    },
+    {
+      "start": 194.77,
+      "end": 195.01,
+      "text": "off"
+    },
+    {
+      "start": 195.01,
+      "end": 195.13,
+      "text": "of"
+    },
+    {
+      "start": 195.13,
+      "end": 195.27,
+      "text": "the"
+    },
+    {
+      "start": 195.27,
+      "end": 195.47,
+      "text": "cliffs"
+    },
+    {
+      "start": 195.47,
+      "end": 195.69,
+      "text": "at"
+    },
+    {
+      "start": 195.69,
+      "end": 195.89,
+      "text": "Red"
+    },
+    {
+      "start": 195.89,
+      "end": 196.31,
+      "text": "Rock,"
+    },
+    {
+      "start": 196.31,
+      "end": 197.39,
+      "text": "hunger"
+    },
+    {
+      "start": 197.39,
+      "end": 197.81,
+      "text": "club"
+    },
+    {
+      "start": 197.81,
+      "end": 198.49,
+      "text": "metronome"
+    },
+    {
+      "start": 198.49,
+      "end": 198.65,
+      "text": "and"
+    },
+    {
+      "start": 198.65,
+      "end": 199.07,
+      "text": "at"
+    },
+    {
+      "start": 199.07,
+      "end": 199.09,
+      "text": "the"
+    },
+    {
+      "start": 199.09,
+      "end": 199.09,
+      "text": "at"
+    },
+    {
+      "start": 199.09,
+      "end": 199.21,
+      "text": "the"
+    },
+    {
+      "start": 199.21,
+      "end": 199.49,
+      "text": "Monkey"
+    },
+    {
+      "start": 199.49,
+      "end": 199.89,
+      "text": "House."
+    },
+    {
+      "start": 201.09,
+      "end": 201.87,
+      "text": "We"
+    },
+    {
+      "start": 201.87,
+      "end": 202.13,
+      "text": "sat"
+    },
+    {
+      "start": 202.13,
+      "end": 202.35,
+      "text": "in"
+    },
+    {
+      "start": 202.35,
+      "end": 202.77,
+      "text": "Brennan's"
+    },
+    {
+      "start": 202.77,
+      "end": 202.89,
+      "text": "eating"
+    },
+    {
+      "start": 202.89,
+      "end": 203.17,
+      "text": "free"
+    },
+    {
+      "start": 203.17,
+      "end": 203.69,
+      "text": "popcorn."
+    },
+    {
+      "start": 205.07,
+      "end": 205.39,
+      "text": "We"
+    },
+    {
+      "start": 205.39,
+      "end": 205.75,
+      "text": "studied"
+    },
+    {
+      "start": 205.75,
+      "end": 206.01,
+      "text": "with"
+    },
+    {
+      "start": 206.01,
+      "end": 206.17,
+      "text": "an"
+    },
+    {
+      "start": 206.17,
+      "end": 206.69,
+      "text": "intensity"
+    },
+    {
+      "start": 206.69,
+      "end": 206.93,
+      "text": "that"
+    },
+    {
+      "start": 206.93,
+      "end": 207.07,
+      "text": "was"
+    },
+    {
+      "start": 207.07,
+      "end": 207.43,
+      "text": "only"
+    },
+    {
+      "start": 207.43,
+      "end": 207.89,
+      "text": "exceeded"
+    },
+    {
+      "start": 207.89,
+      "end": 208.17,
+      "text": "by"
+    },
+    {
+      "start": 208.17,
+      "end": 208.35,
+      "text": "the"
+    },
+    {
+      "start": 208.35,
+      "end": 208.83,
+      "text": "kinship"
+    },
+    {
+      "start": 208.83,
+      "end": 209.05,
+      "text": "we"
+    },
+    {
+      "start": 209.05,
+      "end": 209.43,
+      "text": "feel"
+    },
+    {
+      "start": 209.43,
+      "end": 210.13,
+      "text": "with"
+    },
+    {
+      "start": 210.13,
+      "end": 210.47,
+      "text": "you"
+    },
+    {
+      "start": 210.47,
+      "end": 211.07,
+      "text": "and"
+    },
+    {
+      "start": 211.07,
+      "end": 211.23,
+      "text": "with"
+    },
+    {
+      "start": 211.23,
+      "end": 211.45,
+      "text": "one"
+    },
+    {
+      "start": 211.45,
+      "end": 211.87,
+      "text": "another."
+    },
+    {
+      "start": 212.87,
+      "end": 213.25,
+      "text": "We"
+    },
+    {
+      "start": 213.25,
+      "end": 213.35,
+      "text": "have"
+    },
+    {
+      "start": 213.35,
+      "end": 213.85,
+      "text": "established"
+    },
+    {
+      "start": 213.85,
+      "end": 214.25,
+      "text": "bonds"
+    },
+    {
+      "start": 214.25,
+      "end": 214.51,
+      "text": "that"
+    },
+    {
+      "start": 214.51,
+      "end": 214.73,
+      "text": "will"
+    },
+    {
+      "start": 214.73,
+      "end": 214.99,
+      "text": "never"
+    },
+    {
+      "start": 214.99,
+      "end": 215.29,
+      "text": "be"
+    },
+    {
+      "start": 215.29,
+      "end": 215.75,
+      "text": "broken."
+    },
+    {
+      "start": 216.65,
+      "end": 217.15,
+      "text": "Relationships"
+    },
+    {
+      "start": 217.15,
+      "end": 217.69,
+      "text": "cemented"
+    },
+    {
+      "start": 217.69,
+      "end": 217.85,
+      "text": "by"
+    },
+    {
+      "start": 217.85,
+      "end": 217.97,
+      "text": "the"
+    },
+    {
+      "start": 217.97,
+      "end": 218.23,
+      "text": "pressure"
+    },
+    {
+      "start": 218.23,
+      "end": 218.43,
+      "text": "of"
+    },
+    {
+      "start": 218.43,
+      "end": 218.83,
+      "text": "trials"
+    },
+    {
+      "start": 218.83,
+      "end": 219.53,
+      "text": "tribulations"
+    },
+    {
+      "start": 219.53,
+      "end": 220.05,
+      "text": "and"
+    },
+    {
+      "start": 220.05,
+      "end": 220.47,
+      "text": "various"
+    },
+    {
+      "start": 220.47,
+      "end": 220.93,
+      "text": "and"
+    },
+    {
+      "start": 220.93,
+      "end": 221.37,
+      "text": "sundry"
+    },
+    {
+      "start": 221.37,
+      "end": 221.85,
+      "text": "terrors"
+    },
+    {
+      "start": 221.85,
+      "end": 222.31,
+      "text": "that"
+    },
+    {
+      "start": 222.31,
+      "end": 222.63,
+      "text": "only"
+    },
+    {
+      "start": 222.63,
+      "end": 223.05,
+      "text": "visit"
+    },
+    {
+      "start": 223.05,
+      "end": 223.67,
+      "text": "college"
+    },
+    {
+      "start": 223.67,
+      "end": 224.21,
+      "text": "students"
+    },
+    {
+      "start": 224.21,
+      "end": 225.93,
+      "text": "we"
+    },
+    {
+      "start": 225.93,
+      "end": 226.05,
+      "text": "are"
+    },
+    {
+      "start": 226.05,
+      "end": 226.31,
+      "text": "brothers"
+    },
+    {
+      "start": 226.31,
+      "end": 226.53,
+      "text": "and"
+    },
+    {
+      "start": 226.53,
+      "end": 226.91,
+      "text": "sisters"
+    },
+    {
+      "start": 226.91,
+      "end": 228.35,
+      "text": "because"
+    },
+    {
+      "start": 228.35,
+      "end": 228.61,
+      "text": "of"
+    },
+    {
+      "start": 228.61,
+      "end": 228.89,
+      "text": "you"
+    },
+    {
+      "start": 228.89,
+      "end": 230.55,
+      "text": "we"
+    },
+    {
+      "start": 230.55,
+      "end": 230.75,
+      "text": "learned"
+    },
+    {
+      "start": 230.75,
+      "end": 230.97,
+      "text": "to"
+    },
+    {
+      "start": 230.97,
+      "end": 231.21,
+      "text": "share"
+    },
+    {
+      "start": 231.21,
+      "end": 231.81,
+      "text": "meals"
+    },
+    {
+      "start": 231.81,
+      "end": 232.87,
+      "text": "space"
+    },
+    {
+      "start": 232.87,
+      "end": 234.01,
+      "text": "the"
+    },
+    {
+      "start": 234.01,
+      "end": 234.41,
+      "text": "TV"
+    },
+    {
+      "start": 234.41,
+      "end": 235.89,
+      "text": "and"
+    },
+    {
+      "start": 235.89,
+      "end": 236.03,
+      "text": "the"
+    },
+    {
+      "start": 236.03,
+      "end": 236.35,
+      "text": "attention"
+    },
+    {
+      "start": 236.35,
+      "end": 236.57,
+      "text": "of"
+    },
+    {
+      "start": 236.57,
+      "end": 236.75,
+      "text": "our"
+    },
+    {
+      "start": 236.75,
+      "end": 237.29,
+      "text": "parents"
+    },
+    {
+      "start": 237.29,
+      "end": 238.51,
+      "text": "you"
+    },
+    {
+      "start": 238.51,
+      "end": 238.93,
+      "text": "supported"
+    },
+    {
+      "start": 238.93,
+      "end": 239.39,
+      "text": "us"
+    },
+    {
+      "start": 239.39,
+      "end": 240.29,
+      "text": "you"
+    },
+    {
+      "start": 240.29,
+      "end": 240.49,
+      "text": "set"
+    },
+    {
+      "start": 240.49,
+      "end": 240.61,
+      "text": "an"
+    },
+    {
+      "start": 240.61,
+      "end": 241.09,
+      "text": "example"
+    },
+    {
+      "start": 241.09,
+      "end": 241.91,
+      "text": "and"
+    },
+    {
+      "start": 241.91,
+      "end": 241.99,
+      "text": "you"
+    },
+    {
+      "start": 241.99,
+      "end": 242.29,
+      "text": "also"
+    },
+    {
+      "start": 242.29,
+      "end": 242.63,
+      "text": "teased"
+    },
+    {
+      "start": 242.63,
+      "end": 242.85,
+      "text": "us"
+    },
+    {
+      "start": 242.85,
+      "end": 242.99,
+      "text": "and"
+    },
+    {
+      "start": 242.99,
+      "end": 243.43,
+      "text": "aggravated"
+    },
+    {
+      "start": 243.43,
+      "end": 243.75,
+      "text": "us"
+    },
+    {
+      "start": 243.75,
+      "end": 244.05,
+      "text": "and"
+    },
+    {
+      "start": 244.05,
+      "end": 244.15,
+      "text": "you"
+    },
+    {
+      "start": 244.15,
+      "end": 244.39,
+      "text": "broke"
+    },
+    {
+      "start": 244.39,
+      "end": 244.63,
+      "text": "our"
+    },
+    {
+      "start": 244.63,
+      "end": 244.89,
+      "text": "toys"
+    },
+    {
+      "start": 244.89,
+      "end": 245.07,
+      "text": "and"
+    },
+    {
+      "start": 245.07,
+      "end": 245.15,
+      "text": "you"
+    },
+    {
+      "start": 245.15,
+      "end": 245.37,
+      "text": "did"
+    },
+    {
+      "start": 245.37,
+      "end": 245.61,
+      "text": "dumb"
+    },
+    {
+      "start": 245.61,
+      "end": 246.15,
+      "text": "things"
+    },
+    {
+      "start": 246.15,
+      "end": 248.13,
+      "text": "and"
+    },
+    {
+      "start": 248.13,
+      "end": 248.27,
+      "text": "you"
+    },
+    {
+      "start": 248.27,
+      "end": 248.49,
+      "text": "like"
+    },
+    {
+      "start": 248.49,
+      "end": 248.67,
+      "text": "to"
+    },
+    {
+      "start": 248.67,
+      "end": 248.79,
+      "text": "do"
+    },
+    {
+      "start": 248.79,
+      "end": 249.01,
+      "text": "those"
+    },
+    {
+      "start": 249.01,
+      "end": 249.23,
+      "text": "dumb"
+    },
+    {
+      "start": 249.23,
+      "end": 249.51,
+      "text": "things"
+    },
+    {
+      "start": 249.51,
+      "end": 249.69,
+      "text": "to"
+    },
+    {
+      "start": 249.69,
+      "end": 249.97,
+      "text": "us"
+    },
+    {
+      "start": 249.97,
+      "end": 250.87,
+      "text": "you"
+    },
+    {
+      "start": 250.87,
+      "end": 251.31,
+      "text": "enjoyed"
+    },
+    {
+      "start": 251.31,
+      "end": 251.67,
+      "text": "that"
+    },
+    {
+      "start": 251.67,
+      "end": 252.19,
+      "text": "torturing"
+    },
+    {
+      "start": 252.19,
+      "end": 252.53,
+      "text": "us."
+    },
+    {
+      "start": 254.03,
+      "end": 254.27,
+      "text": "You"
+    },
+    {
+      "start": 254.27,
+      "end": 254.45,
+      "text": "were"
+    },
+    {
+      "start": 254.45,
+      "end": 254.71,
+      "text": "paying"
+    },
+    {
+      "start": 254.71,
+      "end": 254.87,
+      "text": "in"
+    },
+    {
+      "start": 254.87,
+      "end": 254.97,
+      "text": "the"
+    },
+    {
+      "start": 254.97,
+      "end": 255.61,
+      "text": "booty,"
+    },
+    {
+      "start": 257.16,
+      "end": 257.68,
+      "text": "but"
+    },
+    {
+      "start": 257.68,
+      "end": 257.86,
+      "text": "here"
+    },
+    {
+      "start": 257.86,
+      "end": 258.06,
+      "text": "we"
+    },
+    {
+      "start": 258.06,
+      "end": 258.42,
+      "text": "are."
+    },
+    {
+      "start": 259.54,
+      "end": 259.74,
+      "text": "If"
+    },
+    {
+      "start": 259.74,
+      "end": 259.9,
+      "text": "you"
+    },
+    {
+      "start": 259.9,
+      "end": 260.12,
+      "text": "don't"
+    },
+    {
+      "start": 260.12,
+      "end": 260.34,
+      "text": "mess"
+    },
+    {
+      "start": 260.34,
+      "end": 260.54,
+      "text": "with"
+    },
+    {
+      "start": 260.54,
+      "end": 260.84,
+      "text": "us"
+    },
+    {
+      "start": 260.84,
+      "end": 261.18,
+      "text": "at"
+    },
+    {
+      "start": 261.18,
+      "end": 261.3,
+      "text": "the"
+    },
+    {
+      "start": 261.3,
+      "end": 261.68,
+      "text": "obligatory"
+    },
+    {
+      "start": 261.68,
+      "end": 262.28,
+      "text": "meal,"
+    },
+    {
+      "start": 262.8,
+      "end": 263.04,
+      "text": "I"
+    },
+    {
+      "start": 263.04,
+      "end": 263.22,
+      "text": "guess"
+    },
+    {
+      "start": 263.22,
+      "end": 263.52,
+      "text": "you're"
+    },
+    {
+      "start": 263.52,
+      "end": 263.8,
+      "text": "okay."
+    },
+    {
+      "start": 265.06,
+      "end": 265.46,
+      "text": "We're"
+    },
+    {
+      "start": 265.46,
+      "end": 265.96,
+      "text": "grandparents."
+    },
+    {
+      "start": 266.86,
+      "end": 267.12,
+      "text": "Because"
+    },
+    {
+      "start": 267.12,
+      "end": 267.3,
+      "text": "of"
+    },
+    {
+      "start": 267.3,
+      "end": 267.46,
+      "text": "you,"
+    },
+    {
+      "start": 267.54,
+      "end": 267.62,
+      "text": "we"
+    },
+    {
+      "start": 267.62,
+      "end": 267.8,
+      "text": "see"
+    },
+    {
+      "start": 267.8,
+      "end": 267.98,
+      "text": "our"
+    },
+    {
+      "start": 267.98,
+      "end": 268.28,
+      "text": "living"
+    },
+    {
+      "start": 268.28,
+      "end": 268.8,
+      "text": "legacy."
+    },
+    {
+      "start": 269.8,
+      "end": 270.08,
+      "text": "You've"
+    },
+    {
+      "start": 270.08,
+      "end": 270.42,
+      "text": "animated"
+    },
+    {
+      "start": 270.42,
+      "end": 270.76,
+      "text": "our"
+    },
+    {
+      "start": 270.76,
+      "end": 271.24,
+      "text": "homes."
+    },
+    {
+      "start": 272.68,
+      "end": 272.8,
+      "text": "In"
+    },
+    {
+      "start": 272.8,
+      "end": 272.98,
+      "text": "some"
+    },
+    {
+      "start": 272.98,
+      "end": 273.44,
+      "text": "instances,"
+    },
+    {
+      "start": 273.88,
+      "end": 274.14,
+      "text": "our"
+    },
+    {
+      "start": 274.14,
+      "end": 274.44,
+      "text": "home"
+    },
+    {
+      "start": 274.44,
+      "end": 274.62,
+      "text": "is"
+    },
+    {
+      "start": 274.62,
+      "end": 274.98,
+      "text": "also"
+    },
+    {
+      "start": 274.98,
+      "end": 275.24,
+      "text": "your"
+    },
+    {
+      "start": 275.24,
+      "end": 275.56,
+      "text": "home."
+    },
+    {
+      "start": 276.7,
+      "end": 277.0,
+      "text": "We"
+    },
+    {
+      "start": 277.0,
+      "end": 277.14,
+      "text": "have"
+    },
+    {
+      "start": 277.14,
+      "end": 277.36,
+      "text": "shown"
+    },
+    {
+      "start": 277.36,
+      "end": 277.56,
+      "text": "you"
+    },
+    {
+      "start": 277.56,
+      "end": 277.82,
+      "text": "things"
+    },
+    {
+      "start": 277.82,
+      "end": 278.02,
+      "text": "that"
+    },
+    {
+      "start": 278.02,
+      "end": 278.18,
+      "text": "we"
+    },
+    {
+      "start": 278.18,
+      "end": 278.32,
+      "text": "were"
+    },
+    {
+      "start": 278.32,
+      "end": 278.46,
+      "text": "too"
+    },
+    {
+      "start": 278.46,
+      "end": 278.74,
+      "text": "busy"
+    },
+    {
+      "start": 278.74,
+      "end": 278.92,
+      "text": "to"
+    },
+    {
+      "start": 278.92,
+      "end": 279.12,
+      "text": "do"
+    },
+    {
+      "start": 279.12,
+      "end": 279.42,
+      "text": "with"
+    },
+    {
+      "start": 279.42,
+      "end": 279.96,
+      "text": "your"
+    },
+    {
+      "start": 279.96,
+      "end": 280.46,
+      "text": "parents."
+    },
+    {
+      "start": 281.16,
+      "end": 281.58,
+      "text": "We"
+    },
+    {
+      "start": 281.58,
+      "end": 281.72,
+      "text": "were"
+    },
+    {
+      "start": 281.72,
+      "end": 281.96,
+      "text": "able"
+    },
+    {
+      "start": 281.96,
+      "end": 282.14,
+      "text": "to"
+    },
+    {
+      "start": 282.14,
+      "end": 282.3,
+      "text": "give"
+    },
+    {
+      "start": 282.3,
+      "end": 282.8,
+      "text": "freely"
+    },
+    {
+      "start": 282.8,
+      "end": 283.36,
+      "text": "without"
+    },
+    {
+      "start": 283.36,
+      "end": 283.54,
+      "text": "the"
+    },
+    {
+      "start": 283.54,
+      "end": 284.16,
+      "text": "responsibility"
+    },
+    {
+      "start": 284.16,
+      "end": 284.96,
+      "text": "of"
+    },
+    {
+      "start": 284.96,
+      "end": 285.52,
+      "text": "discipline."
+    },
+    {
+      "start": 287.26,
+      "end": 287.44,
+      "text": "And"
+    },
+    {
+      "start": 287.44,
+      "end": 287.58,
+      "text": "we"
+    },
+    {
+      "start": 287.58,
+      "end": 287.74,
+      "text": "were"
+    },
+    {
+      "start": 287.74,
+      "end": 288.16,
+      "text": "also"
+    },
+    {
+      "start": 288.16,
+      "end": 288.96,
+      "text": "happily"
+    },
+    {
+      "start": 288.96,
+      "end": 289.72,
+      "text": "able"
+    },
+    {
+      "start": 289.72,
+      "end": 290.3,
+      "text": "to"
+    },
+    {
+      "start": 290.3,
+      "end": 290.5,
+      "text": "send"
+    },
+    {
+      "start": 290.5,
+      "end": 290.68,
+      "text": "you"
+    },
+    {
+      "start": 290.68,
+      "end": 290.9,
+      "text": "home"
+    },
+    {
+      "start": 290.9,
+      "end": 291.06,
+      "text": "when"
+    },
+    {
+      "start": 291.06,
+      "end": 291.18,
+      "text": "it"
+    },
+    {
+      "start": 291.18,
+      "end": 291.32,
+      "text": "got"
+    },
+    {
+      "start": 291.32,
+      "end": 291.48,
+      "text": "to"
+    },
+    {
+      "start": 291.48,
+      "end": 291.64,
+      "text": "be"
+    },
+    {
+      "start": 291.64,
+      "end": 291.8,
+      "text": "too"
+    },
+    {
+      "start": 291.8,
+      "end": 292.12,
+      "text": "much."
+    },
+    {
+      "start": 293.88,
+      "end": 294.36,
+      "text": "Today"
+    },
+    {
+      "start": 294.36,
+      "end": 295.32,
+      "text": "the"
+    },
+    {
+      "start": 295.32,
+      "end": 295.72,
+      "text": "sweeping"
+    },
+    {
+      "start": 295.72,
+      "end": 296.2,
+      "text": "traditions"
+    },
+    {
+      "start": 296.2,
+      "end": 296.5,
+      "text": "of"
+    },
+    {
+      "start": 296.5,
+      "end": 296.9,
+      "text": "family"
+    },
+    {
+      "start": 296.9,
+      "end": 297.24,
+      "text": "and"
+    },
+    {
+      "start": 297.24,
+      "end": 297.76,
+      "text": "university"
+    },
+    {
+      "start": 297.76,
+      "end": 298.18,
+      "text": "sit"
+    },
+    {
+      "start": 298.18,
+      "end": 298.62,
+      "text": "together"
+    },
+    {
+      "start": 298.62,
+      "end": 298.9,
+      "text": "in"
+    },
+    {
+      "start": 298.9,
+      "end": 299.16,
+      "text": "one"
+    },
+    {
+      "start": 299.16,
+      "end": 299.6,
+      "text": "long"
+    },
+    {
+      "start": 299.6,
+      "end": 300.0,
+      "text": "present"
+    },
+    {
+      "start": 300.0,
+      "end": 300.6,
+      "text": "moment."
+    },
+    {
+      "start": 301.66,
+      "end": 302.16,
+      "text": "All"
+    },
+    {
+      "start": 302.16,
+      "end": 302.38,
+      "text": "the"
+    },
+    {
+      "start": 302.38,
+      "end": 302.62,
+      "text": "living"
+    },
+    {
+      "start": 302.62,
+      "end": 303.38,
+      "text": "generations"
+    },
+    {
+      "start": 303.38,
+      "end": 304.5,
+      "text": "intertwine"
+    },
+    {
+      "start": 304.5,
+      "end": 304.96,
+      "text": "the"
+    },
+    {
+      "start": 304.96,
+      "end": 305.38,
+      "text": "known"
+    },
+    {
+      "start": 305.38,
+      "end": 305.82,
+      "text": "and"
+    },
+    {
+      "start": 305.82,
+      "end": 305.98,
+      "text": "the"
+    },
+    {
+      "start": 305.98,
+      "end": 306.14,
+      "text": "yet"
+    },
+    {
+      "start": 306.14,
+      "end": 306.36,
+      "text": "to"
+    },
+    {
+      "start": 306.36,
+      "end": 306.58,
+      "text": "be"
+    },
+    {
+      "start": 306.58,
+      "end": 306.92,
+      "text": "known"
+    },
+    {
+      "start": 306.92,
+      "end": 307.28,
+      "text": "locked"
+    },
+    {
+      "start": 307.28,
+      "end": 307.84,
+      "text": "in"
+    },
+    {
+      "start": 307.84,
+      "end": 308.02,
+      "text": "an"
+    },
+    {
+      "start": 308.02,
+      "end": 308.5,
+      "text": "unending"
+    },
+    {
+      "start": 308.5,
+      "end": 308.86,
+      "text": "dance"
+    },
+    {
+      "start": 308.86,
+      "end": 309.06,
+      "text": "of"
+    },
+    {
+      "start": 309.06,
+      "end": 309.36,
+      "text": "past"
+    },
+    {
+      "start": 309.36,
+      "end": 309.6,
+      "text": "and"
+    },
+    {
+      "start": 309.6,
+      "end": 310.02,
+      "text": "future."
+    },
+    {
+      "start": 310.94,
+      "end": 311.22,
+      "text": "There's"
+    },
+    {
+      "start": 311.22,
+      "end": 311.36,
+      "text": "a"
+    },
+    {
+      "start": 311.36,
+      "end": 311.6,
+      "text": "favorite"
+    },
+    {
+      "start": 311.6,
+      "end": 312.08,
+      "text": "tradition"
+    },
+    {
+      "start": 312.08,
+      "end": 312.32,
+      "text": "we"
+    },
+    {
+      "start": 312.32,
+      "end": 312.52,
+      "text": "have"
+    },
+    {
+      "start": 312.52,
+      "end": 312.68,
+      "text": "in"
+    },
+    {
+      "start": 312.68,
+      "end": 312.88,
+      "text": "New"
+    },
+    {
+      "start": 312.88,
+      "end": 313.12,
+      "text": "Orleans."
+    },
+    {
+      "start": 313.28,
+      "end": 313.34,
+      "text": "It's"
+    },
+    {
+      "start": 313.34,
+      "end": 313.56,
+      "text": "called"
+    },
+    {
+      "start": 313.56,
+      "end": 313.72,
+      "text": "a"
+    },
+    {
+      "start": 313.72,
+      "end": 313.96,
+      "text": "jazz"
+    },
+    {
+      "start": 313.96,
+      "end": 314.28,
+      "text": "parade."
+    },
+    {
+      "start": 315.4,
+      "end": 315.58,
+      "text": "The"
+    },
+    {
+      "start": 315.58,
+      "end": 315.92,
+      "text": "dancers"
+    },
+    {
+      "start": 315.92,
+      "end": 316.24,
+      "text": "that"
+    },
+    {
+      "start": 316.24,
+      "end": 316.48,
+      "text": "follow"
+    },
+    {
+      "start": 316.48,
+      "end": 316.68,
+      "text": "the"
+    },
+    {
+      "start": 316.68,
+      "end": 316.92,
+      "text": "band"
+    },
+    {
+      "start": 316.92,
+      "end": 317.08,
+      "text": "are"
+    },
+    {
+      "start": 317.08,
+      "end": 317.3,
+      "text": "called"
+    },
+    {
+      "start": 317.3,
+      "end": 317.48,
+      "text": "the"
+    },
+    {
+      "start": 317.48,
+      "end": 317.72,
+      "text": "second"
+    },
+    {
+      "start": 317.72,
+      "end": 318.02,
+      "text": "line."
+    },
+    {
+      "start": 319.0,
+      "end": 319.32,
+      "text": "The"
+    },
+    {
+      "start": 319.32,
+      "end": 319.54,
+      "text": "band"
+    },
+    {
+      "start": 319.54,
+      "end": 319.68,
+      "text": "is"
+    },
+    {
+      "start": 319.68,
+      "end": 319.8,
+      "text": "the"
+    },
+    {
+      "start": 319.8,
+      "end": 320.04,
+      "text": "first"
+    },
+    {
+      "start": 320.04,
+      "end": 320.34,
+      "text": "line."
+    },
+    {
+      "start": 321.3,
+      "end": 321.4,
+      "text": "Our"
+    },
+    {
+      "start": 321.4,
+      "end": 321.56,
+      "text": "most"
+    },
+    {
+      "start": 321.56,
+      "end": 322.04,
+      "text": "celebrated"
+    },
+    {
+      "start": 322.04,
+      "end": 322.42,
+      "text": "song,"
+    },
+    {
+      "start": 322.48,
+      "end": 322.58,
+      "text": "When"
+    },
+    {
+      "start": 322.58,
+      "end": 322.72,
+      "text": "the"
+    },
+    {
+      "start": 322.72,
+      "end": 322.9,
+      "text": "Saints"
+    },
+    {
+      "start": 322.9,
+      "end": 323.14,
+      "text": "Go"
+    },
+    {
+      "start": 323.14,
+      "end": 323.54,
+      "text": "Marching"
+    },
+    {
+      "start": 323.54,
+      "end": 323.64,
+      "text": "In,"
+    },
+    {
+      "start": 323.64,
+      "end": 323.88,
+      "text": "has"
+    },
+    {
+      "start": 323.88,
+      "end": 324.2,
+      "text": "one"
+    },
+    {
+      "start": 324.2,
+      "end": 325.0,
+      "text": "line"
+    },
+    {
+      "start": 325.0,
+      "end": 325.2,
+      "text": "of"
+    },
+    {
+      "start": 325.2,
+      "end": 325.4,
+      "text": "lyric."
+    },
+    {
+      "start": 325.62,
+      "end": 325.62,
+      "text": "It"
+    },
+    {
+      "start": 325.62,
+      "end": 325.9,
+      "text": "says,"
+    },
+    {
+      "start": 326.12,
+      "end": 326.58,
+      "text": "oh,"
+    },
+    {
+      "start": 326.58,
+      "end": 326.84,
+      "text": "Lord,"
+    },
+    {
+      "start": 326.94,
+      "end": 326.98,
+      "text": "I"
+    },
+    {
+      "start": 326.98,
+      "end": 327.16,
+      "text": "want"
+    },
+    {
+      "start": 327.16,
+      "end": 327.34,
+      "text": "to"
+    },
+    {
+      "start": 327.34,
+      "end": 327.52,
+      "text": "be"
+    },
+    {
+      "start": 327.52,
+      "end": 327.66,
+      "text": "in"
+    },
+    {
+      "start": 327.66,
+      "end": 327.84,
+      "text": "that"
+    },
+    {
+      "start": 327.84,
+      "end": 328.24,
+      "text": "number"
+    },
+    {
+      "start": 328.24,
+      "end": 328.76,
+      "text": "when"
+    },
+    {
+      "start": 328.76,
+      "end": 328.96,
+      "text": "the"
+    },
+    {
+      "start": 328.96,
+      "end": 329.18,
+      "text": "Saints"
+    },
+    {
+      "start": 329.18,
+      "end": 329.42,
+      "text": "go"
+    },
+    {
+      "start": 329.42,
+      "end": 329.82,
+      "text": "marching"
+    },
+    {
+      "start": 329.82,
+      "end": 330.08,
+      "text": "in."
+    },
+    {
+      "start": 330.88,
+      "end": 331.1,
+      "text": "Well,"
+    },
+    {
+      "start": 331.12,
+      "end": 331.28,
+      "text": "we"
+    },
+    {
+      "start": 331.28,
+      "end": 331.54,
+      "text": "are"
+    },
+    {
+      "start": 331.54,
+      "end": 331.72,
+      "text": "in"
+    },
+    {
+      "start": 331.72,
+      "end": 331.9,
+      "text": "that"
+    },
+    {
+      "start": 331.9,
+      "end": 332.16,
+      "text": "number"
+    },
+    {
+      "start": 332.16,
+      "end": 332.56,
+      "text": "today."
+    },
+    {
+      "start": 333.44,
+      "end": 333.78,
+      "text": "We"
+    },
+    {
+      "start": 333.78,
+      "end": 334.02,
+      "text": "are"
+    },
+    {
+      "start": 334.02,
+      "end": 334.24,
+      "text": "your"
+    },
+    {
+      "start": 334.24,
+      "end": 334.6,
+      "text": "second"
+    },
+    {
+      "start": 334.6,
+      "end": 334.96,
+      "text": "line."
+    },
+    {
+      "start": 335.62,
+      "end": 335.92,
+      "text": "We"
+    },
+    {
+      "start": 335.92,
+      "end": 336.02,
+      "text": "are"
+    },
+    {
+      "start": 336.02,
+      "end": 336.18,
+      "text": "your"
+    },
+    {
+      "start": 336.18,
+      "end": 336.54,
+      "text": "support"
+    },
+    {
+      "start": 336.54,
+      "end": 337.04,
+      "text": "system."
+    },
+    {
+      "start": 337.04,
+      "end": 338.14,
+      "text": "our"
+    },
+    {
+      "start": 338.14,
+      "end": 338.64,
+      "text": "presence"
+    },
+    {
+      "start": 338.64,
+      "end": 339.14,
+      "text": "today"
+    },
+    {
+      "start": 339.14,
+      "end": 339.8,
+      "text": "is"
+    },
+    {
+      "start": 339.8,
+      "end": 340.08,
+      "text": "our"
+    },
+    {
+      "start": 340.08,
+      "end": 340.58,
+      "text": "pride."
+    },
+    {
+      "start": 342.22,
+      "end": 342.4,
+      "text": "And"
+    },
+    {
+      "start": 342.4,
+      "end": 342.56,
+      "text": "though"
+    },
+    {
+      "start": 342.56,
+      "end": 342.84,
+      "text": "there's"
+    },
+    {
+      "start": 342.84,
+      "end": 343.02,
+      "text": "much"
+    },
+    {
+      "start": 343.02,
+      "end": 343.2,
+      "text": "of"
+    },
+    {
+      "start": 343.2,
+      "end": 343.4,
+      "text": "life"
+    },
+    {
+      "start": 343.4,
+      "end": 343.58,
+      "text": "that"
+    },
+    {
+      "start": 343.58,
+      "end": 343.8,
+      "text": "you've"
+    },
+    {
+      "start": 343.8,
+      "end": 343.98,
+      "text": "got"
+    },
+    {
+      "start": 343.98,
+      "end": 344.12,
+      "text": "to"
+    },
+    {
+      "start": 344.12,
+      "end": 344.36,
+      "text": "face"
+    },
+    {
+      "start": 344.36,
+      "end": 344.76,
+      "text": "alone,"
+    },
+    {
+      "start": 345.66,
+      "end": 346.12,
+      "text": "you"
+    },
+    {
+      "start": 346.12,
+      "end": 346.5,
+      "text": "cannot"
+    },
+    {
+      "start": 346.5,
+      "end": 346.88,
+      "text": "make"
+    },
+    {
+      "start": 346.88,
+      "end": 347.08,
+      "text": "it"
+    },
+    {
+      "start": 347.08,
+      "end": 347.3,
+      "text": "out"
+    },
+    {
+      "start": 347.3,
+      "end": 347.58,
+      "text": "here"
+    },
+    {
+      "start": 347.58,
+      "end": 347.86,
+      "text": "by"
+    },
+    {
+      "start": 347.86,
+      "end": 348.36,
+      "text": "yourself."
+    },
+    {
+      "start": 349.8,
+      "end": 350.04,
+      "text": "Your"
+    },
+    {
+      "start": 350.04,
+      "end": 350.4,
+      "text": "diploma"
+    },
+    {
+      "start": 350.4,
+      "end": 351.04,
+      "text": "is"
+    },
+    {
+      "start": 351.04,
+      "end": 351.18,
+      "text": "a"
+    },
+    {
+      "start": 351.18,
+      "end": 351.46,
+      "text": "hard"
+    },
+    {
+      "start": 351.46,
+      "end": 351.72,
+      "text": "-earned"
+    },
+    {
+      "start": 351.72,
+      "end": 352.12,
+      "text": "symbol"
+    },
+    {
+      "start": 352.12,
+      "end": 352.3,
+      "text": "of"
+    },
+    {
+      "start": 352.3,
+      "end": 352.8,
+      "text": "achievement,"
+    },
+    {
+      "start": 352.92,
+      "end": 353.26,
+      "text": "but"
+    },
+    {
+      "start": 353.26,
+      "end": 353.44,
+      "text": "the"
+    },
+    {
+      "start": 353.44,
+      "end": 353.9,
+      "text": "broadest"
+    },
+    {
+      "start": 353.9,
+      "end": 354.38,
+      "text": "education"
+    },
+    {
+      "start": 354.38,
+      "end": 354.72,
+      "text": "has"
+    },
+    {
+      "start": 354.72,
+      "end": 355.14,
+      "text": "already"
+    },
+    {
+      "start": 355.14,
+      "end": 355.52,
+      "text": "come"
+    },
+    {
+      "start": 355.52,
+      "end": 356.0,
+      "text": "from"
+    },
+    {
+      "start": 356.0,
+      "end": 356.2,
+      "text": "your"
+    },
+    {
+      "start": 356.2,
+      "end": 356.5,
+      "text": "life"
+    },
+    {
+      "start": 356.5,
+      "end": 357.06,
+      "text": "itself,"
+    },
+    {
+      "start": 357.06,
+      "end": 357.9,
+      "text": "and"
+    },
+    {
+      "start": 357.9,
+      "end": 358.08,
+      "text": "that"
+    },
+    {
+      "start": 358.08,
+      "end": 358.4,
+      "text": "life"
+    },
+    {
+      "start": 358.4,
+      "end": 358.8,
+      "text": "is"
+    },
+    {
+      "start": 358.8,
+      "end": 359.14,
+      "text": "all"
+    },
+    {
+      "start": 359.14,
+      "end": 359.48,
+      "text": "around"
+    },
+    {
+      "start": 359.48,
+      "end": 359.72,
+      "text": "you"
+    },
+    {
+      "start": 359.72,
+      "end": 359.94,
+      "text": "here"
+    },
+    {
+      "start": 359.94,
+      "end": 360.36,
+      "text": "today."
+    },
+    {
+      "start": 361.54,
+      "end": 361.94,
+      "text": "Embrace"
+    },
+    {
+      "start": 361.94,
+      "end": 362.28,
+      "text": "it"
+    },
+    {
+      "start": 362.28,
+      "end": 363.24,
+      "text": "and"
+    },
+    {
+      "start": 363.24,
+      "end": 363.54,
+      "text": "cherish"
+    },
+    {
+      "start": 363.54,
+      "end": 363.98,
+      "text": "it"
+    },
+    {
+      "start": 363.98,
+      "end": 364.38,
+      "text": "right"
+    },
+    {
+      "start": 364.38,
+      "end": 364.62,
+      "text": "here"
+    },
+    {
+      "start": 364.62,
+      "end": 364.74,
+      "text": "in"
+    },
+    {
+      "start": 364.74,
+      "end": 364.88,
+      "text": "this"
+    },
+    {
+      "start": 364.88,
+      "end": 365.3,
+      "text": "moment."
+    },
+    {
+      "start": 366.74,
+      "end": 366.94,
+      "text": "The"
+    },
+    {
+      "start": 366.94,
+      "end": 367.14,
+      "text": "widow"
+    },
+    {
+      "start": 367.14,
+      "end": 367.42,
+      "text": "of"
+    },
+    {
+      "start": 367.42,
+      "end": 367.88,
+      "text": "a"
+    },
+    {
+      "start": 367.88,
+      "end": 368.18,
+      "text": "successful"
+    },
+    {
+      "start": 368.18,
+      "end": 368.56,
+      "text": "New"
+    },
+    {
+      "start": 368.56,
+      "end": 368.82,
+      "text": "Orleans"
+    },
+    {
+      "start": 368.82,
+      "end": 369.12,
+      "text": "doctor"
+    },
+    {
+      "start": 369.12,
+      "end": 369.44,
+      "text": "once"
+    },
+    {
+      "start": 369.44,
+      "end": 369.72,
+      "text": "told"
+    },
+    {
+      "start": 369.72,
+      "end": 369.96,
+      "text": "me"
+    },
+    {
+      "start": 369.96,
+      "end": 370.44,
+      "text": "that"
+    },
+    {
+      "start": 370.44,
+      "end": 370.6,
+      "text": "she"
+    },
+    {
+      "start": 370.6,
+      "end": 370.7,
+      "text": "and"
+    },
+    {
+      "start": 370.7,
+      "end": 370.84,
+      "text": "her"
+    },
+    {
+      "start": 370.84,
+      "end": 371.16,
+      "text": "husband"
+    },
+    {
+      "start": 371.16,
+      "end": 371.94,
+      "text": "were"
+    },
+    {
+      "start": 371.94,
+      "end": 372.06,
+      "text": "at"
+    },
+    {
+      "start": 372.06,
+      "end": 372.2,
+      "text": "a"
+    },
+    {
+      "start": 372.2,
+      "end": 372.5,
+      "text": "luncheon"
+    },
+    {
+      "start": 372.5,
+      "end": 372.9,
+      "text": "banquet"
+    },
+    {
+      "start": 372.9,
+      "end": 373.22,
+      "text": "full"
+    },
+    {
+      "start": 373.22,
+      "end": 373.42,
+      "text": "of"
+    },
+    {
+      "start": 373.42,
+      "end": 373.82,
+      "text": "prominent"
+    },
+    {
+      "start": 373.82,
+      "end": 374.42,
+      "text": "doctors."
+    },
+    {
+      "start": 375.48,
+      "end": 375.8,
+      "text": "During"
+    },
+    {
+      "start": 375.8,
+      "end": 376.0,
+      "text": "the"
+    },
+    {
+      "start": 376.0,
+      "end": 376.36,
+      "text": "meal"
+    },
+    {
+      "start": 376.36,
+      "end": 376.8,
+      "text": "he"
+    },
+    {
+      "start": 376.8,
+      "end": 377.04,
+      "text": "started"
+    },
+    {
+      "start": 377.04,
+      "end": 377.3,
+      "text": "to"
+    },
+    {
+      "start": 377.3,
+      "end": 377.4,
+      "text": "have"
+    },
+    {
+      "start": 377.4,
+      "end": 377.82,
+      "text": "trouble"
+    },
+    {
+      "start": 377.82,
+      "end": 378.88,
+      "text": "swallowing"
+    },
+    {
+      "start": 378.88,
+      "end": 379.76,
+      "text": "whatever"
+    },
+    {
+      "start": 379.76,
+      "end": 380.04,
+      "text": "he'd"
+    },
+    {
+      "start": 380.04,
+      "end": 380.32,
+      "text": "eaten."
+    },
+    {
+      "start": 381.22,
+      "end": 381.48,
+      "text": "Being"
+    },
+    {
+      "start": 381.48,
+      "end": 382.04,
+      "text": "embarrassed"
+    },
+    {
+      "start": 382.04,
+      "end": 382.58,
+      "text": "he"
+    },
+    {
+      "start": 382.58,
+      "end": 382.74,
+      "text": "went"
+    },
+    {
+      "start": 382.74,
+      "end": 382.9,
+      "text": "to"
+    },
+    {
+      "start": 382.9,
+      "end": 383.02,
+      "text": "the"
+    },
+    {
+      "start": 383.02,
+      "end": 383.48,
+      "text": "bathroom."
+    },
+    {
+      "start": 384.3,
+      "end": 384.5,
+      "text": "He"
+    },
+    {
+      "start": 384.5,
+      "end": 384.88,
+      "text": "blacked"
+    },
+    {
+      "start": 384.88,
+      "end": 385.02,
+      "text": "out"
+    },
+    {
+      "start": 385.02,
+      "end": 385.3,
+      "text": "and"
+    },
+    {
+      "start": 385.3,
+      "end": 385.68,
+      "text": "died"
+    },
+    {
+      "start": 385.68,
+      "end": 386.46,
+      "text": "alone"
+    },
+    {
+      "start": 386.46,
+      "end": 386.92,
+      "text": "in"
+    },
+    {
+      "start": 386.92,
+      "end": 387.04,
+      "text": "the"
+    },
+    {
+      "start": 387.04,
+      "end": 387.48,
+      "text": "bathroom"
+    },
+    {
+      "start": 387.48,
+      "end": 387.92,
+      "text": "with"
+    },
+    {
+      "start": 387.92,
+      "end": 388.18,
+      "text": "an"
+    },
+    {
+      "start": 388.18,
+      "end": 388.62,
+      "text": "entire"
+    },
+    {
+      "start": 388.62,
+      "end": 389.08,
+      "text": "support"
+    },
+    {
+      "start": 389.08,
+      "end": 389.5,
+      "text": "system"
+    },
+    {
+      "start": 389.5,
+      "end": 389.88,
+      "text": "just"
+    },
+    {
+      "start": 389.88,
+      "end": 390.08,
+      "text": "a"
+    },
+    {
+      "start": 390.08,
+      "end": 390.24,
+      "text": "few"
+    },
+    {
+      "start": 390.24,
+      "end": 390.44,
+      "text": "feet"
+    },
+    {
+      "start": 390.44,
+      "end": 390.72,
+      "text": "away."
+    },
+    {
+      "start": 391.94,
+      "end": 392.14,
+      "text": "Don't"
+    },
+    {
+      "start": 392.14,
+      "end": 392.38,
+      "text": "you"
+    },
+    {
+      "start": 392.38,
+      "end": 392.74,
+      "text": "leave"
+    },
+    {
+      "start": 392.74,
+      "end": 393.3,
+      "text": "your"
+    },
+    {
+      "start": 393.3,
+      "end": 393.68,
+      "text": "support"
+    },
+    {
+      "start": 393.68,
+      "end": 394.2,
+      "text": "system"
+    },
+    {
+      "start": 394.2,
+      "end": 394.58,
+      "text": "when"
+    },
+    {
+      "start": 394.58,
+      "end": 394.76,
+      "text": "you"
+    },
+    {
+      "start": 394.76,
+      "end": 394.88,
+      "text": "are"
+    },
+    {
+      "start": 394.88,
+      "end": 395.06,
+      "text": "in"
+    },
+    {
+      "start": 395.06,
+      "end": 395.48,
+      "text": "distress."
+    },
+    {
+      "start": 396.48,
+      "end": 396.78,
+      "text": "Embrace"
+    },
+    {
+      "start": 396.78,
+      "end": 397.16,
+      "text": "us."
+    },
+    {
+      "start": 398.06,
+      "end": 398.34,
+      "text": "We"
+    },
+    {
+      "start": 398.34,
+      "end": 398.64,
+      "text": "are"
+    },
+    {
+      "start": 398.64,
+      "end": 398.98,
+      "text": "here"
+    },
+    {
+      "start": 398.98,
+      "end": 399.26,
+      "text": "when"
+    },
+    {
+      "start": 399.26,
+      "end": 399.44,
+      "text": "you"
+    },
+    {
+      "start": 399.44,
+      "end": 399.66,
+      "text": "need"
+    },
+    {
+      "start": 399.66,
+      "end": 400.0,
+      "text": "us."
+    },
+    {
+      "start": 400.48,
+      "end": 400.54,
+      "text": "And"
+    },
+    {
+      "start": 400.54,
+      "end": 400.7,
+      "text": "if"
+    },
+    {
+      "start": 400.7,
+      "end": 401.0,
+      "text": "needs"
+    },
+    {
+      "start": 401.0,
+      "end": 401.34,
+      "text": "be,"
+    },
+    {
+      "start": 401.54,
+      "end": 401.88,
+      "text": "we"
+    },
+    {
+      "start": 401.88,
+      "end": 402.04,
+      "text": "will"
+    },
+    {
+      "start": 402.04,
+      "end": 402.32,
+      "text": "travel"
+    },
+    {
+      "start": 402.32,
+      "end": 402.6,
+      "text": "to"
+    },
+    {
+      "start": 402.6,
+      "end": 402.78,
+      "text": "where"
+    },
+    {
+      "start": 402.78,
+      "end": 402.92,
+      "text": "you"
+    },
+    {
+      "start": 402.92,
+      "end": 403.14,
+      "text": "need"
+    },
+    {
+      "start": 403.14,
+      "end": 403.32,
+      "text": "us"
+    },
+    {
+      "start": 403.32,
+      "end": 403.48,
+      "text": "to"
+    },
+    {
+      "start": 403.48,
+      "end": 403.74,
+      "text": "be."
+    },
+    {
+      "start": 405.28,
+      "end": 405.76,
+      "text": "Just"
+    },
+    {
+      "start": 405.76,
+      "end": 405.92,
+      "text": "as"
+    },
+    {
+      "start": 405.92,
+      "end": 406.12,
+      "text": "we"
+    },
+    {
+      "start": 406.12,
+      "end": 406.24,
+      "text": "have"
+    },
+    {
+      "start": 406.24,
+      "end": 406.46,
+      "text": "come"
+    },
+    {
+      "start": 406.46,
+      "end": 406.78,
+      "text": "today"
+    },
+    {
+      "start": 406.78,
+      "end": 407.02,
+      "text": "from"
+    },
+    {
+      "start": 407.02,
+      "end": 407.58,
+      "text": "everywhere,"
+    },
+    {
+      "start": 417.35,
+      "end": 417.47,
+      "text": "just"
+    },
+    {
+      "start": 417.47,
+      "end": 417.67,
+      "text": "as"
+    },
+    {
+      "start": 417.67,
+      "end": 417.87,
+      "text": "we"
+    },
+    {
+      "start": 417.87,
+      "end": 418.01,
+      "text": "have"
+    },
+    {
+      "start": 418.01,
+      "end": 418.23,
+      "text": "come"
+    },
+    {
+      "start": 418.23,
+      "end": 418.55,
+      "text": "today"
+    },
+    {
+      "start": 418.55,
+      "end": 418.81,
+      "text": "from"
+    },
+    {
+      "start": 418.81,
+      "end": 419.37,
+      "text": "everywhere,"
+    },
+    {
+      "start": 420.07,
+      "end": 420.55,
+      "text": "we've"
+    },
+    {
+      "start": 420.55,
+      "end": 420.73,
+      "text": "come"
+    },
+    {
+      "start": 420.73,
+      "end": 421.05,
+      "text": "because"
+    },
+    {
+      "start": 421.05,
+      "end": 421.27,
+      "text": "of"
+    },
+    {
+      "start": 421.27,
+      "end": 421.49,
+      "text": "you."
+    },
+    {
+      "start": 424.54,
+      "end": 424.76,
+      "text": "We"
+    },
+    {
+      "start": 424.76,
+      "end": 424.98,
+      "text": "couldn't"
+    },
+    {
+      "start": 424.98,
+      "end": 425.18,
+      "text": "wait"
+    },
+    {
+      "start": 425.18,
+      "end": 425.36,
+      "text": "to"
+    },
+    {
+      "start": 425.36,
+      "end": 425.48,
+      "text": "get"
+    },
+    {
+      "start": 425.48,
+      "end": 425.62,
+      "text": "here."
+    },
+    {
+      "start": 425.78,
+      "end": 425.78,
+      "text": "It"
+    },
+    {
+      "start": 425.78,
+      "end": 425.86,
+      "text": "took"
+    },
+    {
+      "start": 425.86,
+      "end": 426.8,
+      "text": "20"
+    },
+    {
+      "start": 426.8,
+      "end": 426.96,
+      "text": "something"
+    },
+    {
+      "start": 426.96,
+      "end": 427.22,
+      "text": "years"
+    },
+    {
+      "start": 427.22,
+      "end": 427.42,
+      "text": "for"
+    },
+    {
+      "start": 427.42,
+      "end": 427.5,
+      "text": "us"
+    },
+    {
+      "start": 427.5,
+      "end": 427.68,
+      "text": "to"
+    },
+    {
+      "start": 427.68,
+      "end": 427.78,
+      "text": "get"
+    },
+    {
+      "start": 427.78,
+      "end": 428.02,
+      "text": "here."
+    },
+    {
+      "start": 430.31,
+      "end": 430.53,
+      "text": "And"
+    },
+    {
+      "start": 430.53,
+      "end": 430.71,
+      "text": "as"
+    },
+    {
+      "start": 430.71,
+      "end": 430.81,
+      "text": "it"
+    },
+    {
+      "start": 430.81,
+      "end": 430.95,
+      "text": "is"
+    },
+    {
+      "start": 430.95,
+      "end": 431.11,
+      "text": "with"
+    },
+    {
+      "start": 431.11,
+      "end": 431.37,
+      "text": "all"
+    },
+    {
+      "start": 431.37,
+      "end": 431.69,
+      "text": "journeys,"
+    },
+    {
+      "start": 431.87,
+      "end": 431.99,
+      "text": "what"
+    },
+    {
+      "start": 431.99,
+      "end": 432.51,
+      "text": "was"
+    },
+    {
+      "start": 432.97,
+      "end": 433.27,
+      "text": "is"
+    },
+    {
+      "start": 433.27,
+      "end": 433.55,
+      "text": "not"
+    },
+    {
+      "start": 433.55,
+      "end": 433.77,
+      "text": "what"
+    },
+    {
+      "start": 433.77,
+      "end": 433.99,
+      "text": "will"
+    },
+    {
+      "start": 433.99,
+      "end": 434.25,
+      "text": "be."
+    },
+    {
+      "start": 435.01,
+      "end": 435.33,
+      "text": "We"
+    },
+    {
+      "start": 435.33,
+      "end": 435.49,
+      "text": "all"
+    },
+    {
+      "start": 435.49,
+      "end": 435.71,
+      "text": "face"
+    },
+    {
+      "start": 435.71,
+      "end": 436.01,
+      "text": "some"
+    },
+    {
+      "start": 436.01,
+      "end": 436.29,
+      "text": "degree"
+    },
+    {
+      "start": 436.29,
+      "end": 436.51,
+      "text": "of"
+    },
+    {
+      "start": 436.51,
+      "end": 436.93,
+      "text": "difficulty"
+    },
+    {
+      "start": 436.93,
+      "end": 437.23,
+      "text": "to"
+    },
+    {
+      "start": 437.23,
+      "end": 437.37,
+      "text": "get"
+    },
+    {
+      "start": 437.37,
+      "end": 437.55,
+      "text": "here"
+    },
+    {
+      "start": 437.55,
+      "end": 437.89,
+      "text": "today."
+    },
+    {
+      "start": 438.05,
+      "end": 438.51,
+      "text": "Adjustments"
+    },
+    {
+      "start": 438.51,
+      "end": 438.73,
+      "text": "had"
+    },
+    {
+      "start": 438.73,
+      "end": 438.87,
+      "text": "to"
+    },
+    {
+      "start": 438.87,
+      "end": 439.03,
+      "text": "be"
+    },
+    {
+      "start": 439.03,
+      "end": 439.37,
+      "text": "made,"
+    },
+    {
+      "start": 439.49,
+      "end": 439.91,
+      "text": "routines"
+    },
+    {
+      "start": 439.91,
+      "end": 440.35,
+      "text": "upset."
+    },
+    {
+      "start": 441.05,
+      "end": 441.21,
+      "text": "And"
+    },
+    {
+      "start": 441.21,
+      "end": 441.39,
+      "text": "there"
+    },
+    {
+      "start": 441.39,
+      "end": 441.57,
+      "text": "will"
+    },
+    {
+      "start": 441.57,
+      "end": 441.79,
+      "text": "be"
+    },
+    {
+      "start": 441.79,
+      "end": 442.23,
+      "text": "more"
+    },
+    {
+      "start": 442.23,
+      "end": 442.81,
+      "text": "as"
+    },
+    {
+      "start": 442.81,
+      "end": 443.07,
+      "text": "this"
+    },
+    {
+      "start": 443.07,
+      "end": 443.39,
+      "text": "day"
+    },
+    {
+      "start": 443.39,
+      "end": 443.69,
+      "text": "wears"
+    },
+    {
+      "start": 443.69,
+      "end": 444.07,
+      "text": "on"
+    },
+    {
+      "start": 444.07,
+      "end": 444.45,
+      "text": "with"
+    },
+    {
+      "start": 444.45,
+      "end": 444.63,
+      "text": "the"
+    },
+    {
+      "start": 444.63,
+      "end": 445.09,
+      "text": "complexity"
+    },
+    {
+      "start": 445.09,
+      "end": 445.39,
+      "text": "of"
+    },
+    {
+      "start": 445.39,
+      "end": 445.89,
+      "text": "issues"
+    },
+    {
+      "start": 445.89,
+      "end": 446.39,
+      "text": "that"
+    },
+    {
+      "start": 446.39,
+      "end": 446.69,
+      "text": "are"
+    },
+    {
+      "start": 446.69,
+      "end": 447.31,
+      "text": "always"
+    },
+    {
+      "start": 447.31,
+      "end": 447.65,
+      "text": "on"
+    },
+    {
+      "start": 447.65,
+      "end": 447.81,
+      "text": "the"
+    },
+    {
+      "start": 447.81,
+      "end": 448.21,
+      "text": "menu"
+    },
+    {
+      "start": 448.21,
+      "end": 448.73,
+      "text": "when"
+    },
+    {
+      "start": 448.73,
+      "end": 449.27,
+      "text": "families"
+    },
+    {
+      "start": 449.27,
+      "end": 449.97,
+      "text": "assemble"
+    },
+    {
+      "start": 449.97,
+      "end": 450.65,
+      "text": "with"
+    },
+    {
+      "start": 450.65,
+      "end": 450.93,
+      "text": "all"
+    },
+    {
+      "start": 450.93,
+      "end": 451.09,
+      "text": "of"
+    },
+    {
+      "start": 451.09,
+      "end": 451.21,
+      "text": "the"
+    },
+    {
+      "start": 451.21,
+      "end": 451.77,
+      "text": "joys"
+    },
+    {
+      "start": 451.77,
+      "end": 451.91,
+      "text": "and"
+    },
+    {
+      "start": 451.91,
+      "end": 452.71,
+      "text": "dysfunctions"
+    },
+    {
+      "start": 452.71,
+      "end": 453.59,
+      "text": "appertaining"
+    },
+    {
+      "start": 453.59,
+      "end": 454.39,
+      "text": "thereunto."
+    },
+    {
+      "start": 456.19,
+      "end": 456.83,
+      "text": "To"
+    },
+    {
+      "start": 456.83,
+      "end": 457.17,
+      "text": "journey"
+    },
+    {
+      "start": 457.17,
+      "end": 457.47,
+      "text": "is"
+    },
+    {
+      "start": 457.47,
+      "end": 457.63,
+      "text": "to"
+    },
+    {
+      "start": 457.63,
+      "end": 457.99,
+      "text": "embrace"
+    },
+    {
+      "start": 457.99,
+      "end": 458.47,
+      "text": "change,"
+    },
+    {
+      "start": 459.17,
+      "end": 459.41,
+      "text": "and"
+    },
+    {
+      "start": 459.41,
+      "end": 459.59,
+      "text": "though"
+    },
+    {
+      "start": 459.59,
+      "end": 459.77,
+      "text": "we"
+    },
+    {
+      "start": 459.77,
+      "end": 459.97,
+      "text": "sit"
+    },
+    {
+      "start": 459.97,
+      "end": 460.13,
+      "text": "in"
+    },
+    {
+      "start": 460.13,
+      "end": 460.25,
+      "text": "the"
+    },
+    {
+      "start": 460.25,
+      "end": 460.55,
+      "text": "shadow"
+    },
+    {
+      "start": 460.55,
+      "end": 460.81,
+      "text": "of"
+    },
+    {
+      "start": 460.81,
+      "end": 460.91,
+      "text": "the"
+    },
+    {
+      "start": 460.91,
+      "end": 461.23,
+      "text": "halls"
+    },
+    {
+      "start": 461.23,
+      "end": 461.45,
+      "text": "of"
+    },
+    {
+      "start": 461.45,
+      "end": 462.09,
+      "text": "erudition"
+    },
+    {
+      "start": 462.09,
+      "end": 462.27,
+      "text": "and"
+    },
+    {
+      "start": 462.27,
+      "end": 462.89,
+      "text": "scholarship,"
+    },
+    {
+      "start": 464.13,
+      "end": 464.65,
+      "text": "though"
+    },
+    {
+      "start": 464.65,
+      "end": 464.85,
+      "text": "you"
+    },
+    {
+      "start": 464.85,
+      "end": 465.11,
+      "text": "walk"
+    },
+    {
+      "start": 465.11,
+      "end": 465.47,
+      "text": "today"
+    },
+    {
+      "start": 465.47,
+      "end": 465.61,
+      "text": "on"
+    },
+    {
+      "start": 465.61,
+      "end": 465.73,
+      "text": "an"
+    },
+    {
+      "start": 465.73,
+      "end": 466.21,
+      "text": "established"
+    },
+    {
+      "start": 466.21,
+      "end": 466.79,
+      "text": "path"
+    },
+    {
+      "start": 466.79,
+      "end": 467.11,
+      "text": "in"
+    },
+    {
+      "start": 467.11,
+      "end": 467.27,
+      "text": "the"
+    },
+    {
+      "start": 467.27,
+      "end": 467.65,
+      "text": "echoing"
+    },
+    {
+      "start": 467.65,
+      "end": 468.21,
+      "text": "footsteps"
+    },
+    {
+      "start": 468.21,
+      "end": 468.55,
+      "text": "of"
+    },
+    {
+      "start": 468.55,
+      "end": 469.09,
+      "text": "ceremony,"
+    },
+    {
+      "start": 469.83,
+      "end": 470.15,
+      "text": "we"
+    },
+    {
+      "start": 470.15,
+      "end": 470.47,
+      "text": "know"
+    },
+    {
+      "start": 470.47,
+      "end": 471.03,
+      "text": "you"
+    },
+    {
+      "start": 471.03,
+      "end": 471.21,
+      "text": "are"
+    },
+    {
+      "start": 471.21,
+      "end": 471.61,
+      "text": "also"
+    },
+    {
+      "start": 471.61,
+      "end": 472.11,
+      "text": "building"
+    },
+    {
+      "start": 472.11,
+      "end": 472.65,
+      "text": "new"
+    },
+    {
+      "start": 472.65,
+      "end": 473.07,
+      "text": "paths"
+    },
+    {
+      "start": 473.07,
+      "end": 473.69,
+      "text": "that"
+    },
+    {
+      "start": 473.69,
+      "end": 473.91,
+      "text": "need"
+    },
+    {
+      "start": 473.91,
+      "end": 474.07,
+      "text": "to"
+    },
+    {
+      "start": 474.07,
+      "end": 474.23,
+      "text": "be"
+    },
+    {
+      "start": 474.23,
+      "end": 474.55,
+      "text": "built."
+    },
+    {
+      "start": 475.47,
+      "end": 475.65,
+      "text": "Paths"
+    },
+    {
+      "start": 475.65,
+      "end": 475.71,
+      "text": "that"
+    },
+    {
+      "start": 475.71,
+      "end": 475.89,
+      "text": "we"
+    },
+    {
+      "start": 475.89,
+      "end": 476.03,
+      "text": "are"
+    },
+    {
+      "start": 476.03,
+      "end": 476.23,
+      "text": "not"
+    },
+    {
+      "start": 476.23,
+      "end": 476.61,
+      "text": "capable"
+    },
+    {
+      "start": 476.61,
+      "end": 476.91,
+      "text": "of"
+    },
+    {
+      "start": 476.91,
+      "end": 477.35,
+      "text": "building,"
+    },
+    {
+      "start": 477.77,
+      "end": 478.05,
+      "text": "things"
+    },
+    {
+      "start": 478.05,
+      "end": 478.25,
+      "text": "we"
+    },
+    {
+      "start": 478.25,
+      "end": 478.55,
+      "text": "cannot"
+    },
+    {
+      "start": 478.55,
+      "end": 478.97,
+      "text": "see,"
+    },
+    {
+      "start": 479.69,
+      "end": 479.93,
+      "text": "and"
+    },
+    {
+      "start": 479.93,
+      "end": 480.15,
+      "text": "these"
+    },
+    {
+      "start": 480.15,
+      "end": 480.37,
+      "text": "new"
+    },
+    {
+      "start": 480.37,
+      "end": 480.69,
+      "text": "roads"
+    },
+    {
+      "start": 480.69,
+      "end": 480.85,
+      "text": "and"
+    },
+    {
+      "start": 480.85,
+      "end": 481.17,
+      "text": "bridges"
+    },
+    {
+      "start": 481.17,
+      "end": 481.67,
+      "text": "can"
+    },
+    {
+      "start": 481.67,
+      "end": 481.95,
+      "text": "only"
+    },
+    {
+      "start": 481.95,
+      "end": 482.17,
+      "text": "be"
+    },
+    {
+      "start": 482.17,
+      "end": 482.61,
+      "text": "constructed"
+    },
+    {
+      "start": 482.61,
+      "end": 483.01,
+      "text": "by"
+    },
+    {
+      "start": 483.01,
+      "end": 483.39,
+      "text": "you"
+    },
+    {
+      "start": 483.39,
+      "end": 483.77,
+      "text": "and"
+    },
+    {
+      "start": 483.77,
+      "end": 483.95,
+      "text": "you"
+    },
+    {
+      "start": 483.95,
+      "end": 484.35,
+      "text": "alone."
+    },
+    {
+      "start": 485.09,
+      "end": 485.57,
+      "text": "Today"
+    },
+    {
+      "start": 485.57,
+      "end": 485.95,
+      "text": "affords"
+    },
+    {
+      "start": 485.95,
+      "end": 486.35,
+      "text": "you"
+    },
+    {
+      "start": 486.35,
+      "end": 486.77,
+      "text": "the"
+    },
+    {
+      "start": 486.77,
+      "end": 487.11,
+      "text": "perfect"
+    },
+    {
+      "start": 487.11,
+      "end": 487.71,
+      "text": "opportunity"
+    },
+    {
+      "start": 487.71,
+      "end": 488.69,
+      "text": "to"
+    },
+    {
+      "start": 488.69,
+      "end": 488.95,
+      "text": "re"
+    },
+    {
+      "start": 488.95,
+      "end": 489.15,
+      "text": "-meet"
+    },
+    {
+      "start": 489.15,
+      "end": 489.75,
+      "text": "family,"
+    },
+    {
+      "start": 490.33,
+      "end": 490.75,
+      "text": "friends,"
+    },
+    {
+      "start": 491.45,
+      "end": 491.65,
+      "text": "and"
+    },
+    {
+      "start": 491.65,
+      "end": 492.11,
+      "text": "mentors."
+    },
+    {
+      "start": 493.33,
+      "end": 493.67,
+      "text": "It's"
+    },
+    {
+      "start": 493.67,
+      "end": 493.81,
+      "text": "the"
+    },
+    {
+      "start": 493.81,
+      "end": 494.09,
+      "text": "perfect"
+    },
+    {
+      "start": 494.09,
+      "end": 494.43,
+      "text": "time"
+    },
+    {
+      "start": 494.43,
+      "end": 494.59,
+      "text": "for"
+    },
+    {
+      "start": 494.59,
+      "end": 494.69,
+      "text": "you"
+    },
+    {
+      "start": 494.69,
+      "end": 494.81,
+      "text": "to"
+    },
+    {
+      "start": 494.81,
+      "end": 494.99,
+      "text": "re"
+    },
+    {
+      "start": 494.99,
+      "end": 495.11,
+      "text": "-meet"
+    },
+    {
+      "start": 495.11,
+      "end": 495.49,
+      "text": "everyone"
+    },
+    {
+      "start": 495.49,
+      "end": 495.67,
+      "text": "that"
+    },
+    {
+      "start": 495.67,
+      "end": 495.83,
+      "text": "you"
+    },
+    {
+      "start": 495.83,
+      "end": 496.05,
+      "text": "think"
+    },
+    {
+      "start": 496.05,
+      "end": 496.25,
+      "text": "you"
+    },
+    {
+      "start": 496.25,
+      "end": 496.53,
+      "text": "know,"
+    },
+    {
+      "start": 496.73,
+      "end": 496.95,
+      "text": "not"
+    },
+    {
+      "start": 496.95,
+      "end": 497.15,
+      "text": "as"
+    },
+    {
+      "start": 497.15,
+      "end": 497.41,
+      "text": "my"
+    },
+    {
+      "start": 497.41,
+      "end": 497.81,
+      "text": "X"
+    },
+    {
+      "start": 497.81,
+      "end": 498.25,
+      "text": "or"
+    },
+    {
+      "start": 498.25,
+      "end": 498.43,
+      "text": "my"
+    },
+    {
+      "start": 498.43,
+      "end": 498.87,
+      "text": "Y"
+    },
+    {
+      "start": 498.87,
+      "end": 499.21,
+      "text": "or"
+    },
+    {
+      "start": 499.21,
+      "end": 499.43,
+      "text": "my"
+    },
+    {
+      "start": 499.43,
+      "end": 499.77,
+      "text": "Z,"
+    },
+    {
+      "start": 500.73,
+      "end": 501.09,
+      "text": "but"
+    },
+    {
+      "start": 501.09,
+      "end": 501.45,
+      "text": "as"
+    },
+    {
+      "start": 501.45,
+      "end": 502.23,
+      "text": "whoever"
+    },
+    {
+      "start": 502.23,
+      "end": 502.53,
+      "text": "that"
+    },
+    {
+      "start": 502.53,
+      "end": 502.79,
+      "text": "person"
+    },
+    {
+      "start": 502.79,
+      "end": 503.31,
+      "text": "actually"
+    },
+    {
+      "start": 503.31,
+      "end": 503.83,
+      "text": "is."
+    },
+    {
+      "start": 504.91,
+      "end": 505.25,
+      "text": "It's"
+    },
+    {
+      "start": 505.25,
+      "end": 505.43,
+      "text": "harder"
+    },
+    {
+      "start": 505.43,
+      "end": 505.63,
+      "text": "to"
+    },
+    {
+      "start": 505.63,
+      "end": 505.87,
+      "text": "build"
+    },
+    {
+      "start": 505.87,
+      "end": 506.09,
+      "text": "than"
+    },
+    {
+      "start": 506.09,
+      "end": 506.25,
+      "text": "to"
+    },
+    {
+      "start": 506.25,
+      "end": 506.63,
+      "text": "destroy."
+    },
+    {
+      "start": 506.63,
+      "end": 507.65,
+      "text": "To"
+    },
+    {
+      "start": 507.65,
+      "end": 507.87,
+      "text": "build"
+    },
+    {
+      "start": 507.87,
+      "end": 507.99,
+      "text": "us"
+    },
+    {
+      "start": 507.99,
+      "end": 508.15,
+      "text": "to"
+    },
+    {
+      "start": 508.15,
+      "end": 508.61,
+      "text": "engage"
+    },
+    {
+      "start": 508.61,
+      "end": 509.35,
+      "text": "and"
+    },
+    {
+      "start": 509.35,
+      "end": 509.51,
+      "text": "to"
+    },
+    {
+      "start": 509.51,
+      "end": 510.05,
+      "text": "change,"
+    },
+    {
+      "start": 510.67,
+      "end": 510.85,
+      "text": "in"
+    },
+    {
+      "start": 510.85,
+      "end": 511.11,
+      "text": "jazz"
+    },
+    {
+      "start": 511.11,
+      "end": 511.65,
+      "text": "we"
+    },
+    {
+      "start": 511.65,
+      "end": 512.05,
+      "text": "call"
+    },
+    {
+      "start": 512.05,
+      "end": 512.81,
+      "text": "progressing"
+    },
+    {
+      "start": 512.81,
+      "end": 513.43,
+      "text": "harmonies"
+    },
+    {
+      "start": 513.43,
+      "end": 514.09,
+      "text": "changes,"
+    },
+    {
+      "start": 514.61,
+      "end": 514.71,
+      "text": "chord"
+    },
+    {
+      "start": 514.71,
+      "end": 515.25,
+      "text": "changes."
+    },
+    {
+      "start": 516.11,
+      "end": 516.11,
+      "text": "Changes"
+    },
+    {
+      "start": 516.11,
+      "end": 516.33,
+      "text": "are"
+    },
+    {
+      "start": 516.33,
+      "end": 516.49,
+      "text": "like"
+    },
+    {
+      "start": 516.49,
+      "end": 516.99,
+      "text": "obstacles"
+    },
+    {
+      "start": 516.99,
+      "end": 517.29,
+      "text": "on"
+    },
+    {
+      "start": 517.29,
+      "end": 517.39,
+      "text": "a"
+    },
+    {
+      "start": 517.39,
+      "end": 517.67,
+      "text": "speed"
+    },
+    {
+      "start": 517.67,
+      "end": 518.05,
+      "text": "course."
+    },
+    {
+      "start": 518.55,
+      "end": 518.87,
+      "text": "They"
+    },
+    {
+      "start": 518.87,
+      "end": 519.23,
+      "text": "demand"
+    },
+    {
+      "start": 519.23,
+      "end": 519.49,
+      "text": "your"
+    },
+    {
+      "start": 519.49,
+      "end": 519.89,
+      "text": "attention"
+    },
+    {
+      "start": 519.89,
+      "end": 520.53,
+      "text": "and"
+    },
+    {
+      "start": 520.53,
+      "end": 520.91,
+      "text": "require"
+    },
+    {
+      "start": 520.91,
+      "end": 521.21,
+      "text": "you"
+    },
+    {
+      "start": 521.21,
+      "end": 521.35,
+      "text": "to"
+    },
+    {
+      "start": 521.35,
+      "end": 521.55,
+      "text": "be"
+    },
+    {
+      "start": 521.55,
+      "end": 521.95,
+      "text": "present."
+    },
+    {
+      "start": 522.89,
+      "end": 523.13,
+      "text": "They"
+    },
+    {
+      "start": 523.13,
+      "end": 523.27,
+      "text": "are"
+    },
+    {
+      "start": 523.27,
+      "end": 523.63,
+      "text": "coming,"
+    },
+    {
+      "start": 524.45,
+      "end": 524.91,
+      "text": "they"
+    },
+    {
+      "start": 524.91,
+      "end": 525.07,
+      "text": "are"
+    },
+    {
+      "start": 525.07,
+      "end": 525.49,
+      "text": "here,"
+    },
+    {
+      "start": 526.09,
+      "end": 526.37,
+      "text": "and"
+    },
+    {
+      "start": 526.37,
+      "end": 526.51,
+      "text": "then"
+    },
+    {
+      "start": 526.51,
+      "end": 526.75,
+      "text": "they're"
+    },
+    {
+      "start": 526.75,
+      "end": 527.03,
+      "text": "gone."
+    },
+    {
+      "start": 527.91,
+      "end": 528.09,
+      "text": "And"
+    },
+    {
+      "start": 528.09,
+      "end": 528.21,
+      "text": "if"
+    },
+    {
+      "start": 528.21,
+      "end": 528.33,
+      "text": "you"
+    },
+    {
+      "start": 528.33,
+      "end": 528.53,
+      "text": "miss"
+    },
+    {
+      "start": 528.53,
+      "end": 528.85,
+      "text": "them,"
+    },
+    {
+      "start": 529.21,
+      "end": 529.49,
+      "text": "they're"
+    },
+    {
+      "start": 529.49,
+      "end": 529.75,
+      "text": "long"
+    },
+    {
+      "start": 529.75,
+      "end": 530.11,
+      "text": "gone."
+    },
+    {
+      "start": 531.21,
+      "end": 531.53,
+      "text": "That's"
+    },
+    {
+      "start": 531.53,
+      "end": 531.65,
+      "text": "how"
+    },
+    {
+      "start": 531.65,
+      "end": 531.85,
+      "text": "life"
+    },
+    {
+      "start": 531.85,
+      "end": 532.23,
+      "text": "comes."
+    },
+    {
+      "start": 532.23,
+      "end": 533.41,
+      "text": "each"
+    },
+    {
+      "start": 533.41,
+      "end": 533.93,
+      "text": "moment"
+    },
+    {
+      "start": 533.93,
+      "end": 534.71,
+      "text": "is"
+    },
+    {
+      "start": 534.71,
+      "end": 534.85,
+      "text": "a"
+    },
+    {
+      "start": 534.85,
+      "end": 535.27,
+      "text": "procession"
+    },
+    {
+      "start": 535.27,
+      "end": 535.87,
+      "text": "from"
+    },
+    {
+      "start": 535.87,
+      "end": 536.07,
+      "text": "the"
+    },
+    {
+      "start": 536.07,
+      "end": 536.51,
+      "text": "future"
+    },
+    {
+      "start": 536.51,
+      "end": 537.57,
+      "text": "into"
+    },
+    {
+      "start": 537.57,
+      "end": 537.81,
+      "text": "the"
+    },
+    {
+      "start": 537.81,
+      "end": 538.23,
+      "text": "past"
+    },
+    {
+      "start": 538.23,
+      "end": 539.29,
+      "text": "and"
+    },
+    {
+      "start": 539.29,
+      "end": 539.49,
+      "text": "that"
+    },
+    {
+      "start": 539.49,
+      "end": 539.77,
+      "text": "sweet"
+    },
+    {
+      "start": 539.77,
+      "end": 540.13,
+      "text": "spot"
+    },
+    {
+      "start": 540.13,
+      "end": 540.53,
+      "text": "is"
+    },
+    {
+      "start": 540.53,
+      "end": 541.11,
+      "text": "always"
+    },
+    {
+      "start": 541.11,
+      "end": 541.37,
+      "text": "the"
+    },
+    {
+      "start": 541.37,
+      "end": 541.79,
+      "text": "present"
+    },
+    {
+      "start": 543.13,
+      "end": 544.11,
+      "text": "live"
+    },
+    {
+      "start": 544.11,
+      "end": 544.25,
+      "text": "in"
+    },
+    {
+      "start": 544.25,
+      "end": 544.39,
+      "text": "that"
+    },
+    {
+      "start": 544.39,
+      "end": 544.63,
+      "text": "sweet"
+    },
+    {
+      "start": 544.63,
+      "end": 544.99,
+      "text": "spot"
+    },
+    {
+      "start": 544.99,
+      "end": 546.29,
+      "text": "be"
+    },
+    {
+      "start": 546.29,
+      "end": 546.75,
+      "text": "present"
+    },
+    {
+      "start": 546.75,
+      "end": 547.77,
+      "text": "be"
+    },
+    {
+      "start": 547.77,
+      "end": 548.09,
+      "text": "present"
+    },
+    {
+      "start": 548.09,
+      "end": 548.31,
+      "text": "here"
+    },
+    {
+      "start": 548.31,
+      "end": 548.77,
+      "text": "today"
+    },
+    {
+      "start": 548.77,
+      "end": 550.01,
+      "text": "whether"
+    },
+    {
+      "start": 550.01,
+      "end": 550.25,
+      "text": "you"
+    },
+    {
+      "start": 550.25,
+      "end": 550.49,
+      "text": "hung"
+    },
+    {
+      "start": 550.49,
+      "end": 550.93,
+      "text": "over"
+    },
+    {
+      "start": 552.69,
+      "end": 553.73,
+      "text": "whether"
+    },
+    {
+      "start": 553.73,
+      "end": 554.05,
+      "text": "you're"
+    },
+    {
+      "start": 554.05,
+      "end": 554.39,
+      "text": "bored"
+    },
+    {
+      "start": 554.39,
+      "end": 556.01,
+      "text": "whether"
+    },
+    {
+      "start": 556.01,
+      "end": 556.29,
+      "text": "you're"
+    },
+    {
+      "start": 556.29,
+      "end": 556.41,
+      "text": "ready"
+    },
+    {
+      "start": 556.41,
+      "end": 556.61,
+      "text": "to"
+    },
+    {
+      "start": 556.61,
+      "end": 557.01,
+      "text": "go"
+    },
+    {
+      "start": 557.01,
+      "end": 558.15,
+      "text": "be"
+    },
+    {
+      "start": 558.15,
+      "end": 558.59,
+      "text": "present"
+    },
+    {
+      "start": 558.59,
+      "end": 559.49,
+      "text": "force"
+    },
+    {
+      "start": 559.49,
+      "end": 559.91,
+      "text": "yourself"
+    },
+    {
+      "start": 559.91,
+      "end": 560.13,
+      "text": "to"
+    },
+    {
+      "start": 560.13,
+      "end": 560.31,
+      "text": "be"
+    },
+    {
+      "start": 560.31,
+      "end": 560.71,
+      "text": "present"
+    },
+    {
+      "start": 560.71,
+      "end": 561.75,
+      "text": "the"
+    },
+    {
+      "start": 561.75,
+      "end": 561.93,
+      "text": "great"
+    },
+    {
+      "start": 561.93,
+      "end": 562.35,
+      "text": "night"
+    },
+    {
+      "start": 562.35,
+      "end": 562.85,
+      "text": "Sir"
+    },
+    {
+      "start": 562.85,
+      "end": 563.37,
+      "text": "Lancelot"
+    },
+    {
+      "start": 563.37,
+      "end": 563.53,
+      "text": "of"
+    },
+    {
+      "start": 563.53,
+      "end": 563.67,
+      "text": "the"
+    },
+    {
+      "start": 563.67,
+      "end": 563.87,
+      "text": "round"
+    },
+    {
+      "start": 563.87,
+      "end": 564.41,
+      "text": "table,"
+    },
+    {
+      "start": 564.97,
+      "end": 566.13,
+      "text": "came"
+    },
+    {
+      "start": 566.13,
+      "end": 566.51,
+      "text": "upon"
+    },
+    {
+      "start": 566.51,
+      "end": 566.67,
+      "text": "an"
+    },
+    {
+      "start": 566.67,
+      "end": 567.31,
+      "text": "unpassable"
+    },
+    {
+      "start": 567.31,
+      "end": 567.71,
+      "text": "bridge"
+    },
+    {
+      "start": 567.71,
+      "end": 568.15,
+      "text": "that"
+    },
+    {
+      "start": 568.15,
+      "end": 568.27,
+      "text": "was"
+    },
+    {
+      "start": 568.27,
+      "end": 568.43,
+      "text": "the"
+    },
+    {
+      "start": 568.43,
+      "end": 568.65,
+      "text": "blade"
+    },
+    {
+      "start": 568.65,
+      "end": 568.83,
+      "text": "of"
+    },
+    {
+      "start": 568.83,
+      "end": 568.95,
+      "text": "a"
+    },
+    {
+      "start": 568.95,
+      "end": 569.25,
+      "text": "sword."
+    },
+    {
+      "start": 569.91,
+      "end": 570.17,
+      "text": "It"
+    },
+    {
+      "start": 570.17,
+      "end": 570.31,
+      "text": "was"
+    },
+    {
+      "start": 570.31,
+      "end": 570.59,
+      "text": "stretched"
+    },
+    {
+      "start": 570.59,
+      "end": 570.91,
+      "text": "over"
+    },
+    {
+      "start": 570.91,
+      "end": 571.05,
+      "text": "a"
+    },
+    {
+      "start": 571.05,
+      "end": 571.55,
+      "text": "bottomless"
+    },
+    {
+      "start": 571.55,
+      "end": 572.05,
+      "text": "moat"
+    },
+    {
+      "start": 572.05,
+      "end": 572.35,
+      "text": "of"
+    },
+    {
+      "start": 572.35,
+      "end": 572.77,
+      "text": "raging"
+    },
+    {
+      "start": 572.77,
+      "end": 573.37,
+      "text": "water."
+    },
+    {
+      "start": 574.45,
+      "end": 574.85,
+      "text": "He"
+    },
+    {
+      "start": 574.85,
+      "end": 575.01,
+      "text": "was"
+    },
+    {
+      "start": 575.01,
+      "end": 575.39,
+      "text": "challenged"
+    },
+    {
+      "start": 575.39,
+      "end": 575.63,
+      "text": "to"
+    },
+    {
+      "start": 575.63,
+      "end": 575.95,
+      "text": "rescue"
+    },
+    {
+      "start": 575.95,
+      "end": 576.29,
+      "text": "Queen"
+    },
+    {
+      "start": 576.29,
+      "end": 576.81,
+      "text": "Guinevere"
+    },
+    {
+      "start": 576.81,
+      "end": 576.99,
+      "text": "on"
+    },
+    {
+      "start": 576.99,
+      "end": 577.11,
+      "text": "the"
+    },
+    {
+      "start": 577.11,
+      "end": 577.27,
+      "text": "other"
+    },
+    {
+      "start": 577.27,
+      "end": 577.71,
+      "text": "side."
+    },
+    {
+      "start": 578.25,
+      "end": 578.35,
+      "text": "And"
+    },
+    {
+      "start": 578.35,
+      "end": 578.57,
+      "text": "after"
+    },
+    {
+      "start": 578.57,
+      "end": 579.05,
+      "text": "surveying"
+    },
+    {
+      "start": 579.05,
+      "end": 579.19,
+      "text": "the"
+    },
+    {
+      "start": 579.19,
+      "end": 579.65,
+      "text": "situation"
+    },
+    {
+      "start": 579.65,
+      "end": 580.25,
+      "text": "and"
+    },
+    {
+      "start": 580.25,
+      "end": 580.45,
+      "text": "being"
+    },
+    {
+      "start": 580.45,
+      "end": 580.75,
+      "text": "told"
+    },
+    {
+      "start": 580.75,
+      "end": 581.03,
+      "text": "no"
+    },
+    {
+      "start": 581.03,
+      "end": 581.31,
+      "text": "knight"
+    },
+    {
+      "start": 581.31,
+      "end": 581.47,
+      "text": "had"
+    },
+    {
+      "start": 581.47,
+      "end": 581.73,
+      "text": "ever"
+    },
+    {
+      "start": 581.73,
+      "end": 582.21,
+      "text": "successfully"
+    },
+    {
+      "start": 582.21,
+      "end": 582.59,
+      "text": "kept"
+    },
+    {
+      "start": 582.59,
+      "end": 582.81,
+      "text": "his"
+    },
+    {
+      "start": 582.81,
+      "end": 583.15,
+      "text": "balance"
+    },
+    {
+      "start": 583.15,
+      "end": 583.37,
+      "text": "in"
+    },
+    {
+      "start": 583.37,
+      "end": 583.69,
+      "text": "crossing,"
+    },
+    {
+      "start": 584.07,
+      "end": 584.25,
+      "text": "he"
+    },
+    {
+      "start": 584.25,
+      "end": 584.47,
+      "text": "really"
+    },
+    {
+      "start": 584.47,
+      "end": 584.71,
+      "text": "wanted"
+    },
+    {
+      "start": 584.71,
+      "end": 584.91,
+      "text": "to"
+    },
+    {
+      "start": 584.91,
+      "end": 585.07,
+      "text": "just"
+    },
+    {
+      "start": 585.07,
+      "end": 585.33,
+      "text": "leave"
+    },
+    {
+      "start": 585.33,
+      "end": 585.53,
+      "text": "and"
+    },
+    {
+      "start": 585.53,
+      "end": 585.77,
+      "text": "forget"
+    },
+    {
+      "start": 585.77,
+      "end": 586.01,
+      "text": "about"
+    },
+    {
+      "start": 586.01,
+      "end": 586.21,
+      "text": "the"
+    },
+    {
+      "start": 586.21,
+      "end": 586.45,
+      "text": "queen."
+    },
+    {
+      "start": 588.69,
+      "end": 588.95,
+      "text": "But"
+    },
+    {
+      "start": 588.95,
+      "end": 589.05,
+      "text": "he"
+    },
+    {
+      "start": 589.05,
+      "end": 589.23,
+      "text": "said,"
+    },
+    {
+      "start": 589.31,
+      "end": 589.43,
+      "text": "well,"
+    },
+    {
+      "start": 589.49,
+      "end": 589.69,
+      "text": "I'm"
+    },
+    {
+      "start": 589.69,
+      "end": 590.01,
+      "text": "here."
+    },
+    {
+      "start": 590.01,
+      "end": 591.01,
+      "text": "So,"
+    },
+    {
+      "start": 591.01,
+      "end": 592.03,
+      "text": "he"
+    },
+    {
+      "start": 592.03,
+      "end": 592.19,
+      "text": "took"
+    },
+    {
+      "start": 592.19,
+      "end": 592.35,
+      "text": "his"
+    },
+    {
+      "start": 592.35,
+      "end": 592.53,
+      "text": "arm"
+    },
+    {
+      "start": 592.53,
+      "end": 592.93,
+      "text": "off"
+    },
+    {
+      "start": 592.93,
+      "end": 593.95,
+      "text": "and"
+    },
+    {
+      "start": 593.95,
+      "end": 594.09,
+      "text": "he"
+    },
+    {
+      "start": 594.09,
+      "end": 594.45,
+      "text": "crossed"
+    },
+    {
+      "start": 594.45,
+      "end": 594.89,
+      "text": "that"
+    },
+    {
+      "start": 594.89,
+      "end": 595.37,
+      "text": "blade"
+    },
+    {
+      "start": 595.37,
+      "end": 596.01,
+      "text": "on"
+    },
+    {
+      "start": 596.01,
+      "end": 596.47,
+      "text": "bloodied"
+    },
+    {
+      "start": 596.47,
+      "end": 596.77,
+      "text": "hand"
+    },
+    {
+      "start": 596.77,
+      "end": 596.93,
+      "text": "and"
+    },
+    {
+      "start": 596.93,
+      "end": 597.15,
+      "text": "knee."
+    },
+    {
+      "start": 597.93,
+      "end": 598.25,
+      "text": "On"
+    },
+    {
+      "start": 598.25,
+      "end": 598.65,
+      "text": "returning"
+    },
+    {
+      "start": 598.65,
+      "end": 598.85,
+      "text": "with"
+    },
+    {
+      "start": 598.85,
+      "end": 599.03,
+      "text": "the"
+    },
+    {
+      "start": 599.03,
+      "end": 599.33,
+      "text": "Queen,"
+    },
+    {
+      "start": 599.69,
+      "end": 599.81,
+      "text": "he"
+    },
+    {
+      "start": 599.81,
+      "end": 599.95,
+      "text": "was"
+    },
+    {
+      "start": 599.95,
+      "end": 600.19,
+      "text": "asked,"
+    },
+    {
+      "start": 600.51,
+      "end": 600.65,
+      "text": "why"
+    },
+    {
+      "start": 600.65,
+      "end": 600.79,
+      "text": "did"
+    },
+    {
+      "start": 600.79,
+      "end": 600.95,
+      "text": "you"
+    },
+    {
+      "start": 600.95,
+      "end": 601.11,
+      "text": "take"
+    },
+    {
+      "start": 601.11,
+      "end": 601.33,
+      "text": "your"
+    },
+    {
+      "start": 601.33,
+      "end": 601.51,
+      "text": "arm"
+    },
+    {
+      "start": 601.51,
+      "end": 601.89,
+      "text": "off?"
+    },
+    {
+      "start": 602.21,
+      "end": 602.41,
+      "text": "He"
+    },
+    {
+      "start": 602.41,
+      "end": 602.79,
+      "text": "replied,"
+    },
+    {
+      "start": 603.11,
+      "end": 603.39,
+      "text": "I"
+    },
+    {
+      "start": 603.39,
+      "end": 603.61,
+      "text": "didn't"
+    },
+    {
+      "start": 603.61,
+      "end": 603.79,
+      "text": "want"
+    },
+    {
+      "start": 603.79,
+      "end": 603.97,
+      "text": "to"
+    },
+    {
+      "start": 603.97,
+      "end": 604.23,
+      "text": "worry"
+    },
+    {
+      "start": 604.23,
+      "end": 604.53,
+      "text": "about"
+    },
+    {
+      "start": 604.53,
+      "end": 604.79,
+      "text": "getting"
+    },
+    {
+      "start": 604.79,
+      "end": 605.11,
+      "text": "cut."
+    },
+    {
+      "start": 605.99,
+      "end": 606.37,
+      "text": "He"
+    },
+    {
+      "start": 606.37,
+      "end": 606.89,
+      "text": "understood"
+    },
+    {
+      "start": 606.89,
+      "end": 607.69,
+      "text": "to"
+    },
+    {
+      "start": 607.69,
+      "end": 608.01,
+      "text": "cross"
+    },
+    {
+      "start": 608.01,
+      "end": 608.31,
+      "text": "this"
+    },
+    {
+      "start": 608.31,
+      "end": 608.85,
+      "text": "bridge"
+    },
+    {
+      "start": 608.85,
+      "end": 609.47,
+      "text": "is"
+    },
+    {
+      "start": 609.47,
+      "end": 609.79,
+      "text": "about"
+    },
+    {
+      "start": 609.79,
+      "end": 610.11,
+      "text": "getting"
+    },
+    {
+      "start": 610.11,
+      "end": 610.43,
+      "text": "cut."
+    },
+    {
+      "start": 611.87,
+      "end": 612.19,
+      "text": "We"
+    },
+    {
+      "start": 612.19,
+      "end": 612.35,
+      "text": "all"
+    },
+    {
+      "start": 612.35,
+      "end": 612.51,
+      "text": "have"
+    },
+    {
+      "start": 612.51,
+      "end": 612.75,
+      "text": "such"
+    },
+    {
+      "start": 612.75,
+      "end": 613.07,
+      "text": "bridges"
+    },
+    {
+      "start": 613.07,
+      "end": 613.33,
+      "text": "to"
+    },
+    {
+      "start": 613.33,
+      "end": 613.65,
+      "text": "cross"
+    },
+    {
+      "start": 613.65,
+      "end": 614.73,
+      "text": "and"
+    },
+    {
+      "start": 614.73,
+      "end": 615.03,
+      "text": "those"
+    },
+    {
+      "start": 615.03,
+      "end": 615.39,
+      "text": "two"
+    },
+    {
+      "start": 615.39,
+      "end": 616.29,
+      "text": "are"
+    },
+    {
+      "start": 616.29,
+      "end": 616.47,
+      "text": "with"
+    },
+    {
+      "start": 616.47,
+      "end": 616.67,
+      "text": "us"
+    },
+    {
+      "start": 616.67,
+      "end": 616.89,
+      "text": "right"
+    },
+    {
+      "start": 616.89,
+      "end": 617.09,
+      "text": "here"
+    },
+    {
+      "start": 617.09,
+      "end": 617.45,
+      "text": "today"
+    },
+    {
+      "start": 617.45,
+      "end": 618.45,
+      "text": "because"
+    },
+    {
+      "start": 618.45,
+      "end": 618.51,
+      "text": "Because"
+    },
+    {
+      "start": 618.51,
+      "end": 618.85,
+      "text": "all"
+    },
+    {
+      "start": 618.85,
+      "end": 619.03,
+      "text": "of"
+    },
+    {
+      "start": 619.03,
+      "end": 619.15,
+      "text": "the"
+    },
+    {
+      "start": 619.15,
+      "end": 619.67,
+      "text": "dynamics"
+    },
+    {
+      "start": 619.67,
+      "end": 619.97,
+      "text": "that"
+    },
+    {
+      "start": 619.97,
+      "end": 620.25,
+      "text": "shape"
+    },
+    {
+      "start": 620.25,
+      "end": 620.51,
+      "text": "our"
+    },
+    {
+      "start": 620.51,
+      "end": 620.87,
+      "text": "lives"
+    },
+    {
+      "start": 620.87,
+      "end": 621.13,
+      "text": "are"
+    },
+    {
+      "start": 621.13,
+      "end": 621.33,
+      "text": "right"
+    },
+    {
+      "start": 621.33,
+      "end": 621.51,
+      "text": "here"
+    },
+    {
+      "start": 621.51,
+      "end": 621.71,
+      "text": "with"
+    },
+    {
+      "start": 621.71,
+      "end": 622.15,
+      "text": "us."
+    },
+    {
+      "start": 623.01,
+      "end": 623.17,
+      "text": "And"
+    },
+    {
+      "start": 623.17,
+      "end": 623.37,
+      "text": "those"
+    },
+    {
+      "start": 623.37,
+      "end": 623.85,
+      "text": "dynamics"
+    },
+    {
+      "start": 623.85,
+      "end": 624.09,
+      "text": "are"
+    },
+    {
+      "start": 624.09,
+      "end": 624.61,
+      "text": "unruly"
+    },
+    {
+      "start": 624.61,
+      "end": 624.91,
+      "text": "and"
+    },
+    {
+      "start": 624.91,
+      "end": 625.23,
+      "text": "hard"
+    },
+    {
+      "start": 625.23,
+      "end": 625.57,
+      "text": "fought."
+    },
+    {
+      "start": 627.22,
+      "end": 627.53,
+      "text": "Improvisation"
+    },
+    {
+      "start": 627.53,
+      "end": 627.87,
+      "text": "is"
+    },
+    {
+      "start": 627.87,
+      "end": 628.09,
+      "text": "what"
+    },
+    {
+      "start": 628.09,
+      "end": 628.53,
+      "text": "challenges"
+    },
+    {
+      "start": 628.53,
+      "end": 629.43,
+      "text": "the"
+    },
+    {
+      "start": 629.43,
+      "end": 629.73,
+      "text": "jazz"
+    },
+    {
+      "start": 629.73,
+      "end": 629.97,
+      "text": "man"
+    },
+    {
+      "start": 629.97,
+      "end": 630.13,
+      "text": "to"
+    },
+    {
+      "start": 630.13,
+      "end": 630.29,
+      "text": "give"
+    },
+    {
+      "start": 630.29,
+      "end": 630.65,
+      "text": "order"
+    },
+    {
+      "start": 630.65,
+      "end": 631.67,
+      "text": "to"
+    },
+    {
+      "start": 631.67,
+      "end": 632.19,
+      "text": "an"
+    },
+    {
+      "start": 632.19,
+      "end": 633.41,
+      "text": "unknowable"
+    },
+    {
+      "start": 633.41,
+      "end": 633.69,
+      "text": "moment"
+    },
+    {
+      "start": 633.69,
+      "end": 633.91,
+      "text": "of"
+    },
+    {
+      "start": 633.91,
+      "end": 634.07,
+      "text": "the"
+    },
+    {
+      "start": 634.07,
+      "end": 634.35,
+      "text": "present."
+    },
+    {
+      "start": 635.43,
+      "end": 635.65,
+      "text": "The"
+    },
+    {
+      "start": 635.65,
+      "end": 636.09,
+      "text": "size"
+    },
+    {
+      "start": 636.09,
+      "end": 636.41,
+      "text": "and"
+    },
+    {
+      "start": 636.41,
+      "end": 636.99,
+      "text": "grandeur"
+    },
+    {
+      "start": 636.99,
+      "end": 637.21,
+      "text": "of"
+    },
+    {
+      "start": 637.21,
+      "end": 637.49,
+      "text": "this"
+    },
+    {
+      "start": 637.49,
+      "end": 638.01,
+      "text": "moment"
+    },
+    {
+      "start": 638.01,
+      "end": 638.87,
+      "text": "challenges"
+    },
+    {
+      "start": 638.87,
+      "end": 639.33,
+      "text": "you"
+    },
+    {
+      "start": 639.33,
+      "end": 639.53,
+      "text": "to"
+    },
+    {
+      "start": 639.53,
+      "end": 639.75,
+      "text": "be"
+    },
+    {
+      "start": 639.75,
+      "end": 640.15,
+      "text": "present"
+    },
+    {
+      "start": 640.15,
+      "end": 640.75,
+      "text": "and"
+    },
+    {
+      "start": 640.75,
+      "end": 640.93,
+      "text": "to"
+    },
+    {
+      "start": 640.93,
+      "end": 641.31,
+      "text": "create"
+    },
+    {
+      "start": 641.31,
+      "end": 641.59,
+      "text": "the"
+    },
+    {
+      "start": 641.59,
+      "end": 642.21,
+      "text": "relationships"
+    },
+    {
+      "start": 642.21,
+      "end": 642.75,
+      "text": "you"
+    },
+    {
+      "start": 642.75,
+      "end": 643.05,
+      "text": "want"
+    },
+    {
+      "start": 643.05,
+      "end": 643.27,
+      "text": "to"
+    },
+    {
+      "start": 643.27,
+      "end": 643.93,
+      "text": "experience."
+    },
+    {
+      "start": 643.93,
+      "end": 645.03,
+      "text": "This"
+    },
+    {
+      "start": 645.03,
+      "end": 645.33,
+      "text": "day"
+    },
+    {
+      "start": 645.33,
+      "end": 645.75,
+      "text": "is"
+    },
+    {
+      "start": 645.75,
+      "end": 645.93,
+      "text": "the"
+    },
+    {
+      "start": 645.93,
+      "end": 646.21,
+      "text": "final"
+    },
+    {
+      "start": 646.21,
+      "end": 646.51,
+      "text": "test"
+    },
+    {
+      "start": 646.51,
+      "end": 646.71,
+      "text": "of"
+    },
+    {
+      "start": 646.71,
+      "end": 646.85,
+      "text": "your"
+    },
+    {
+      "start": 646.85,
+      "end": 647.19,
+      "text": "college"
+    },
+    {
+      "start": 647.19,
+      "end": 647.67,
+      "text": "career."
+    },
+    {
+      "start": 648.87,
+      "end": 649.15,
+      "text": "What"
+    },
+    {
+      "start": 649.15,
+      "end": 649.35,
+      "text": "you"
+    },
+    {
+      "start": 649.35,
+      "end": 649.77,
+      "text": "do"
+    },
+    {
+      "start": 649.77,
+      "end": 650.31,
+      "text": "is"
+    },
+    {
+      "start": 650.31,
+      "end": 650.49,
+      "text": "what"
+    },
+    {
+      "start": 650.49,
+      "end": 650.69,
+      "text": "you"
+    },
+    {
+      "start": 650.69,
+      "end": 650.95,
+      "text": "will"
+    },
+    {
+      "start": 650.95,
+      "end": 651.21,
+      "text": "do."
+    },
+    {
+      "start": 651.81,
+      "end": 652.07,
+      "text": "I"
+    },
+    {
+      "start": 652.07,
+      "end": 652.27,
+      "text": "ask"
+    },
+    {
+      "start": 652.27,
+      "end": 652.57,
+      "text": "you"
+    },
+    {
+      "start": 652.57,
+      "end": 653.11,
+      "text": "to"
+    },
+    {
+      "start": 653.11,
+      "end": 653.39,
+      "text": "approach"
+    },
+    {
+      "start": 653.39,
+      "end": 653.65,
+      "text": "this"
+    },
+    {
+      "start": 653.65,
+      "end": 653.97,
+      "text": "day"
+    },
+    {
+      "start": 653.97,
+      "end": 654.93,
+      "text": "with"
+    },
+    {
+      "start": 654.93,
+      "end": 655.33,
+      "text": "grace,"
+    },
+    {
+      "start": 656.69,
+      "end": 656.85,
+      "text": "with"
+    },
+    {
+      "start": 656.85,
+      "end": 657.21,
+      "text": "grit,"
+    },
+    {
+      "start": 658.85,
+      "end": 659.07,
+      "text": "with"
+    },
+    {
+      "start": 659.07,
+      "end": 659.93,
+      "text": "graciousness,"
+    },
+    {
+      "start": 660.53,
+      "end": 660.81,
+      "text": "and"
+    },
+    {
+      "start": 660.81,
+      "end": 660.99,
+      "text": "with"
+    },
+    {
+      "start": 660.99,
+      "end": 661.37,
+      "text": "gratitude."
+    },
+    {
+      "start": 662.17,
+      "end": 662.51,
+      "text": "This"
+    },
+    {
+      "start": 662.51,
+      "end": 662.63,
+      "text": "is"
+    },
+    {
+      "start": 662.63,
+      "end": 662.83,
+      "text": "not"
+    },
+    {
+      "start": 662.83,
+      "end": 663.35,
+      "text": "preparation"
+    },
+    {
+      "start": 663.35,
+      "end": 663.75,
+      "text": "for"
+    },
+    {
+      "start": 663.75,
+      "end": 664.01,
+      "text": "life."
+    },
+    {
+      "start": 665.31,
+      "end": 665.57,
+      "text": "This"
+    },
+    {
+      "start": 665.57,
+      "end": 665.79,
+      "text": "is"
+    },
+    {
+      "start": 665.79,
+      "end": 666.11,
+      "text": "life."
+    },
+    {
+      "start": 667.53,
+      "end": 667.75,
+      "text": "Your"
+    },
+    {
+      "start": 667.75,
+      "end": 668.09,
+      "text": "diploma"
+    },
+    {
+      "start": 668.09,
+      "end": 668.33,
+      "text": "is"
+    },
+    {
+      "start": 668.33,
+      "end": 668.45,
+      "text": "a"
+    },
+    {
+      "start": 668.45,
+      "end": 668.79,
+      "text": "symbol."
+    },
+    {
+      "start": 669.27,
+      "end": 669.45,
+      "text": "It's"
+    },
+    {
+      "start": 669.45,
+      "end": 669.57,
+      "text": "a"
+    },
+    {
+      "start": 669.57,
+      "end": 669.79,
+      "text": "key."
+    },
+    {
+      "start": 670.37,
+      "end": 670.93,
+      "text": "You"
+    },
+    {
+      "start": 670.93,
+      "end": 671.07,
+      "text": "ever"
+    },
+    {
+      "start": 671.07,
+      "end": 671.21,
+      "text": "look"
+    },
+    {
+      "start": 671.21,
+      "end": 671.43,
+      "text": "all"
+    },
+    {
+      "start": 671.43,
+      "end": 671.63,
+      "text": "over"
+    },
+    {
+      "start": 671.63,
+      "end": 671.79,
+      "text": "your"
+    },
+    {
+      "start": 671.79,
+      "end": 672.05,
+      "text": "house"
+    },
+    {
+      "start": 672.05,
+      "end": 673.61,
+      "text": "for"
+    },
+    {
+      "start": 673.61,
+      "end": 673.79,
+      "text": "your"
+    },
+    {
+      "start": 673.79,
+      "end": 674.15,
+      "text": "keys"
+    },
+    {
+      "start": 674.15,
+      "end": 674.89,
+      "text": "and"
+    },
+    {
+      "start": 674.89,
+      "end": 675.05,
+      "text": "there"
+    },
+    {
+      "start": 675.05,
+      "end": 675.15,
+      "text": "in"
+    },
+    {
+      "start": 675.15,
+      "end": 675.29,
+      "text": "your"
+    },
+    {
+      "start": 675.29,
+      "end": 675.63,
+      "text": "hand?"
+    },
+    {
+      "start": 677.89,
+      "end": 678.19,
+      "text": "You're"
+    },
+    {
+      "start": 678.19,
+      "end": 678.27,
+      "text": "not"
+    },
+    {
+      "start": 678.27,
+      "end": 678.47,
+      "text": "ever"
+    },
+    {
+      "start": 678.47,
+      "end": 678.65,
+      "text": "going"
+    },
+    {
+      "start": 678.65,
+      "end": 678.71,
+      "text": "to"
+    },
+    {
+      "start": 678.71,
+      "end": 678.95,
+      "text": "find"
+    },
+    {
+      "start": 678.95,
+      "end": 679.29,
+      "text": "them."
+    },
+    {
+      "start": 680.61,
+      "end": 680.93,
+      "text": "When"
+    },
+    {
+      "start": 680.93,
+      "end": 681.07,
+      "text": "it"
+    },
+    {
+      "start": 681.07,
+      "end": 681.25,
+      "text": "comes"
+    },
+    {
+      "start": 681.25,
+      "end": 681.43,
+      "text": "to"
+    },
+    {
+      "start": 681.43,
+      "end": 681.53,
+      "text": "your"
+    },
+    {
+      "start": 681.53,
+      "end": 681.91,
+      "text": "support"
+    },
+    {
+      "start": 681.91,
+      "end": 682.43,
+      "text": "system,"
+    },
+    {
+      "start": 683.51,
+      "end": 683.87,
+      "text": "don't"
+    },
+    {
+      "start": 683.87,
+      "end": 684.15,
+      "text": "be"
+    },
+    {
+      "start": 684.15,
+      "end": 684.75,
+      "text": "oblivious"
+    },
+    {
+      "start": 684.75,
+      "end": 685.25,
+      "text": "of"
+    },
+    {
+      "start": 685.25,
+      "end": 685.41,
+      "text": "the"
+    },
+    {
+      "start": 685.41,
+      "end": 685.91,
+      "text": "obvious."
+    },
+    {
+      "start": 687.15,
+      "end": 687.35,
+      "text": "Great"
+    },
+    {
+      "start": 687.35,
+      "end": 687.63,
+      "text": "Mullah"
+    },
+    {
+      "start": 687.63,
+      "end": 687.89,
+      "text": "Nash"
+    },
+    {
+      "start": 687.89,
+      "end": 688.19,
+      "text": "Rudin"
+    },
+    {
+      "start": 688.19,
+      "end": 688.33,
+      "text": "is"
+    },
+    {
+      "start": 688.33,
+      "end": 688.47,
+      "text": "a"
+    },
+    {
+      "start": 688.47,
+      "end": 689.61,
+      "text": "13th"
+    },
+    {
+      "start": 689.61,
+      "end": 689.61,
+      "text": "century"
+    },
+    {
+      "start": 689.61,
+      "end": 690.07,
+      "text": "Sufi"
+    },
+    {
+      "start": 690.07,
+      "end": 690.43,
+      "text": "mystic."
+    },
+    {
+      "start": 691.47,
+      "end": 691.69,
+      "text": "He"
+    },
+    {
+      "start": 691.69,
+      "end": 691.83,
+      "text": "would"
+    },
+    {
+      "start": 691.83,
+      "end": 692.09,
+      "text": "pass"
+    },
+    {
+      "start": 692.09,
+      "end": 692.33,
+      "text": "the"
+    },
+    {
+      "start": 692.33,
+      "end": 692.61,
+      "text": "same"
+    },
+    {
+      "start": 692.61,
+      "end": 692.93,
+      "text": "border"
+    },
+    {
+      "start": 692.93,
+      "end": 693.39,
+      "text": "crossing"
+    },
+    {
+      "start": 693.39,
+      "end": 693.75,
+      "text": "every"
+    },
+    {
+      "start": 693.75,
+      "end": 694.03,
+      "text": "day,"
+    },
+    {
+      "start": 694.27,
+      "end": 694.33,
+      "text": "10,"
+    },
+    {
+      "start": 694.49,
+      "end": 694.79,
+      "text": "15"
+    },
+    {
+      "start": 694.79,
+      "end": 695.15,
+      "text": "years"
+    },
+    {
+      "start": 695.15,
+      "end": 695.37,
+      "text": "on"
+    },
+    {
+      "start": 695.37,
+      "end": 695.53,
+      "text": "a"
+    },
+    {
+      "start": 695.53,
+      "end": 695.81,
+      "text": "donkey,"
+    },
+    {
+      "start": 697.59,
+      "end": 698.07,
+      "text": "10,"
+    },
+    {
+      "start": 698.17,
+      "end": 698.39,
+      "text": "15"
+    },
+    {
+      "start": 698.39,
+      "end": 698.81,
+      "text": "times"
+    },
+    {
+      "start": 698.81,
+      "end": 698.97,
+      "text": "the"
+    },
+    {
+      "start": 698.97,
+      "end": 699.23,
+      "text": "border"
+    },
+    {
+      "start": 699.23,
+      "end": 699.51,
+      "text": "guards"
+    },
+    {
+      "start": 699.51,
+      "end": 699.67,
+      "text": "were"
+    },
+    {
+      "start": 699.67,
+      "end": 699.91,
+      "text": "stopping."
+    },
+    {
+      "start": 700.11,
+      "end": 700.11,
+      "text": "They"
+    },
+    {
+      "start": 700.11,
+      "end": 700.25,
+      "text": "would"
+    },
+    {
+      "start": 700.25,
+      "end": 700.49,
+      "text": "search"
+    },
+    {
+      "start": 700.49,
+      "end": 700.99,
+      "text": "everywhere."
+    },
+    {
+      "start": 701.39,
+      "end": 701.51,
+      "text": "They"
+    },
+    {
+      "start": 701.51,
+      "end": 701.69,
+      "text": "knew"
+    },
+    {
+      "start": 701.69,
+      "end": 701.87,
+      "text": "he"
+    },
+    {
+      "start": 701.87,
+      "end": 702.01,
+      "text": "was"
+    },
+    {
+      "start": 702.01,
+      "end": 702.37,
+      "text": "smuggling"
+    },
+    {
+      "start": 702.37,
+      "end": 703.11,
+      "text": "something."
+    },
+    {
+      "start": 705.17,
+      "end": 705.65,
+      "text": "Undisturbed"
+    },
+    {
+      "start": 705.65,
+      "end": 705.97,
+      "text": "in"
+    },
+    {
+      "start": 705.97,
+      "end": 707.29,
+      "text": "all"
+    },
+    {
+      "start": 707.29,
+      "end": 707.65,
+      "text": "areas"
+    },
+    {
+      "start": 707.65,
+      "end": 707.89,
+      "text": "of"
+    },
+    {
+      "start": 707.89,
+      "end": 708.03,
+      "text": "the"
+    },
+    {
+      "start": 708.03,
+      "end": 708.41,
+      "text": "donkey."
+    },
+    {
+      "start": 710.07,
+      "end": 710.43,
+      "text": "Never"
+    },
+    {
+      "start": 710.43,
+      "end": 710.81,
+      "text": "found"
+    },
+    {
+      "start": 710.81,
+      "end": 711.29,
+      "text": "anything."
+    },
+    {
+      "start": 712.49,
+      "end": 712.77,
+      "text": "Some"
+    },
+    {
+      "start": 712.77,
+      "end": 712.99,
+      "text": "few"
+    },
+    {
+      "start": 712.99,
+      "end": 713.21,
+      "text": "years"
+    },
+    {
+      "start": 713.21,
+      "end": 713.45,
+      "text": "after"
+    },
+    {
+      "start": 713.45,
+      "end": 713.69,
+      "text": "they"
+    },
+    {
+      "start": 713.69,
+      "end": 713.79,
+      "text": "had"
+    },
+    {
+      "start": 713.79,
+      "end": 713.95,
+      "text": "all"
+    },
+    {
+      "start": 713.95,
+      "end": 714.45,
+      "text": "retired"
+    },
+    {
+      "start": 714.45,
+      "end": 715.01,
+      "text": "and"
+    },
+    {
+      "start": 715.01,
+      "end": 715.59,
+      "text": "Nashruddin"
+    },
+    {
+      "start": 715.59,
+      "end": 715.97,
+      "text": "himself"
+    },
+    {
+      "start": 715.97,
+      "end": 716.21,
+      "text": "was"
+    },
+    {
+      "start": 716.21,
+      "end": 716.41,
+      "text": "no"
+    },
+    {
+      "start": 716.41,
+      "end": 716.71,
+      "text": "longer"
+    },
+    {
+      "start": 716.71,
+      "end": 717.15,
+      "text": "active,"
+    },
+    {
+      "start": 717.37,
+      "end": 717.65,
+      "text": "they"
+    },
+    {
+      "start": 717.65,
+      "end": 717.83,
+      "text": "all"
+    },
+    {
+      "start": 717.83,
+      "end": 718.03,
+      "text": "met"
+    },
+    {
+      "start": 718.03,
+      "end": 718.39,
+      "text": "together"
+    },
+    {
+      "start": 718.39,
+      "end": 718.55,
+      "text": "in"
+    },
+    {
+      "start": 718.55,
+      "end": 718.69,
+      "text": "a"
+    },
+    {
+      "start": 718.69,
+      "end": 718.85,
+      "text": "tea"
+    },
+    {
+      "start": 718.85,
+      "end": 719.19,
+      "text": "house."
+    },
+    {
+      "start": 720.11,
+      "end": 720.21,
+      "text": "And"
+    },
+    {
+      "start": 720.21,
+      "end": 720.33,
+      "text": "the"
+    },
+    {
+      "start": 720.33,
+      "end": 720.55,
+      "text": "guards"
+    },
+    {
+      "start": 720.55,
+      "end": 720.81,
+      "text": "said,"
+    },
+    {
+      "start": 720.95,
+      "end": 720.99,
+      "text": "come"
+    },
+    {
+      "start": 720.99,
+      "end": 721.25,
+      "text": "on,"
+    },
+    {
+      "start": 721.27,
+      "end": 721.37,
+      "text": "mother."
+    },
+    {
+      "start": 722.01,
+      "end": 722.21,
+      "text": "You"
+    },
+    {
+      "start": 722.21,
+      "end": 722.45,
+      "text": "beat"
+    },
+    {
+      "start": 722.45,
+      "end": 722.73,
+      "text": "us,"
+    },
+    {
+      "start": 722.75,
+      "end": 722.99,
+      "text": "okay?"
+    },
+    {
+      "start": 723.03,
+      "end": 723.17,
+      "text": "We"
+    },
+    {
+      "start": 723.17,
+      "end": 723.39,
+      "text": "all"
+    },
+    {
+      "start": 723.39,
+      "end": 723.77,
+      "text": "retired."
+    },
+    {
+      "start": 724.55,
+      "end": 724.77,
+      "text": "Please"
+    },
+    {
+      "start": 724.77,
+      "end": 725.05,
+      "text": "tell"
+    },
+    {
+      "start": 725.05,
+      "end": 725.37,
+      "text": "us."
+    },
+    {
+      "start": 726.09,
+      "end": 726.35,
+      "text": "You're"
+    },
+    {
+      "start": 726.35,
+      "end": 726.45,
+      "text": "not"
+    },
+    {
+      "start": 726.45,
+      "end": 726.59,
+      "text": "going"
+    },
+    {
+      "start": 726.59,
+      "end": 726.71,
+      "text": "to"
+    },
+    {
+      "start": 726.71,
+      "end": 726.77,
+      "text": "go"
+    },
+    {
+      "start": 726.77,
+      "end": 726.91,
+      "text": "to"
+    },
+    {
+      "start": 726.91,
+      "end": 727.13,
+      "text": "jail."
+    },
+    {
+      "start": 727.13,
+      "end": 727.23,
+      "text": "So"
+    },
+    {
+      "start": 727.23,
+      "end": 727.59,
+      "text": "what"
+    },
+    {
+      "start": 727.59,
+      "end": 727.75,
+      "text": "were"
+    },
+    {
+      "start": 727.75,
+      "end": 727.89,
+      "text": "you"
+    },
+    {
+      "start": 727.89,
+      "end": 728.23,
+      "text": "smuggling"
+    },
+    {
+      "start": 728.23,
+      "end": 728.51,
+      "text": "all"
+    },
+    {
+      "start": 728.51,
+      "end": 728.63,
+      "text": "of"
+    },
+    {
+      "start": 728.63,
+      "end": 728.79,
+      "text": "those"
+    },
+    {
+      "start": 728.79,
+      "end": 729.15,
+      "text": "years?"
+    },
+    {
+      "start": 730.05,
+      "end": 730.13,
+      "text": "And"
+    },
+    {
+      "start": 730.13,
+      "end": 730.29,
+      "text": "that"
+    },
+    {
+      "start": 730.29,
+      "end": 730.45,
+      "text": "fruit"
+    },
+    {
+      "start": 730.45,
+      "end": 730.99,
+      "text": "replied,"
+    },
+    {
+      "start": 731.57,
+      "end": 731.93,
+      "text": "donkeys,"
+    },
+    {
+      "start": 738.06,
+      "end": 738.28,
+      "text": "to"
+    },
+    {
+      "start": 738.28,
+      "end": 738.46,
+      "text": "my"
+    },
+    {
+      "start": 738.46,
+      "end": 738.74,
+      "text": "son"
+    },
+    {
+      "start": 738.74,
+      "end": 739.34,
+      "text": "Simeon,"
+    },
+    {
+      "start": 741.5,
+      "end": 742.04,
+      "text": "who"
+    },
+    {
+      "start": 742.04,
+      "end": 742.46,
+      "text": "graduates"
+    },
+    {
+      "start": 742.46,
+      "end": 742.9,
+      "text": "today."
+    },
+    {
+      "start": 744.18,
+      "end": 744.42,
+      "text": "And"
+    },
+    {
+      "start": 744.42,
+      "end": 744.54,
+      "text": "to"
+    },
+    {
+      "start": 744.54,
+      "end": 744.82,
+      "text": "all"
+    },
+    {
+      "start": 744.82,
+      "end": 745.1,
+      "text": "other"
+    },
+    {
+      "start": 745.1,
+      "end": 745.6,
+      "text": "graduates,"
+    },
+    {
+      "start": 745.82,
+      "end": 745.94,
+      "text": "I"
+    },
+    {
+      "start": 745.94,
+      "end": 746.12,
+      "text": "want"
+    },
+    {
+      "start": 746.12,
+      "end": 746.28,
+      "text": "to"
+    },
+    {
+      "start": 746.28,
+      "end": 746.6,
+      "text": "speak"
+    },
+    {
+      "start": 746.6,
+      "end": 746.9,
+      "text": "on"
+    },
+    {
+      "start": 746.9,
+      "end": 747.28,
+      "text": "behalf"
+    },
+    {
+      "start": 747.28,
+      "end": 747.6,
+      "text": "of"
+    },
+    {
+      "start": 747.6,
+      "end": 748.12,
+      "text": "Candace"
+    },
+    {
+      "start": 748.12,
+      "end": 748.9,
+      "text": "and"
+    },
+    {
+      "start": 748.9,
+      "end": 749.28,
+      "text": "Greg"
+    },
+    {
+      "start": 749.28,
+      "end": 750.06,
+      "text": "and"
+    },
+    {
+      "start": 750.06,
+      "end": 750.34,
+      "text": "all"
+    },
+    {
+      "start": 750.34,
+      "end": 750.52,
+      "text": "the"
+    },
+    {
+      "start": 750.52,
+      "end": 750.86,
+      "text": "parents"
+    },
+    {
+      "start": 750.86,
+      "end": 751.06,
+      "text": "and"
+    },
+    {
+      "start": 751.06,
+      "end": 751.34,
+      "text": "step"
+    },
+    {
+      "start": 751.34,
+      "end": 751.76,
+      "text": "-parents"
+    },
+    {
+      "start": 751.76,
+      "end": 752.36,
+      "text": "who"
+    },
+    {
+      "start": 752.36,
+      "end": 752.56,
+      "text": "don't"
+    },
+    {
+      "start": 752.56,
+      "end": 752.78,
+      "text": "have"
+    },
+    {
+      "start": 752.78,
+      "end": 752.92,
+      "text": "the"
+    },
+    {
+      "start": 752.92,
+      "end": 753.42,
+      "text": "opportunity"
+    },
+    {
+      "start": 753.42,
+      "end": 753.84,
+      "text": "to"
+    },
+    {
+      "start": 753.84,
+      "end": 754.42,
+      "text": "personally"
+    },
+    {
+      "start": 754.42,
+      "end": 755.2,
+      "text": "comment"
+    },
+    {
+      "start": 755.2,
+      "end": 755.92,
+      "text": "publicly."
+    },
+    {
+      "start": 756.44,
+      "end": 757.08,
+      "text": "That"
+    },
+    {
+      "start": 757.08,
+      "end": 757.4,
+      "text": "itself"
+    },
+    {
+      "start": 757.4,
+      "end": 757.66,
+      "text": "is"
+    },
+    {
+      "start": 757.66,
+      "end": 757.82,
+      "text": "a"
+    },
+    {
+      "start": 757.82,
+      "end": 758.04,
+      "text": "gift."
+    },
+    {
+      "start": 759.08,
+      "end": 760.06,
+      "text": "from"
+    },
+    {
+      "start": 760.06,
+      "end": 760.42,
+      "text": "every"
+    },
+    {
+      "start": 760.42,
+      "end": 760.82,
+      "text": "change"
+    },
+    {
+      "start": 760.82,
+      "end": 761.32,
+      "text": "diaper"
+    },
+    {
+      "start": 761.32,
+      "end": 762.6,
+      "text": "to"
+    },
+    {
+      "start": 762.6,
+      "end": 762.96,
+      "text": "every"
+    },
+    {
+      "start": 762.96,
+      "end": 763.46,
+      "text": "sickness"
+    },
+    {
+      "start": 763.46,
+      "end": 764.6,
+      "text": "to"
+    },
+    {
+      "start": 764.6,
+      "end": 764.94,
+      "text": "every"
+    },
+    {
+      "start": 764.94,
+      "end": 765.34,
+      "text": "shoulder"
+    },
+    {
+      "start": 765.34,
+      "end": 765.88,
+      "text": "ride"
+    },
+    {
+      "start": 782.8,
+      "end": 783.88,
+      "text": "and"
+    },
+    {
+      "start": 803.12,
+      "end": 804.34,
+      "text": "every"
+    },
+    {
+      "start": 804.34,
+      "end": 805.22,
+      "text": "every"
+    },
+    {
+      "start": 805.22,
+      "end": 805.76,
+      "text": "bedtime"
+    },
+    {
+      "start": 805.76,
+      "end": 806.16,
+      "text": "store"
+    },
+    {
+      "start": 806.16,
+      "end": 808.2,
+      "text": "every"
+    },
+    {
+      "start": 808.2,
+      "end": 808.58,
+      "text": "fight"
+    },
+    {
+      "start": 808.58,
+      "end": 808.92,
+      "text": "over"
+    },
+    {
+      "start": 808.92,
+      "end": 809.4,
+      "text": "curfew"
+    },
+    {
+      "start": 809.4,
+      "end": 810.9,
+      "text": "over"
+    },
+    {
+      "start": 810.9,
+      "end": 811.4,
+      "text": "homework"
+    },
+    {
+      "start": 811.4,
+      "end": 812.76,
+      "text": "over"
+    },
+    {
+      "start": 812.76,
+      "end": 813.48,
+      "text": "habits"
+    },
+    {
+      "start": 813.48,
+      "end": 814.36,
+      "text": "it's"
+    },
+    {
+      "start": 818.58,
+      "end": 818.82,
+      "text": "hard"
+    },
+    {
+      "start": 818.82,
+      "end": 820.1,
+      "text": "all"
+    },
+    {
+      "start": 820.1,
+      "end": 820.26,
+      "text": "of"
+    },
+    {
+      "start": 820.26,
+      "end": 820.42,
+      "text": "the"
+    },
+    {
+      "start": 820.42,
+      "end": 820.7,
+      "text": "all"
+    },
+    {
+      "start": 820.7,
+      "end": 820.8,
+      "text": "of"
+    },
+    {
+      "start": 820.8,
+      "end": 820.92,
+      "text": "the"
+    },
+    {
+      "start": 820.92,
+      "end": 822.22,
+      "text": "triumphs"
+    },
+    {
+      "start": 822.22,
+      "end": 822.3,
+      "text": "and"
+    },
+    {
+      "start": 822.3,
+      "end": 822.46,
+      "text": "the"
+    },
+    {
+      "start": 822.46,
+      "end": 822.94,
+      "text": "failures"
+    },
+    {
+      "start": 822.94,
+      "end": 824.38,
+      "text": "rolled"
+    },
+    {
+      "start": 824.38,
+      "end": 824.58,
+      "text": "up"
+    },
+    {
+      "start": 824.58,
+      "end": 824.82,
+      "text": "into"
+    },
+    {
+      "start": 824.82,
+      "end": 825.32,
+      "text": "one"
+    },
+    {
+      "start": 825.32,
+      "end": 826.72,
+      "text": "all"
+    },
+    {
+      "start": 826.72,
+      "end": 826.88,
+      "text": "of"
+    },
+    {
+      "start": 826.88,
+      "end": 827.12,
+      "text": "us"
+    },
+    {
+      "start": 827.12,
+      "end": 827.78,
+      "text": "we"
+    },
+    {
+      "start": 827.78,
+      "end": 828.06,
+      "text": "thank"
+    },
+    {
+      "start": 828.06,
+      "end": 828.42,
+      "text": "you"
+    },
+    {
+      "start": 829.89,
+      "end": 830.63,
+      "text": "all"
+    },
+    {
+      "start": 830.63,
+      "end": 830.81,
+      "text": "of"
+    },
+    {
+      "start": 830.81,
+      "end": 830.93,
+      "text": "you"
+    },
+    {
+      "start": 830.93,
+      "end": 831.11,
+      "text": "give"
+    },
+    {
+      "start": 831.11,
+      "end": 831.59,
+      "text": "meaning"
+    },
+    {
+      "start": 831.59,
+      "end": 831.89,
+      "text": "you"
+    },
+    {
+      "start": 831.89,
+      "end": 832.05,
+      "text": "give"
+    },
+    {
+      "start": 832.05,
+      "end": 832.41,
+      "text": "meaning"
+    },
+    {
+      "start": 832.41,
+      "end": 832.59,
+      "text": "and"
+    },
+    {
+      "start": 832.59,
+      "end": 832.93,
+      "text": "depth"
+    },
+    {
+      "start": 832.93,
+      "end": 833.79,
+      "text": "to"
+    },
+    {
+      "start": 833.79,
+      "end": 833.91,
+      "text": "our"
+    },
+    {
+      "start": 833.91,
+      "end": 834.45,
+      "text": "lives"
+    },
+    {
+      "start": 835.45,
+      "end": 835.97,
+      "text": "and"
+    },
+    {
+      "start": 835.97,
+      "end": 836.17,
+      "text": "so"
+    },
+    {
+      "start": 836.17,
+      "end": 836.37,
+      "text": "many"
+    },
+    {
+      "start": 836.37,
+      "end": 836.61,
+      "text": "good"
+    },
+    {
+      "start": 836.61,
+      "end": 837.01,
+      "text": "times"
+    },
+    {
+      "start": 839.48,
+      "end": 840.36,
+      "text": "we"
+    },
+    {
+      "start": 840.36,
+      "end": 841.82,
+      "text": "we"
+    },
+    {
+      "start": 841.82,
+      "end": 841.9,
+      "text": "are"
+    },
+    {
+      "start": 841.9,
+      "end": 842.1,
+      "text": "so"
+    },
+    {
+      "start": 842.1,
+      "end": 842.38,
+      "text": "proud"
+    },
+    {
+      "start": 842.38,
+      "end": 842.56,
+      "text": "of"
+    },
+    {
+      "start": 842.56,
+      "end": 842.66,
+      "text": "you"
+    },
+    {
+      "start": 842.66,
+      "end": 842.92,
+      "text": "all"
+    },
+    {
+      "start": 842.92,
+      "end": 844.46,
+      "text": "and"
+    },
+    {
+      "start": 844.46,
+      "end": 844.62,
+      "text": "we"
+    },
+    {
+      "start": 844.62,
+      "end": 844.88,
+      "text": "fear"
+    },
+    {
+      "start": 844.88,
+      "end": 845.06,
+      "text": "for"
+    },
+    {
+      "start": 845.06,
+      "end": 845.64,
+      "text": "you"
+    },
+    {
+      "start": 845.64,
+      "end": 847.8,
+      "text": "we"
+    },
+    {
+      "start": 847.8,
+      "end": 848.02,
+      "text": "fear"
+    },
+    {
+      "start": 848.02,
+      "end": 848.28,
+      "text": "because"
+    },
+    {
+      "start": 848.28,
+      "end": 848.54,
+      "text": "part"
+    },
+    {
+      "start": 848.54,
+      "end": 848.66,
+      "text": "of"
+    },
+    {
+      "start": 848.66,
+      "end": 848.82,
+      "text": "us"
+    },
+    {
+      "start": 848.82,
+      "end": 849.0,
+      "text": "is"
+    },
+    {
+      "start": 849.0,
+      "end": 849.18,
+      "text": "not"
+    },
+    {
+      "start": 849.18,
+      "end": 849.4,
+      "text": "ready"
+    },
+    {
+      "start": 849.4,
+      "end": 849.64,
+      "text": "to"
+    },
+    {
+      "start": 849.64,
+      "end": 850.08,
+      "text": "accept"
+    },
+    {
+      "start": 850.08,
+      "end": 850.8,
+      "text": "that"
+    },
+    {
+      "start": 850.8,
+      "end": 850.98,
+      "text": "you"
+    },
+    {
+      "start": 850.98,
+      "end": 851.14,
+      "text": "are"
+    },
+    {
+      "start": 851.14,
+      "end": 851.56,
+      "text": "grown"
+    },
+    {
+      "start": 851.56,
+      "end": 853.04,
+      "text": "but"
+    },
+    {
+      "start": 853.04,
+      "end": 853.28,
+      "text": "you"
+    },
+    {
+      "start": 853.28,
+      "end": 854.04,
+      "text": "are"
+    },
+    {
+      "start": 854.04,
+      "end": 855.04,
+      "text": "still"
+    },
+    {
+      "start": 855.04,
+      "end": 855.34,
+      "text": "to"
+    },
+    {
+      "start": 855.34,
+      "end": 855.68,
+      "text": "us"
+    },
+    {
+      "start": 855.68,
+      "end": 856.38,
+      "text": "you"
+    },
+    {
+      "start": 856.38,
+      "end": 856.56,
+      "text": "will"
+    },
+    {
+      "start": 856.56,
+      "end": 857.0,
+      "text": "always"
+    },
+    {
+      "start": 857.0,
+      "end": 857.3,
+      "text": "be"
+    },
+    {
+      "start": 857.3,
+      "end": 857.62,
+      "text": "our"
+    },
+    {
+      "start": 857.62,
+      "end": 857.94,
+      "text": "baby"
+    },
+    {
+      "start": 857.94,
+      "end": 859.34,
+      "text": "you"
+    },
+    {
+      "start": 859.34,
+      "end": 859.52,
+      "text": "will"
+    },
+    {
+      "start": 859.52,
+      "end": 859.9,
+      "text": "always"
+    },
+    {
+      "start": 859.9,
+      "end": 860.2,
+      "text": "be"
+    },
+    {
+      "start": 860.2,
+      "end": 860.52,
+      "text": "our"
+    },
+    {
+      "start": 860.52,
+      "end": 861.12,
+      "text": "child"
+    },
+    {
+      "start": 861.12,
+      "end": 862.76,
+      "text": "my"
+    },
+    {
+      "start": 862.76,
+      "end": 862.94,
+      "text": "dad"
+    },
+    {
+      "start": 862.94,
+      "end": 863.12,
+      "text": "is"
+    },
+    {
+      "start": 863.12,
+      "end": 863.3,
+      "text": "sitting"
+    },
+    {
+      "start": 863.3,
+      "end": 863.54,
+      "text": "right"
+    },
+    {
+      "start": 863.54,
+      "end": 863.74,
+      "text": "there"
+    },
+    {
+      "start": 863.74,
+      "end": 863.92,
+      "text": "he's"
+    },
+    {
+      "start": 863.92,
+      "end": 864.1,
+      "text": "still"
+    },
+    {
+      "start": 864.1,
+      "end": 864.3,
+      "text": "my"
+    },
+    {
+      "start": 864.3,
+      "end": 864.6,
+      "text": "dad"
+    },
+    {
+      "start": 864.6,
+      "end": 865.92,
+      "text": "we're"
+    },
+    {
+      "start": 865.92,
+      "end": 866.32,
+      "text": "parents"
+    },
+    {
+      "start": 866.32,
+      "end": 866.52,
+      "text": "and"
+    },
+    {
+      "start": 866.52,
+      "end": 866.7,
+      "text": "we're"
+    },
+    {
+      "start": 866.7,
+      "end": 866.88,
+      "text": "step"
+    },
+    {
+      "start": 866.88,
+      "end": 867.38,
+      "text": "-parents"
+    },
+    {
+      "start": 867.38,
+      "end": 868.32,
+      "text": "but"
+    },
+    {
+      "start": 868.32,
+      "end": 868.48,
+      "text": "we"
+    },
+    {
+      "start": 868.48,
+      "end": 868.84,
+      "text": "remain"
+    },
+    {
+      "start": 868.84,
+      "end": 869.32,
+      "text": "daughters"
+    },
+    {
+      "start": 869.32,
+      "end": 869.66,
+      "text": "and"
+    },
+    {
+      "start": 869.66,
+      "end": 870.0,
+      "text": "sons"
+    },
+    {
+      "start": 870.0,
+      "end": 870.34,
+      "text": "and"
+    },
+    {
+      "start": 870.34,
+      "end": 870.96,
+      "text": "grandsons"
+    },
+    {
+      "start": 870.96,
+      "end": 871.56,
+      "text": "and"
+    },
+    {
+      "start": 871.56,
+      "end": 872.08,
+      "text": "granddaughters"
+    },
+    {
+      "start": 872.08,
+      "end": 872.26,
+      "text": "and"
+    },
+    {
+      "start": 872.26,
+      "end": 872.52,
+      "text": "so"
+    },
+    {
+      "start": 872.52,
+      "end": 872.86,
+      "text": "on"
+    },
+    {
+      "start": 872.86,
+      "end": 873.46,
+      "text": "as"
+    },
+    {
+      "start": 873.46,
+      "end": 873.66,
+      "text": "deep"
+    },
+    {
+      "start": 873.66,
+      "end": 873.88,
+      "text": "as"
+    },
+    {
+      "start": 873.88,
+      "end": 874.1,
+      "text": "genes"
+    },
+    {
+      "start": 874.1,
+      "end": 874.36,
+      "text": "can"
+    },
+    {
+      "start": 874.36,
+      "end": 874.76,
+      "text": "remember"
+    },
+    {
+      "start": 874.76,
+      "end": 875.3,
+      "text": "and"
+    },
+    {
+      "start": 875.3,
+      "end": 875.46,
+      "text": "as"
+    },
+    {
+      "start": 875.46,
+      "end": 875.84,
+      "text": "far"
+    },
+    {
+      "start": 875.84,
+      "end": 876.1,
+      "text": "as"
+    },
+    {
+      "start": 876.1,
+      "end": 876.54,
+      "text": "insight"
+    },
+    {
+      "start": 876.54,
+      "end": 876.8,
+      "text": "can"
+    },
+    {
+      "start": 876.8,
+      "end": 877.12,
+      "text": "stretch"
+    },
+    {
+      "start": 877.12,
+      "end": 877.38,
+      "text": "into"
+    },
+    {
+      "start": 877.38,
+      "end": 877.58,
+      "text": "the"
+    },
+    {
+      "start": 877.58,
+      "end": 877.94,
+      "text": "future"
+    },
+    {
+      "start": 877.94,
+      "end": 878.68,
+      "text": "we"
+    },
+    {
+      "start": 878.68,
+      "end": 878.8,
+      "text": "are"
+    },
+    {
+      "start": 878.8,
+      "end": 879.14,
+      "text": "teachers"
+    },
+    {
+      "start": 879.14,
+      "end": 879.36,
+      "text": "but"
+    },
+    {
+      "start": 879.36,
+      "end": 879.5,
+      "text": "we"
+    },
+    {
+      "start": 879.5,
+      "end": 879.62,
+      "text": "are"
+    },
+    {
+      "start": 879.62,
+      "end": 879.9,
+      "text": "also"
+    },
+    {
+      "start": 879.9,
+      "end": 880.22,
+      "text": "sons"
+    },
+    {
+      "start": 880.22,
+      "end": 880.46,
+      "text": "and"
+    },
+    {
+      "start": 880.46,
+      "end": 880.82,
+      "text": "daughters"
+    },
+    {
+      "start": 880.82,
+      "end": 881.32,
+      "text": "and"
+    },
+    {
+      "start": 881.32,
+      "end": 881.8,
+      "text": "grandparents"
+    },
+    {
+      "start": 881.8,
+      "end": 882.02,
+      "text": "but"
+    },
+    {
+      "start": 882.02,
+      "end": 882.18,
+      "text": "we"
+    },
+    {
+      "start": 882.18,
+      "end": 882.18,
+      "text": "We"
+    },
+    {
+      "start": 882.18,
+      "end": 882.52,
+      "text": "remain"
+    },
+    {
+      "start": 882.52,
+      "end": 883.04,
+      "text": "students"
+    },
+    {
+      "start": 883.04,
+      "end": 883.34,
+      "text": "even"
+    },
+    {
+      "start": 883.34,
+      "end": 883.52,
+      "text": "as"
+    },
+    {
+      "start": 883.52,
+      "end": 883.72,
+      "text": "we"
+    },
+    {
+      "start": 883.72,
+      "end": 884.04,
+      "text": "teach."
+    },
+    {
+      "start": 884.8,
+      "end": 884.86,
+      "text": "We"
+    },
+    {
+      "start": 884.86,
+      "end": 885.0,
+      "text": "are"
+    },
+    {
+      "start": 885.0,
+      "end": 885.24,
+      "text": "brothers"
+    },
+    {
+      "start": 885.24,
+      "end": 885.48,
+      "text": "and"
+    },
+    {
+      "start": 885.48,
+      "end": 885.88,
+      "text": "sisters"
+    },
+    {
+      "start": 885.88,
+      "end": 886.52,
+      "text": "and"
+    },
+    {
+      "start": 886.52,
+      "end": 886.7,
+      "text": "will"
+    },
+    {
+      "start": 886.7,
+      "end": 887.06,
+      "text": "remain"
+    },
+    {
+      "start": 887.06,
+      "end": 887.34,
+      "text": "little"
+    },
+    {
+      "start": 887.34,
+      "end": 887.6,
+      "text": "or"
+    },
+    {
+      "start": 887.6,
+      "end": 887.82,
+      "text": "big"
+    },
+    {
+      "start": 887.82,
+      "end": 888.18,
+      "text": "brothers"
+    },
+    {
+      "start": 888.18,
+      "end": 888.36,
+      "text": "and"
+    },
+    {
+      "start": 888.36,
+      "end": 888.72,
+      "text": "sisters"
+    },
+    {
+      "start": 888.72,
+      "end": 889.2,
+      "text": "until"
+    },
+    {
+      "start": 889.2,
+      "end": 889.4,
+      "text": "we"
+    },
+    {
+      "start": 889.4,
+      "end": 889.62,
+      "text": "part"
+    },
+    {
+      "start": 889.62,
+      "end": 889.84,
+      "text": "from"
+    },
+    {
+      "start": 889.84,
+      "end": 890.02,
+      "text": "this"
+    },
+    {
+      "start": 890.02,
+      "end": 890.26,
+      "text": "earth."
+    },
+    {
+      "start": 890.88,
+      "end": 891.1,
+      "text": "We"
+    },
+    {
+      "start": 891.1,
+      "end": 891.24,
+      "text": "are"
+    },
+    {
+      "start": 891.24,
+      "end": 891.58,
+      "text": "friends"
+    },
+    {
+      "start": 891.58,
+      "end": 892.32,
+      "text": "and"
+    },
+    {
+      "start": 892.32,
+      "end": 892.54,
+      "text": "many"
+    },
+    {
+      "start": 892.54,
+      "end": 892.72,
+      "text": "of"
+    },
+    {
+      "start": 892.72,
+      "end": 892.84,
+      "text": "us"
+    },
+    {
+      "start": 892.84,
+      "end": 893.0,
+      "text": "will"
+    },
+    {
+      "start": 893.0,
+      "end": 893.34,
+      "text": "remain"
+    },
+    {
+      "start": 893.34,
+      "end": 893.64,
+      "text": "so"
+    },
+    {
+      "start": 893.64,
+      "end": 893.9,
+      "text": "in"
+    },
+    {
+      "start": 893.9,
+      "end": 894.22,
+      "text": "memory"
+    },
+    {
+      "start": 894.22,
+      "end": 894.54,
+      "text": "or"
+    },
+    {
+      "start": 894.54,
+      "end": 894.8,
+      "text": "in"
+    },
+    {
+      "start": 894.8,
+      "end": 895.16,
+      "text": "deed"
+    },
+    {
+      "start": 895.16,
+      "end": 896.08,
+      "text": "until"
+    },
+    {
+      "start": 896.08,
+      "end": 896.32,
+      "text": "this"
+    },
+    {
+      "start": 896.32,
+      "end": 896.76,
+      "text": "natural"
+    },
+    {
+      "start": 896.76,
+      "end": 897.06,
+      "text": "life"
+    },
+    {
+      "start": 897.06,
+      "end": 897.6,
+      "text": "ends"
+    },
+    {
+      "start": 897.6,
+      "end": 898.28,
+      "text": "for"
+    },
+    {
+      "start": 898.28,
+      "end": 898.54,
+      "text": "each"
+    },
+    {
+      "start": 898.54,
+      "end": 898.84,
+      "text": "and"
+    },
+    {
+      "start": 898.84,
+      "end": 899.16,
+      "text": "every"
+    },
+    {
+      "start": 899.16,
+      "end": 899.36,
+      "text": "one"
+    },
+    {
+      "start": 899.36,
+      "end": 899.52,
+      "text": "of"
+    },
+    {
+      "start": 899.52,
+      "end": 899.86,
+      "text": "us."
+    },
+    {
+      "start": 900.5,
+      "end": 900.62,
+      "text": "And"
+    },
+    {
+      "start": 900.62,
+      "end": 900.76,
+      "text": "in"
+    },
+    {
+      "start": 900.76,
+      "end": 900.98,
+      "text": "this"
+    },
+    {
+      "start": 900.98,
+      "end": 901.44,
+      "text": "cycle,"
+    },
+    {
+      "start": 901.74,
+      "end": 902.12,
+      "text": "we"
+    },
+    {
+      "start": 902.12,
+      "end": 902.56,
+      "text": "define"
+    },
+    {
+      "start": 902.56,
+      "end": 902.8,
+      "text": "each"
+    },
+    {
+      "start": 902.8,
+      "end": 903.16,
+      "text": "other's"
+    },
+    {
+      "start": 903.16,
+      "end": 903.5,
+      "text": "lives"
+    },
+    {
+      "start": 903.5,
+      "end": 903.96,
+      "text": "across"
+    },
+    {
+      "start": 903.96,
+      "end": 904.52,
+      "text": "times"
+    },
+    {
+      "start": 904.52,
+      "end": 904.94,
+      "text": "and"
+    },
+    {
+      "start": 904.94,
+      "end": 905.16,
+      "text": "for"
+    },
+    {
+      "start": 905.16,
+      "end": 905.48,
+      "text": "all"
+    },
+    {
+      "start": 905.48,
+      "end": 906.02,
+      "text": "times,"
+    },
+    {
+      "start": 906.16,
+      "end": 906.52,
+      "text": "even"
+    },
+    {
+      "start": 906.52,
+      "end": 906.78,
+      "text": "as"
+    },
+    {
+      "start": 906.78,
+      "end": 906.96,
+      "text": "we"
+    },
+    {
+      "start": 906.96,
+      "end": 907.36,
+      "text": "define"
+    },
+    {
+      "start": 907.36,
+      "end": 907.54,
+      "text": "it"
+    },
+    {
+      "start": 907.54,
+      "end": 907.68,
+      "text": "in"
+    },
+    {
+      "start": 907.68,
+      "end": 907.86,
+      "text": "this"
+    },
+    {
+      "start": 907.86,
+      "end": 908.12,
+      "text": "very"
+    },
+    {
+      "start": 908.12,
+      "end": 908.52,
+      "text": "moment."
+    },
+    {
+      "start": 908.52,
+      "end": 909.94,
+      "text": "We're"
+    },
+    {
+      "start": 909.94,
+      "end": 910.18,
+      "text": "proud"
+    },
+    {
+      "start": 910.18,
+      "end": 910.4,
+      "text": "of"
+    },
+    {
+      "start": 910.4,
+      "end": 910.58,
+      "text": "you,"
+    },
+    {
+      "start": 911.28,
+      "end": 911.4,
+      "text": "and"
+    },
+    {
+      "start": 911.4,
+      "end": 911.56,
+      "text": "we're"
+    },
+    {
+      "start": 911.56,
+      "end": 911.8,
+      "text": "also"
+    },
+    {
+      "start": 911.8,
+      "end": 912.08,
+      "text": "proud"
+    },
+    {
+      "start": 912.08,
+      "end": 912.26,
+      "text": "of"
+    },
+    {
+      "start": 912.26,
+      "end": 912.7,
+      "text": "ourselves"
+    },
+    {
+      "start": 912.7,
+      "end": 913.08,
+      "text": "in"
+    },
+    {
+      "start": 913.08,
+      "end": 913.36,
+      "text": "you."
+    },
+    {
+      "start": 913.98,
+      "end": 914.26,
+      "text": "In"
+    },
+    {
+      "start": 914.26,
+      "end": 914.5,
+      "text": "this"
+    },
+    {
+      "start": 914.5,
+      "end": 914.88,
+      "text": "cycle"
+    },
+    {
+      "start": 914.88,
+      "end": 915.14,
+      "text": "of"
+    },
+    {
+      "start": 915.14,
+      "end": 915.76,
+      "text": "experiences,"
+    },
+    {
+      "start": 916.36,
+      "end": 916.78,
+      "text": "we"
+    },
+    {
+      "start": 916.78,
+      "end": 917.16,
+      "text": "find"
+    },
+    {
+      "start": 917.16,
+      "end": 917.36,
+      "text": "the"
+    },
+    {
+      "start": 917.36,
+      "end": 917.68,
+      "text": "real"
+    },
+    {
+      "start": 917.68,
+      "end": 918.06,
+      "text": "meaning"
+    },
+    {
+      "start": 918.06,
+      "end": 918.36,
+      "text": "of"
+    },
+    {
+      "start": 918.36,
+      "end": 918.68,
+      "text": "life."
+    },
+    {
+      "start": 919.18,
+      "end": 919.44,
+      "text": "We"
+    },
+    {
+      "start": 919.44,
+      "end": 919.92,
+      "text": "are."
+    },
+    {
+      "start": 920.86,
+      "end": 920.96,
+      "text": "And"
+    },
+    {
+      "start": 920.96,
+      "end": 921.16,
+      "text": "to"
+    },
+    {
+      "start": 921.16,
+      "end": 921.54,
+      "text": "be"
+    },
+    {
+      "start": 921.54,
+      "end": 922.1,
+      "text": "is"
+    },
+    {
+      "start": 922.1,
+      "end": 922.28,
+      "text": "to"
+    },
+    {
+      "start": 922.28,
+      "end": 922.5,
+      "text": "be"
+    },
+    {
+      "start": 922.5,
+      "end": 922.9,
+      "text": "present."
+    },
+    {
+      "start": 923.66,
+      "end": 924.04,
+      "text": "That's"
+    },
+    {
+      "start": 924.04,
+      "end": 924.4,
+      "text": "why"
+    },
+    {
+      "start": 924.4,
+      "end": 925.52,
+      "text": "we're"
+    },
+    {
+      "start": 925.52,
+      "end": 925.76,
+      "text": "all"
+    },
+    {
+      "start": 925.76,
+      "end": 926.1,
+      "text": "gathered"
+    },
+    {
+      "start": 926.1,
+      "end": 926.46,
+      "text": "here"
+    },
+    {
+      "start": 926.46,
+      "end": 927.14,
+      "text": "in"
+    },
+    {
+      "start": 927.14,
+      "end": 927.66,
+      "text": "recognition"
+    },
+    {
+      "start": 927.66,
+      "end": 928.28,
+      "text": "and"
+    },
+    {
+      "start": 928.28,
+      "end": 928.72,
+      "text": "support"
+    },
+    {
+      "start": 928.72,
+      "end": 929.76,
+      "text": "to"
+    },
+    {
+      "start": 929.76,
+      "end": 930.2,
+      "text": "express"
+    },
+    {
+      "start": 930.2,
+      "end": 930.74,
+      "text": "respect"
+    },
+    {
+      "start": 930.74,
+      "end": 931.64,
+      "text": "and"
+    },
+    {
+      "start": 931.64,
+      "end": 931.82,
+      "text": "to"
+    },
+    {
+      "start": 931.82,
+      "end": 932.34,
+      "text": "celebrate"
+    },
+    {
+      "start": 932.34,
+      "end": 933.0,
+      "text": "with"
+    },
+    {
+      "start": 933.0,
+      "end": 933.18,
+      "text": "a"
+    },
+    {
+      "start": 933.18,
+      "end": 933.5,
+      "text": "communal"
+    },
+    {
+      "start": 933.5,
+      "end": 934.2,
+      "text": "demonstration"
+    },
+    {
+      "start": 934.2,
+      "end": 934.92,
+      "text": "of"
+    },
+    {
+      "start": 934.92,
+      "end": 935.6,
+      "text": "undying"
+    },
+    {
+      "start": 935.6,
+      "end": 936.08,
+      "text": "interest"
+    },
+    {
+      "start": 936.08,
+      "end": 936.66,
+      "text": "in"
+    },
+    {
+      "start": 936.66,
+      "end": 936.98,
+      "text": "you"
+    },
+    {
+      "start": 936.98,
+      "end": 937.66,
+      "text": "and"
+    },
+    {
+      "start": 937.66,
+      "end": 937.8,
+      "text": "a"
+    },
+    {
+      "start": 937.8,
+      "end": 938.38,
+      "text": "showering"
+    },
+    {
+      "start": 938.38,
+      "end": 938.62,
+      "text": "of"
+    },
+    {
+      "start": 938.62,
+      "end": 938.98,
+      "text": "love"
+    },
+    {
+      "start": 938.98,
+      "end": 939.7,
+      "text": "upon"
+    },
+    {
+      "start": 939.7,
+      "end": 940.3,
+      "text": "you."
+    },
+    {
+      "start": 941.12,
+      "end": 941.52,
+      "text": "Because"
+    },
+    {
+      "start": 941.52,
+      "end": 941.88,
+      "text": "there's"
+    },
+    {
+      "start": 941.88,
+      "end": 942.1,
+      "text": "such"
+    },
+    {
+      "start": 942.1,
+      "end": 942.78,
+      "text": "excitement"
+    },
+    {
+      "start": 942.78,
+      "end": 943.32,
+      "text": "and"
+    },
+    {
+      "start": 943.32,
+      "end": 943.84,
+      "text": "emotion"
+    },
+    {
+      "start": 943.84,
+      "end": 944.24,
+      "text": "coming"
+    },
+    {
+      "start": 944.24,
+      "end": 944.46,
+      "text": "at"
+    },
+    {
+      "start": 944.46,
+      "end": 944.64,
+      "text": "you"
+    },
+    {
+      "start": 944.64,
+      "end": 944.78,
+      "text": "from"
+    },
+    {
+      "start": 944.78,
+      "end": 945.1,
+      "text": "every"
+    },
+    {
+      "start": 945.1,
+      "end": 945.64,
+      "text": "direction,"
+    },
+    {
+      "start": 946.3,
+      "end": 946.58,
+      "text": "you"
+    },
+    {
+      "start": 946.58,
+      "end": 946.72,
+      "text": "could"
+    },
+    {
+      "start": 946.72,
+      "end": 947.12,
+      "text": "easily"
+    },
+    {
+      "start": 947.12,
+      "end": 947.5,
+      "text": "pass"
+    },
+    {
+      "start": 947.5,
+      "end": 947.78,
+      "text": "on"
+    },
+    {
+      "start": 947.78,
+      "end": 947.98,
+      "text": "from"
+    },
+    {
+      "start": 947.98,
+      "end": 948.22,
+      "text": "this"
+    },
+    {
+      "start": 948.22,
+      "end": 948.64,
+      "text": "moment"
+    },
+    {
+      "start": 948.64,
+      "end": 949.32,
+      "text": "without"
+    },
+    {
+      "start": 949.32,
+      "end": 949.8,
+      "text": "feeling"
+    },
+    {
+      "start": 949.8,
+      "end": 950.02,
+      "text": "the"
+    },
+    {
+      "start": 950.02,
+      "end": 950.32,
+      "text": "full"
+    },
+    {
+      "start": 950.32,
+      "end": 950.6,
+      "text": "weight"
+    },
+    {
+      "start": 950.6,
+      "end": 950.74,
+      "text": "of"
+    },
+    {
+      "start": 950.74,
+      "end": 950.88,
+      "text": "it"
+    },
+    {
+      "start": 950.88,
+      "end": 951.22,
+      "text": "all."
+    },
+    {
+      "start": 952.98,
+      "end": 953.28,
+      "text": "We"
+    },
+    {
+      "start": 953.28,
+      "end": 953.46,
+      "text": "have"
+    },
+    {
+      "start": 953.46,
+      "end": 953.76,
+      "text": "come"
+    },
+    {
+      "start": 953.76,
+      "end": 954.28,
+      "text": "from"
+    },
+    {
+      "start": 954.28,
+      "end": 954.66,
+      "text": "all"
+    },
+    {
+      "start": 954.66,
+      "end": 955.0,
+      "text": "over"
+    },
+    {
+      "start": 955.0,
+      "end": 955.16,
+      "text": "the"
+    },
+    {
+      "start": 955.16,
+      "end": 955.6,
+      "text": "planet"
+    },
+    {
+      "start": 955.6,
+      "end": 956.8,
+      "text": "because"
+    },
+    {
+      "start": 956.8,
+      "end": 957.12,
+      "text": "of"
+    },
+    {
+      "start": 957.12,
+      "end": 957.44,
+      "text": "you."
+    },
+    {
+      "start": 958.84,
+      "end": 959.36,
+      "text": "Congratulations."
+    }
+  ],
+  "sentences": [
+    {
+      "number": 1,
+      "first_word": 0,
+      "last_word": 19,
+      "start": 2.1,
+      "end": 16.74,
+      "text": "Thank you very much, President Sullivan, Provost Lowe, Chairperson Chaffee, distinguished honorees, faculty, staff, graduates of the class of 2013."
+    },
+    {
+      "number": 2,
+      "first_word": 20,
+      "last_word": 27,
+      "start": 19.16,
+      "end": 22.94,
+      "text": "Because of you, we are assembled here today."
+    },
+    {
+      "number": 3,
+      "first_word": 28,
+      "last_word": 33,
+      "start": 24.16,
+      "end": 26.68,
+      "text": "Because you survived freshman tap classes."
+    },
+    {
+      "number": 4,
+      "first_word": 34,
+      "last_word": 49,
+      "start": 28.38,
+      "end": 32.78,
+      "text": "Because you were holed up in cubicles it barely howl until your eyes shut you down."
+    },
+    {
+      "number": 5,
+      "first_word": 50,
+      "last_word": 64,
+      "start": 34.08,
+      "end": 39.36,
+      "text": "Because you drank so much of Henderson's free coffee, they started charging during final week."
+    },
+    {
+      "number": 6,
+      "first_word": 65,
+      "last_word": 75,
+      "start": 41.05,
+      "end": 45.44,
+      "text": "Because you perfected your personal posture for the naked bike ride."
+    },
+    {
+      "number": 7,
+      "first_word": 76,
+      "last_word": 85,
+      "start": 47.1,
+      "end": 50.34,
+      "text": "And you still completed what you came here to do."
+    },
+    {
+      "number": 8,
+      "first_word": 86,
+      "last_word": 117,
+      "start": 51.52,
+      "end": 66.42,
+      "text": "All of us are assembled here in recognition and support to express respect and to celebrate with a communal demonstration of undying interest in you and a showering of love upon you."
+    },
+    {
+      "number": 9,
+      "first_word": 118,
+      "last_word": 147,
+      "start": 67.48,
+      "end": 79.2,
+      "text": "And because there's such excitement and emotion coming at you from every direction, you could easily pass on from this moment without fully appreciating and feeling the weight of it."
+    },
+    {
+      "number": 10,
+      "first_word": 148,
+      "last_word": 154,
+      "start": 79.84,
+      "end": 82.54,
+      "text": "Sit in the majesty of this moment."
+    },
+    {
+      "number": 11,
+      "first_word": 155,
+      "last_word": 169,
+      "start": 83.6,
+      "end": 90.56,
+      "text": "Standing right here alongside you is the entire sweep of your and our collective knowledge."
+    },
+    {
+      "number": 12,
+      "first_word": 170,
+      "last_word": 184,
+      "start": 91.52,
+      "end": 99.4,
+      "text": "We have come from all over this planet to share this experience today with you."
+    },
+    {
+      "number": 13,
+      "first_word": 185,
+      "last_word": 190,
+      "start": 101.66,
+      "end": 104.36,
+      "text": "We're parents and we're step -parents."
+    },
+    {
+      "number": 14,
+      "first_word": 191,
+      "last_word": 200,
+      "start": 105.42,
+      "end": 110.84,
+      "text": "Because of you, we learned how to animate bedtime stories."
+    },
+    {
+      "number": 15,
+      "first_word": 201,
+      "last_word": 210,
+      "start": 113.46,
+      "end": 117.96,
+      "text": "We learned an emotion much deeper than we thought possible."
+    },
+    {
+      "number": 16,
+      "first_word": 211,
+      "last_word": 219,
+      "start": 119.1,
+      "end": 122.06,
+      "text": "You entertained us with your humor and your exploits."
+    },
+    {
+      "number": 17,
+      "first_word": 220,
+      "last_word": 236,
+      "start": 122.9,
+      "end": 129.02,
+      "text": "You took us on a journey of you, and through you, we learned to better understand ourselves."
+    },
+    {
+      "number": 18,
+      "first_word": 237,
+      "last_word": 241,
+      "start": 129.92,
+      "end": 131.1,
+      "text": "You took us to school."
+    },
+    {
+      "number": 19,
+      "first_word": 242,
+      "last_word": 261,
+      "start": 131.96,
+      "end": 140.64,
+      "text": "You taught us empathy, patience, and forbearance, and you still teach us, to this very moment, the meaning of love."
+    },
+    {
+      "number": 20,
+      "first_word": 262,
+      "last_word": 314,
+      "start": 142.18,
+      "end": 169.42,
+      "text": "we are teachers because of you we too survived those freshman tap classes we stayed up preparing lesson plans reading papers and given that extra umptium to maintain UVM's tradition of mental style education you tested our nerves you did do that but you're debating and questioning kept our minds sharp and nimble."
+    },
+    {
+      "number": 21,
+      "first_word": 315,
+      "last_word": 343,
+      "start": 170.32,
+      "end": 183.54,
+      "text": "We followed your struggles and tribulations, pulled for you in your hours of deepest uncertainty, and now we celebrate and salute your successful negotiation of this most difficult journey."
+    },
+    {
+      "number": 22,
+      "first_word": 344,
+      "last_word": 346,
+      "start": 184.88,
+      "end": 185.92,
+      "text": "We are friends."
+    },
+    {
+      "number": 23,
+      "first_word": 347,
+      "last_word": 357,
+      "start": 188.4,
+      "end": 191.56,
+      "text": "Because of you, we parted harder than we knew was possible."
+    },
+    {
+      "number": 24,
+      "first_word": 358,
+      "last_word": 376,
+      "start": 194.33,
+      "end": 199.89,
+      "text": "We jumped off of the cliffs at Red Rock, hunger club metronome and at the at the Monkey House."
+    },
+    {
+      "number": 25,
+      "first_word": 377,
+      "last_word": 383,
+      "start": 201.09,
+      "end": 203.69,
+      "text": "We sat in Brennan's eating free popcorn."
+    },
+    {
+      "number": 26,
+      "first_word": 384,
+      "last_word": 403,
+      "start": 205.07,
+      "end": 211.87,
+      "text": "We studied with an intensity that was only exceeded by the kinship we feel with you and with one another."
+    },
+    {
+      "number": 27,
+      "first_word": 404,
+      "last_word": 412,
+      "start": 212.87,
+      "end": 215.75,
+      "text": "We have established bonds that will never be broken."
+    },
+    {
+      "number": 28,
+      "first_word": 413,
+      "last_word": 492,
+      "start": 216.65,
+      "end": 252.53,
+      "text": "Relationships cemented by the pressure of trials tribulations and various and sundry terrors that only visit college students we are brothers and sisters because of you we learned to share meals space the TV and the attention of our parents you supported us you set an example and you also teased us and aggravated us and you broke our toys and you did dumb things and you like to do those dumb things to us you enjoyed that torturing us."
+    },
+    {
+      "number": 29,
+      "first_word": 493,
+      "last_word": 502,
+      "start": 254.03,
+      "end": 258.42,
+      "text": "You were paying in the booty, but here we are."
+    },
+    {
+      "number": 30,
+      "first_word": 503,
+      "last_word": 516,
+      "start": 259.54,
+      "end": 263.8,
+      "text": "If you don't mess with us at the obligatory meal, I guess you're okay."
+    },
+    {
+      "number": 31,
+      "first_word": 517,
+      "last_word": 518,
+      "start": 265.06,
+      "end": 265.96,
+      "text": "We're grandparents."
+    },
+    {
+      "number": 32,
+      "first_word": 519,
+      "last_word": 526,
+      "start": 266.86,
+      "end": 268.8,
+      "text": "Because of you, we see our living legacy."
+    },
+    {
+      "number": 33,
+      "first_word": 527,
+      "last_word": 530,
+      "start": 269.8,
+      "end": 271.24,
+      "text": "You've animated our homes."
+    },
+    {
+      "number": 34,
+      "first_word": 531,
+      "last_word": 539,
+      "start": 272.68,
+      "end": 275.56,
+      "text": "In some instances, our home is also your home."
+    },
+    {
+      "number": 35,
+      "first_word": 540,
+      "last_word": 554,
+      "start": 276.7,
+      "end": 280.46,
+      "text": "We have shown you things that we were too busy to do with your parents."
+    },
+    {
+      "number": 36,
+      "first_word": 555,
+      "last_word": 565,
+      "start": 281.16,
+      "end": 285.52,
+      "text": "We were able to give freely without the responsibility of discipline."
+    },
+    {
+      "number": 37,
+      "first_word": 566,
+      "last_word": 582,
+      "start": 287.26,
+      "end": 292.12,
+      "text": "And we were also happily able to send you home when it got to be too much."
+    },
+    {
+      "number": 38,
+      "first_word": 583,
+      "last_word": 597,
+      "start": 293.88,
+      "end": 300.6,
+      "text": "Today the sweeping traditions of family and university sit together in one long present moment."
+    },
+    {
+      "number": 39,
+      "first_word": 598,
+      "last_word": 619,
+      "start": 301.66,
+      "end": 310.02,
+      "text": "All the living generations intertwine the known and the yet to be known locked in an unending dance of past and future."
+    },
+    {
+      "number": 40,
+      "first_word": 620,
+      "last_word": 628,
+      "start": 310.94,
+      "end": 313.12,
+      "text": "There's a favorite tradition we have in New Orleans."
+    },
+    {
+      "number": 41,
+      "first_word": 629,
+      "last_word": 633,
+      "start": 313.28,
+      "end": 314.28,
+      "text": "It's called a jazz parade."
+    },
+    {
+      "number": 42,
+      "first_word": 634,
+      "last_word": 644,
+      "start": 315.4,
+      "end": 318.02,
+      "text": "The dancers that follow the band are called the second line."
+    },
+    {
+      "number": 43,
+      "first_word": 645,
+      "last_word": 650,
+      "start": 319.0,
+      "end": 320.34,
+      "text": "The band is the first line."
+    },
+    {
+      "number": 44,
+      "first_word": 651,
+      "last_word": 665,
+      "start": 321.3,
+      "end": 325.4,
+      "text": "Our most celebrated song, When the Saints Go Marching In, has one line of lyric."
+    },
+    {
+      "number": 45,
+      "first_word": 666,
+      "last_word": 682,
+      "start": 325.62,
+      "end": 330.08,
+      "text": "It says, oh, Lord, I want to be in that number when the Saints go marching in."
+    },
+    {
+      "number": 46,
+      "first_word": 683,
+      "last_word": 689,
+      "start": 330.88,
+      "end": 332.56,
+      "text": "Well, we are in that number today."
+    },
+    {
+      "number": 47,
+      "first_word": 690,
+      "last_word": 694,
+      "start": 333.44,
+      "end": 334.96,
+      "text": "We are your second line."
+    },
+    {
+      "number": 48,
+      "first_word": 695,
+      "last_word": 699,
+      "start": 335.62,
+      "end": 337.04,
+      "text": "We are your support system."
+    },
+    {
+      "number": 49,
+      "first_word": 700,
+      "last_word": 705,
+      "start": 337.04,
+      "end": 340.58,
+      "text": "our presence today is our pride."
+    },
+    {
+      "number": 50,
+      "first_word": 706,
+      "last_word": 725,
+      "start": 342.22,
+      "end": 348.36,
+      "text": "And though there's much of life that you've got to face alone, you cannot make it out here by yourself."
+    },
+    {
+      "number": 51,
+      "first_word": 726,
+      "last_word": 754,
+      "start": 349.8,
+      "end": 360.36,
+      "text": "Your diploma is a hard -earned symbol of achievement, but the broadest education has already come from your life itself, and that life is all around you here today."
+    },
+    {
+      "number": 52,
+      "first_word": 755,
+      "last_word": 764,
+      "start": 361.54,
+      "end": 365.3,
+      "text": "Embrace it and cherish it right here in this moment."
+    },
+    {
+      "number": 53,
+      "first_word": 765,
+      "last_word": 789,
+      "start": 366.74,
+      "end": 374.42,
+      "text": "The widow of a successful New Orleans doctor once told me that she and her husband were at a luncheon banquet full of prominent doctors."
+    },
+    {
+      "number": 54,
+      "first_word": 790,
+      "last_word": 801,
+      "start": 375.48,
+      "end": 380.32,
+      "text": "During the meal he started to have trouble swallowing whatever he'd eaten."
+    },
+    {
+      "number": 55,
+      "first_word": 802,
+      "last_word": 808,
+      "start": 381.22,
+      "end": 383.48,
+      "text": "Being embarrassed he went to the bathroom."
+    },
+    {
+      "number": 56,
+      "first_word": 809,
+      "last_word": 827,
+      "start": 384.3,
+      "end": 390.72,
+      "text": "He blacked out and died alone in the bathroom with an entire support system just a few feet away."
+    },
+    {
+      "number": 57,
+      "first_word": 828,
+      "last_word": 838,
+      "start": 391.94,
+      "end": 395.48,
+      "text": "Don't you leave your support system when you are in distress."
+    },
+    {
+      "number": 58,
+      "first_word": 839,
+      "last_word": 840,
+      "start": 396.48,
+      "end": 397.16,
+      "text": "Embrace us."
+    },
+    {
+      "number": 59,
+      "first_word": 841,
+      "last_word": 847,
+      "start": 398.06,
+      "end": 400.0,
+      "text": "We are here when you need us."
+    },
+    {
+      "number": 60,
+      "first_word": 848,
+      "last_word": 861,
+      "start": 400.48,
+      "end": 403.74,
+      "text": "And if needs be, we will travel to where you need us to be."
+    },
+    {
+      "number": 61,
+      "first_word": 862,
+      "last_word": 882,
+      "start": 405.28,
+      "end": 421.49,
+      "text": "Just as we have come today from everywhere, just as we have come today from everywhere, we've come because of you."
+    },
+    {
+      "number": 62,
+      "first_word": 883,
+      "last_word": 888,
+      "start": 424.54,
+      "end": 425.62,
+      "text": "We couldn't wait to get here."
+    },
+    {
+      "number": 63,
+      "first_word": 889,
+      "last_word": 898,
+      "start": 425.78,
+      "end": 428.02,
+      "text": "It took 20 something years for us to get here."
+    },
+    {
+      "number": 64,
+      "first_word": 899,
+      "last_word": 912,
+      "start": 430.31,
+      "end": 434.25,
+      "text": "And as it is with all journeys, what was is not what will be."
+    },
+    {
+      "number": 65,
+      "first_word": 913,
+      "last_word": 923,
+      "start": 435.01,
+      "end": 437.89,
+      "text": "We all face some degree of difficulty to get here today."
+    },
+    {
+      "number": 66,
+      "first_word": 924,
+      "last_word": 930,
+      "start": 438.05,
+      "end": 440.35,
+      "text": "Adjustments had to be made, routines upset."
+    },
+    {
+      "number": 67,
+      "first_word": 931,
+      "last_word": 963,
+      "start": 441.05,
+      "end": 454.39,
+      "text": "And there will be more as this day wears on with the complexity of issues that are always on the menu when families assemble with all of the joys and dysfunctions appertaining thereunto."
+    },
+    {
+      "number": 68,
+      "first_word": 964,
+      "last_word": 1010,
+      "start": 456.19,
+      "end": 474.55,
+      "text": "To journey is to embrace change, and though we sit in the shadow of the halls of erudition and scholarship, though you walk today on an established path in the echoing footsteps of ceremony, we know you are also building new paths that need to be built."
+    },
+    {
+      "number": 69,
+      "first_word": 1011,
+      "last_word": 1037,
+      "start": 475.47,
+      "end": 484.35,
+      "text": "Paths that we are not capable of building, things we cannot see, and these new roads and bridges can only be constructed by you and you alone."
+    },
+    {
+      "number": 70,
+      "first_word": 1038,
+      "last_word": 1050,
+      "start": 485.09,
+      "end": 492.11,
+      "text": "Today affords you the perfect opportunity to re -meet family, friends, and mentors."
+    },
+    {
+      "number": 71,
+      "first_word": 1051,
+      "last_word": 1082,
+      "start": 493.33,
+      "end": 503.83,
+      "text": "It's the perfect time for you to re -meet everyone that you think you know, not as my X or my Y or my Z, but as whoever that person actually is."
+    },
+    {
+      "number": 72,
+      "first_word": 1083,
+      "last_word": 1089,
+      "start": 504.91,
+      "end": 506.63,
+      "text": "It's harder to build than to destroy."
+    },
+    {
+      "number": 73,
+      "first_word": 1090,
+      "last_word": 1106,
+      "start": 506.63,
+      "end": 515.25,
+      "text": "To build us to engage and to change, in jazz we call progressing harmonies changes, chord changes."
+    },
+    {
+      "number": 74,
+      "first_word": 1107,
+      "last_word": 1114,
+      "start": 516.11,
+      "end": 518.05,
+      "text": "Changes are like obstacles on a speed course."
+    },
+    {
+      "number": 75,
+      "first_word": 1115,
+      "last_word": 1124,
+      "start": 518.55,
+      "end": 521.95,
+      "text": "They demand your attention and require you to be present."
+    },
+    {
+      "number": 76,
+      "first_word": 1125,
+      "last_word": 1134,
+      "start": 522.89,
+      "end": 527.03,
+      "text": "They are coming, they are here, and then they're gone."
+    },
+    {
+      "number": 77,
+      "first_word": 1135,
+      "last_word": 1142,
+      "start": 527.91,
+      "end": 530.11,
+      "text": "And if you miss them, they're long gone."
+    },
+    {
+      "number": 78,
+      "first_word": 1143,
+      "last_word": 1146,
+      "start": 531.21,
+      "end": 532.23,
+      "text": "That's how life comes."
+    },
+    {
+      "number": 79,
+      "first_word": 1147,
+      "last_word": 1216,
+      "start": 532.23,
+      "end": 569.25,
+      "text": "each moment is a procession from the future into the past and that sweet spot is always the present live in that sweet spot be present be present here today whether you hung over whether you're bored whether you're ready to go be present force yourself to be present the great night Sir Lancelot of the round table, came upon an unpassable bridge that was the blade of a sword."
+    },
+    {
+      "number": 80,
+      "first_word": 1217,
+      "last_word": 1226,
+      "start": 569.91,
+      "end": 573.37,
+      "text": "It was stretched over a bottomless moat of raging water."
+    },
+    {
+      "number": 81,
+      "first_word": 1227,
+      "last_word": 1237,
+      "start": 574.45,
+      "end": 577.71,
+      "text": "He was challenged to rescue Queen Guinevere on the other side."
+    },
+    {
+      "number": 82,
+      "first_word": 1238,
+      "last_word": 1266,
+      "start": 578.25,
+      "end": 586.45,
+      "text": "And after surveying the situation and being told no knight had ever successfully kept his balance in crossing, he really wanted to just leave and forget about the queen."
+    },
+    {
+      "number": 83,
+      "first_word": 1267,
+      "last_word": 1272,
+      "start": 588.69,
+      "end": 590.01,
+      "text": "But he said, well, I'm here."
+    },
+    {
+      "number": 84,
+      "first_word": 1273,
+      "last_word": 1288,
+      "start": 590.01,
+      "end": 597.15,
+      "text": "So, he took his arm off and he crossed that blade on bloodied hand and knee."
+    },
+    {
+      "number": 85,
+      "first_word": 1289,
+      "last_word": 1303,
+      "start": 597.93,
+      "end": 601.89,
+      "text": "On returning with the Queen, he was asked, why did you take your arm off?"
+    },
+    {
+      "number": 86,
+      "first_word": 1304,
+      "last_word": 1313,
+      "start": 602.21,
+      "end": 605.11,
+      "text": "He replied, I didn't want to worry about getting cut."
+    },
+    {
+      "number": 87,
+      "first_word": 1314,
+      "last_word": 1323,
+      "start": 605.99,
+      "end": 610.43,
+      "text": "He understood to cross this bridge is about getting cut."
+    },
+    {
+      "number": 88,
+      "first_word": 1324,
+      "last_word": 1354,
+      "start": 611.87,
+      "end": 622.15,
+      "text": "We all have such bridges to cross and those two are with us right here today because Because all of the dynamics that shape our lives are right here with us."
+    },
+    {
+      "number": 89,
+      "first_word": 1355,
+      "last_word": 1362,
+      "start": 623.01,
+      "end": 625.57,
+      "text": "And those dynamics are unruly and hard fought."
+    },
+    {
+      "number": 90,
+      "first_word": 1363,
+      "last_word": 1379,
+      "start": 627.22,
+      "end": 634.35,
+      "text": "Improvisation is what challenges the jazz man to give order to an unknowable moment of the present."
+    },
+    {
+      "number": 91,
+      "first_word": 1380,
+      "last_word": 1400,
+      "start": 635.43,
+      "end": 643.93,
+      "text": "The size and grandeur of this moment challenges you to be present and to create the relationships you want to experience."
+    },
+    {
+      "number": 92,
+      "first_word": 1401,
+      "last_word": 1410,
+      "start": 643.93,
+      "end": 647.67,
+      "text": "This day is the final test of your college career."
+    },
+    {
+      "number": 93,
+      "first_word": 1411,
+      "last_word": 1418,
+      "start": 648.87,
+      "end": 651.21,
+      "text": "What you do is what you will do."
+    },
+    {
+      "number": 94,
+      "first_word": 1419,
+      "last_word": 1434,
+      "start": 651.81,
+      "end": 661.37,
+      "text": "I ask you to approach this day with grace, with grit, with graciousness, and with gratitude."
+    },
+    {
+      "number": 95,
+      "first_word": 1435,
+      "last_word": 1440,
+      "start": 662.17,
+      "end": 664.01,
+      "text": "This is not preparation for life."
+    },
+    {
+      "number": 96,
+      "first_word": 1441,
+      "last_word": 1443,
+      "start": 665.31,
+      "end": 666.11,
+      "text": "This is life."
+    },
+    {
+      "number": 97,
+      "first_word": 1444,
+      "last_word": 1448,
+      "start": 667.53,
+      "end": 668.79,
+      "text": "Your diploma is a symbol."
+    },
+    {
+      "number": 98,
+      "first_word": 1449,
+      "last_word": 1451,
+      "start": 669.27,
+      "end": 669.79,
+      "text": "It's a key."
+    },
+    {
+      "number": 99,
+      "first_word": 1452,
+      "last_word": 1466,
+      "start": 670.37,
+      "end": 675.63,
+      "text": "You ever look all over your house for your keys and there in your hand?"
+    },
+    {
+      "number": 100,
+      "first_word": 1467,
+      "last_word": 1473,
+      "start": 677.89,
+      "end": 679.29,
+      "text": "You're not ever going to find them."
+    },
+    {
+      "number": 101,
+      "first_word": 1474,
+      "last_word": 1486,
+      "start": 680.61,
+      "end": 685.91,
+      "text": "When it comes to your support system, don't be oblivious of the obvious."
+    },
+    {
+      "number": 102,
+      "first_word": 1487,
+      "last_word": 1496,
+      "start": 687.15,
+      "end": 690.43,
+      "text": "Great Mullah Nash Rudin is a 13th century Sufi mystic."
+    },
+    {
+      "number": 103,
+      "first_word": 1497,
+      "last_word": 1519,
+      "start": 691.47,
+      "end": 699.91,
+      "text": "He would pass the same border crossing every day, 10, 15 years on a donkey, 10, 15 times the border guards were stopping."
+    },
+    {
+      "number": 104,
+      "first_word": 1520,
+      "last_word": 1523,
+      "start": 700.11,
+      "end": 700.99,
+      "text": "They would search everywhere."
+    },
+    {
+      "number": 105,
+      "first_word": 1524,
+      "last_word": 1529,
+      "start": 701.39,
+      "end": 703.11,
+      "text": "They knew he was smuggling something."
+    },
+    {
+      "number": 106,
+      "first_word": 1530,
+      "last_word": 1536,
+      "start": 705.17,
+      "end": 708.41,
+      "text": "Undisturbed in all areas of the donkey."
+    },
+    {
+      "number": 107,
+      "first_word": 1537,
+      "last_word": 1539,
+      "start": 710.07,
+      "end": 711.29,
+      "text": "Never found anything."
+    },
+    {
+      "number": 108,
+      "first_word": 1540,
+      "last_word": 1562,
+      "start": 712.49,
+      "end": 719.19,
+      "text": "Some few years after they had all retired and Nashruddin himself was no longer active, they all met together in a tea house."
+    },
+    {
+      "number": 109,
+      "first_word": 1563,
+      "last_word": 1569,
+      "start": 720.11,
+      "end": 721.37,
+      "text": "And the guards said, come on, mother."
+    },
+    {
+      "number": 110,
+      "first_word": 1570,
+      "last_word": 1573,
+      "start": 722.01,
+      "end": 722.99,
+      "text": "You beat us, okay?"
+    },
+    {
+      "number": 111,
+      "first_word": 1574,
+      "last_word": 1576,
+      "start": 723.03,
+      "end": 723.77,
+      "text": "We all retired."
+    },
+    {
+      "number": 112,
+      "first_word": 1577,
+      "last_word": 1579,
+      "start": 724.55,
+      "end": 725.37,
+      "text": "Please tell us."
+    },
+    {
+      "number": 113,
+      "first_word": 1580,
+      "last_word": 1586,
+      "start": 726.09,
+      "end": 727.13,
+      "text": "You're not going to go to jail."
+    },
+    {
+      "number": 114,
+      "first_word": 1587,
+      "last_word": 1595,
+      "start": 727.13,
+      "end": 729.15,
+      "text": "So what were you smuggling all of those years?"
+    },
+    {
+      "number": 115,
+      "first_word": 1596,
+      "last_word": 1607,
+      "start": 730.05,
+      "end": 742.9,
+      "text": "And that fruit replied, donkeys, to my son Simeon, who graduates today."
+    },
+    {
+      "number": 116,
+      "first_word": 1608,
+      "last_word": 1638,
+      "start": 744.18,
+      "end": 755.92,
+      "text": "And to all other graduates, I want to speak on behalf of Candace and Greg and all the parents and step -parents who don't have the opportunity to personally comment publicly."
+    },
+    {
+      "number": 117,
+      "first_word": 1639,
+      "last_word": 1643,
+      "start": 756.44,
+      "end": 758.04,
+      "text": "That itself is a gift."
+    },
+    {
+      "number": 118,
+      "first_word": 1644,
+      "last_word": 1819,
+      "start": 759.08,
+      "end": 884.04,
+      "text": "from every change diaper to every sickness to every shoulder ride and every every bedtime store every fight over curfew over homework over habits it's hard all of the all of the triumphs and the failures rolled up into one all of us we thank you all of you give meaning you give meaning and depth to our lives and so many good times we we are so proud of you all and we fear for you we fear because part of us is not ready to accept that you are grown but you are still to us you will always be our baby you will always be our child my dad is sitting right there he's still my dad we're parents and we're step -parents but we remain daughters and sons and grandsons and granddaughters and so on as deep as genes can remember and as far as insight can stretch into the future we are teachers but we are also sons and daughters and grandparents but we We remain students even as we teach."
+    },
+    {
+      "number": 119,
+      "first_word": 1820,
+      "last_word": 1839,
+      "start": 884.8,
+      "end": 890.26,
+      "text": "We are brothers and sisters and will remain little or big brothers and sisters until we part from this earth."
+    },
+    {
+      "number": 120,
+      "first_word": 1840,
+      "last_word": 1866,
+      "start": 890.88,
+      "end": 899.86,
+      "text": "We are friends and many of us will remain so in memory or in deed until this natural life ends for each and every one of us."
+    },
+    {
+      "number": 121,
+      "first_word": 1867,
+      "last_word": 1890,
+      "start": 900.5,
+      "end": 908.52,
+      "text": "And in this cycle, we define each other's lives across times and for all times, even as we define it in this very moment."
+    },
+    {
+      "number": 122,
+      "first_word": 1891,
+      "last_word": 1902,
+      "start": 908.52,
+      "end": 913.36,
+      "text": "We're proud of you, and we're also proud of ourselves in you."
+    },
+    {
+      "number": 123,
+      "first_word": 1903,
+      "last_word": 1914,
+      "start": 913.98,
+      "end": 918.68,
+      "text": "In this cycle of experiences, we find the real meaning of life."
+    },
+    {
+      "number": 124,
+      "first_word": 1915,
+      "last_word": 1916,
+      "start": 919.18,
+      "end": 919.92,
+      "text": "We are."
+    },
+    {
+      "number": 125,
+      "first_word": 1917,
+      "last_word": 1923,
+      "start": 920.86,
+      "end": 922.9,
+      "text": "And to be is to be present."
+    },
+    {
+      "number": 126,
+      "first_word": 1924,
+      "last_word": 1955,
+      "start": 923.66,
+      "end": 940.3,
+      "text": "That's why we're all gathered here in recognition and support to express respect and to celebrate with a communal demonstration of undying interest in you and a showering of love upon you."
+    },
+    {
+      "number": 127,
+      "first_word": 1956,
+      "last_word": 1983,
+      "start": 941.12,
+      "end": 951.22,
+      "text": "Because there's such excitement and emotion coming at you from every direction, you could easily pass on from this moment without feeling the full weight of it all."
+    },
+    {
+      "number": 128,
+      "first_word": 1984,
+      "last_word": 1994,
+      "start": 952.98,
+      "end": 957.44,
+      "text": "We have come from all over the planet because of you."
+    },
+    {
+      "number": 129,
+      "first_word": 1995,
+      "last_word": 1995,
+      "start": 958.84,
+      "end": 959.36,
+      "text": "Congratulations."
+    }
+  ]
+}

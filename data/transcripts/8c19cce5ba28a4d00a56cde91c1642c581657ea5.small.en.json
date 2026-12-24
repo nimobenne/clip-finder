@@ -1,0 +1,5422 @@
+{
+  "version": 1,
+  "media_sha1": "8c19cce5ba28a4d00a56cde91c1642c581657ea5",
+  "video_id": "baydoun",
+  "model": "small.en",
+  "language": "en",
+  "duration": 444.1295625,
+  "credits": {
+    "title": ".@fordschool - 2017 Commencement - Bilal Baydoun.webm",
+    "page_url": "https://commons.wikimedia.org/wiki/File:.@fordschool_-_2017_Commencement_-_Bilal_Baydoun.webm",
+    "author": "Ford School",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Ford School",
+    "changes": "Automatic English speech transcription."
+  },
+  "processing_seconds": 168.0,
+  "words": [
+    {
+      "start": 8.94,
+      "end": 9.46,
+      "text": "Thank"
+    },
+    {
+      "start": 9.46,
+      "end": 9.62,
+      "text": "you"
+    },
+    {
+      "start": 9.62,
+      "end": 9.82,
+      "text": "very"
+    },
+    {
+      "start": 9.82,
+      "end": 10.14,
+      "text": "much,"
+    },
+    {
+      "start": 10.42,
+      "end": 10.5,
+      "text": "Joe."
+    },
+    {
+      "start": 13.1,
+      "end": 13.3,
+      "text": "The"
+    },
+    {
+      "start": 13.3,
+      "end": 13.98,
+      "text": "MPP"
+    },
+    {
+      "start": 13.98,
+      "end": 14.14,
+      "text": "and"
+    },
+    {
+      "start": 14.14,
+      "end": 14.64,
+      "text": "MPA"
+    },
+    {
+      "start": 14.64,
+      "end": 15.08,
+      "text": "class"
+    },
+    {
+      "start": 15.08,
+      "end": 15.54,
+      "text": "of"
+    },
+    {
+      "start": 15.54,
+      "end": 16.4,
+      "text": "2017"
+    },
+    {
+      "start": 16.4,
+      "end": 17.28,
+      "text": "elected"
+    },
+    {
+      "start": 17.28,
+      "end": 17.68,
+      "text": "Bilal"
+    },
+    {
+      "start": 17.68,
+      "end": 18.14,
+      "text": "Baidun"
+    },
+    {
+      "start": 18.14,
+      "end": 18.46,
+      "text": "to"
+    },
+    {
+      "start": 18.46,
+      "end": 18.74,
+      "text": "speak"
+    },
+    {
+      "start": 18.74,
+      "end": 18.98,
+      "text": "on"
+    },
+    {
+      "start": 18.98,
+      "end": 19.2,
+      "text": "their"
+    },
+    {
+      "start": 19.2,
+      "end": 19.58,
+      "text": "behalf."
+    },
+    {
+      "start": 20.36,
+      "end": 20.58,
+      "text": "Bilal"
+    },
+    {
+      "start": 20.58,
+      "end": 20.94,
+      "text": "earned"
+    },
+    {
+      "start": 20.94,
+      "end": 21.16,
+      "text": "a"
+    },
+    {
+      "start": 21.16,
+      "end": 21.54,
+      "text": "bachelor's"
+    },
+    {
+      "start": 21.54,
+      "end": 21.72,
+      "text": "degree"
+    },
+    {
+      "start": 21.72,
+      "end": 21.92,
+      "text": "in"
+    },
+    {
+      "start": 21.92,
+      "end": 22.16,
+      "text": "history"
+    },
+    {
+      "start": 22.16,
+      "end": 22.48,
+      "text": "from"
+    },
+    {
+      "start": 22.48,
+      "end": 22.56,
+      "text": "the"
+    },
+    {
+      "start": 22.56,
+      "end": 22.86,
+      "text": "University"
+    },
+    {
+      "start": 22.86,
+      "end": 23.12,
+      "text": "of"
+    },
+    {
+      "start": 23.12,
+      "end": 23.4,
+      "text": "Michigan"
+    },
+    {
+      "start": 23.4,
+      "end": 23.64,
+      "text": "with"
+    },
+    {
+      "start": 23.64,
+      "end": 23.9,
+      "text": "high"
+    },
+    {
+      "start": 23.9,
+      "end": 24.3,
+      "text": "honors."
+    },
+    {
+      "start": 25.12,
+      "end": 25.32,
+      "text": "The"
+    },
+    {
+      "start": 25.32,
+      "end": 25.58,
+      "text": "son"
+    },
+    {
+      "start": 25.58,
+      "end": 25.8,
+      "text": "of"
+    },
+    {
+      "start": 25.8,
+      "end": 26.2,
+      "text": "Lebanese"
+    },
+    {
+      "start": 26.2,
+      "end": 26.64,
+      "text": "immigrants"
+    },
+    {
+      "start": 26.64,
+      "end": 26.9,
+      "text": "and"
+    },
+    {
+      "start": 26.9,
+      "end": 27.02,
+      "text": "a"
+    },
+    {
+      "start": 27.02,
+      "end": 27.22,
+      "text": "first"
+    },
+    {
+      "start": 27.22,
+      "end": 27.74,
+      "text": "generation"
+    },
+    {
+      "start": 27.74,
+      "end": 28.18,
+      "text": "college"
+    },
+    {
+      "start": 28.18,
+      "end": 28.58,
+      "text": "student"
+    },
+    {
+      "start": 28.58,
+      "end": 29.1,
+      "text": "himself,"
+    },
+    {
+      "start": 29.8,
+      "end": 30.02,
+      "text": "Bilal"
+    },
+    {
+      "start": 30.02,
+      "end": 30.26,
+      "text": "has"
+    },
+    {
+      "start": 30.26,
+      "end": 30.52,
+      "text": "done"
+    },
+    {
+      "start": 30.52,
+      "end": 31.02,
+      "text": "volunteer"
+    },
+    {
+      "start": 31.02,
+      "end": 31.3,
+      "text": "work"
+    },
+    {
+      "start": 31.3,
+      "end": 31.54,
+      "text": "for"
+    },
+    {
+      "start": 31.54,
+      "end": 31.86,
+      "text": "years"
+    },
+    {
+      "start": 31.86,
+      "end": 32.16,
+      "text": "to"
+    },
+    {
+      "start": 32.16,
+      "end": 32.42,
+      "text": "broaden"
+    },
+    {
+      "start": 32.42,
+      "end": 33.0,
+      "text": "access"
+    },
+    {
+      "start": 33.0,
+      "end": 33.4,
+      "text": "for"
+    },
+    {
+      "start": 33.4,
+      "end": 33.82,
+      "text": "others,"
+    },
+    {
+      "start": 34.2,
+      "end": 34.54,
+      "text": "giving"
+    },
+    {
+      "start": 34.54,
+      "end": 35.08,
+      "text": "presentations"
+    },
+    {
+      "start": 35.08,
+      "end": 35.46,
+      "text": "on"
+    },
+    {
+      "start": 35.46,
+      "end": 35.94,
+      "text": "financial"
+    },
+    {
+      "start": 35.94,
+      "end": 36.24,
+      "text": "aid"
+    },
+    {
+      "start": 36.24,
+      "end": 36.42,
+      "text": "and"
+    },
+    {
+      "start": 36.42,
+      "end": 36.54,
+      "text": "the"
+    },
+    {
+      "start": 36.54,
+      "end": 36.86,
+      "text": "college"
+    },
+    {
+      "start": 36.86,
+      "end": 37.24,
+      "text": "admissions"
+    },
+    {
+      "start": 37.24,
+      "end": 37.78,
+      "text": "process"
+    },
+    {
+      "start": 37.78,
+      "end": 38.36,
+      "text": "to"
+    },
+    {
+      "start": 38.36,
+      "end": 38.54,
+      "text": "young"
+    },
+    {
+      "start": 38.54,
+      "end": 38.88,
+      "text": "people"
+    },
+    {
+      "start": 38.88,
+      "end": 39.06,
+      "text": "in"
+    },
+    {
+      "start": 39.06,
+      "end": 39.2,
+      "text": "his"
+    },
+    {
+      "start": 39.2,
+      "end": 39.62,
+      "text": "hometown"
+    },
+    {
+      "start": 39.62,
+      "end": 40.1,
+      "text": "of"
+    },
+    {
+      "start": 40.1,
+      "end": 40.5,
+      "text": "Dearborn,"
+    },
+    {
+      "start": 40.52,
+      "end": 40.88,
+      "text": "Michigan."
+    },
+    {
+      "start": 41.5,
+      "end": 41.78,
+      "text": "Here"
+    },
+    {
+      "start": 41.78,
+      "end": 41.92,
+      "text": "at"
+    },
+    {
+      "start": 41.92,
+      "end": 42.04,
+      "text": "the"
+    },
+    {
+      "start": 42.04,
+      "end": 42.28,
+      "text": "Ford"
+    },
+    {
+      "start": 42.28,
+      "end": 42.72,
+      "text": "School,"
+    },
+    {
+      "start": 43.16,
+      "end": 43.3,
+      "text": "Bilal"
+    },
+    {
+      "start": 43.3,
+      "end": 43.52,
+      "text": "was"
+    },
+    {
+      "start": 43.52,
+      "end": 43.72,
+      "text": "the"
+    },
+    {
+      "start": 43.72,
+      "end": 44.02,
+      "text": "first"
+    },
+    {
+      "start": 44.02,
+      "end": 44.62,
+      "text": "recipient"
+    },
+    {
+      "start": 44.9,
+      "end": 45.26,
+      "text": "of"
+    },
+    {
+      "start": 45.26,
+      "end": 45.4,
+      "text": "the"
+    },
+    {
+      "start": 45.4,
+      "end": 45.7,
+      "text": "Gerald"
+    },
+    {
+      "start": 45.7,
+      "end": 45.9,
+      "text": "R."
+    },
+    {
+      "start": 46.16,
+      "end": 46.26,
+      "text": "Ford"
+    },
+    {
+      "start": 46.26,
+      "end": 46.88,
+      "text": "Presidential"
+    },
+    {
+      "start": 46.88,
+      "end": 47.6,
+      "text": "Fellowship,"
+    },
+    {
+      "start": 48.04,
+      "end": 48.24,
+      "text": "a"
+    },
+    {
+      "start": 48.24,
+      "end": 48.62,
+      "text": "prestigious"
+    },
+    {
+      "start": 48.62,
+      "end": 49.2,
+      "text": "award"
+    },
+    {
+      "start": 49.2,
+      "end": 49.72,
+      "text": "established"
+    },
+    {
+      "start": 49.72,
+      "end": 50.24,
+      "text": "to"
+    },
+    {
+      "start": 50.24,
+      "end": 50.44,
+      "text": "honor"
+    },
+    {
+      "start": 50.44,
+      "end": 50.78,
+      "text": "our"
+    },
+    {
+      "start": 50.78,
+      "end": 51.16,
+      "text": "namesake"
+    },
+    {
+      "start": 51.16,
+      "end": 51.6,
+      "text": "president"
+    },
+    {
+      "start": 51.6,
+      "end": 51.98,
+      "text": "and"
+    },
+    {
+      "start": 51.98,
+      "end": 52.18,
+      "text": "his"
+    },
+    {
+      "start": 52.18,
+      "end": 52.58,
+      "text": "lifetime"
+    },
+    {
+      "start": 52.58,
+      "end": 52.96,
+      "text": "of"
+    },
+    {
+      "start": 52.96,
+      "end": 53.32,
+      "text": "leadership"
+    },
+    {
+      "start": 53.32,
+      "end": 53.8,
+      "text": "and"
+    },
+    {
+      "start": 53.8,
+      "end": 54.2,
+      "text": "service."
+    },
+    {
+      "start": 54.9,
+      "end": 55.2,
+      "text": "Bilal"
+    },
+    {
+      "start": 55.2,
+      "end": 55.44,
+      "text": "has"
+    },
+    {
+      "start": 55.44,
+      "end": 55.68,
+      "text": "been"
+    },
+    {
+      "start": 55.68,
+      "end": 55.9,
+      "text": "a"
+    },
+    {
+      "start": 55.9,
+      "end": 56.08,
+      "text": "non"
+    },
+    {
+      "start": 56.08,
+      "end": 56.44,
+      "text": "-profit"
+    },
+    {
+      "start": 56.44,
+      "end": 56.7,
+      "text": "board"
+    },
+    {
+      "start": 56.7,
+      "end": 57.1,
+      "text": "fellow"
+    },
+    {
+      "start": 57.1,
+      "end": 57.58,
+      "text": "and"
+    },
+    {
+      "start": 57.58,
+      "end": 57.66,
+      "text": "a"
+    },
+    {
+      "start": 57.66,
+      "end": 57.84,
+      "text": "case"
+    },
+    {
+      "start": 57.84,
+      "end": 58.46,
+      "text": "competition"
+    },
+    {
+      "start": 58.46,
+      "end": 58.96,
+      "text": "champion."
+    },
+    {
+      "start": 59.54,
+      "end": 59.74,
+      "text": "He"
+    },
+    {
+      "start": 59.74,
+      "end": 60.1,
+      "text": "completed"
+    },
+    {
+      "start": 60.1,
+      "end": 60.34,
+      "text": "his"
+    },
+    {
+      "start": 60.34,
+      "end": 60.84,
+      "text": "internship"
+    },
+    {
+      "start": 60.84,
+      "end": 61.14,
+      "text": "last"
+    },
+    {
+      "start": 61.14,
+      "end": 61.46,
+      "text": "summer"
+    },
+    {
+      "start": 61.46,
+      "end": 61.64,
+      "text": "with"
+    },
+    {
+      "start": 61.64,
+      "end": 61.82,
+      "text": "the"
+    },
+    {
+      "start": 61.82,
+      "end": 62.06,
+      "text": "Clinton"
+    },
+    {
+      "start": 62.06,
+      "end": 62.7,
+      "text": "Foundation,"
+    },
+    {
+      "start": 63.26,
+      "end": 63.62,
+      "text": "producing"
+    },
+    {
+      "start": 63.62,
+      "end": 63.98,
+      "text": "country"
+    },
+    {
+      "start": 63.98,
+      "end": 64.44,
+      "text": "reports,"
+    },
+    {
+      "start": 64.6,
+      "end": 65.0,
+      "text": "economic"
+    },
+    {
+      "start": 65.0,
+      "end": 65.6,
+      "text": "analyses,"
+    },
+    {
+      "start": 65.6,
+      "end": 66.2,
+      "text": "and"
+    },
+    {
+      "start": 66.2,
+      "end": 66.46,
+      "text": "briefing"
+    },
+    {
+      "start": 66.46,
+      "end": 66.9,
+      "text": "memos"
+    },
+    {
+      "start": 66.9,
+      "end": 67.14,
+      "text": "in"
+    },
+    {
+      "start": 67.14,
+      "end": 67.52,
+      "text": "support"
+    },
+    {
+      "start": 67.52,
+      "end": 67.78,
+      "text": "of"
+    },
+    {
+      "start": 67.78,
+      "end": 67.9,
+      "text": "the"
+    },
+    {
+      "start": 67.9,
+      "end": 68.6,
+      "text": "Foundation's"
+    },
+    {
+      "start": 68.6,
+      "end": 68.82,
+      "text": "global"
+    },
+    {
+      "start": 68.82,
+      "end": 69.58,
+      "text": "initiatives."
+    },
+    {
+      "start": 70.22,
+      "end": 70.38,
+      "text": "Bilal,"
+    },
+    {
+      "start": 70.52,
+      "end": 70.58,
+      "text": "it"
+    },
+    {
+      "start": 70.58,
+      "end": 70.68,
+      "text": "is"
+    },
+    {
+      "start": 70.68,
+      "end": 70.8,
+      "text": "a"
+    },
+    {
+      "start": 70.8,
+      "end": 70.98,
+      "text": "pleasure"
+    },
+    {
+      "start": 70.98,
+      "end": 71.26,
+      "text": "to"
+    },
+    {
+      "start": 71.26,
+      "end": 71.48,
+      "text": "welcome"
+    },
+    {
+      "start": 71.48,
+      "end": 71.74,
+      "text": "you"
+    },
+    {
+      "start": 71.74,
+      "end": 72.02,
+      "text": "to"
+    },
+    {
+      "start": 72.02,
+      "end": 72.12,
+      "text": "the"
+    },
+    {
+      "start": 72.12,
+      "end": 72.42,
+      "text": "podium."
+    },
+    {
+      "start": 84.66,
+      "end": 84.76,
+      "text": "They"
+    },
+    {
+      "start": 84.76,
+      "end": 84.92,
+      "text": "picked"
+    },
+    {
+      "start": 84.92,
+      "end": 85.8,
+      "text": "me"
+    },
+    {
+      "start": 85.8,
+      "end": 85.88,
+      "text": "to"
+    },
+    {
+      "start": 85.88,
+      "end": 86.0,
+      "text": "go"
+    },
+    {
+      "start": 86.0,
+      "end": 86.2,
+      "text": "last"
+    },
+    {
+      "start": 86.2,
+      "end": 86.4,
+      "text": "because"
+    },
+    {
+      "start": 86.4,
+      "end": 86.54,
+      "text": "they"
+    },
+    {
+      "start": 86.54,
+      "end": 86.64,
+      "text": "know"
+    },
+    {
+      "start": 86.64,
+      "end": 86.78,
+      "text": "how"
+    },
+    {
+      "start": 86.78,
+      "end": 87.08,
+      "text": "concise"
+    },
+    {
+      "start": 87.08,
+      "end": 87.32,
+      "text": "my"
+    },
+    {
+      "start": 87.32,
+      "end": 87.56,
+      "text": "memos"
+    },
+    {
+      "start": 87.56,
+      "end": 87.84,
+      "text": "are,"
+    },
+    {
+      "start": 87.94,
+      "end": 88.1,
+      "text": "so."
+    },
+    {
+      "start": 90.72,
+      "end": 90.9,
+      "text": "I"
+    },
+    {
+      "start": 90.9,
+      "end": 90.98,
+      "text": "wanna"
+    },
+    {
+      "start": 90.98,
+      "end": 91.24,
+      "text": "start"
+    },
+    {
+      "start": 91.24,
+      "end": 91.46,
+      "text": "by"
+    },
+    {
+      "start": 91.46,
+      "end": 92.16,
+      "text": "congratulating"
+    },
+    {
+      "start": 92.16,
+      "end": 92.4,
+      "text": "my"
+    },
+    {
+      "start": 92.4,
+      "end": 92.86,
+      "text": "parents."
+    },
+    {
+      "start": 93.86,
+      "end": 94.02,
+      "text": "This"
+    },
+    {
+      "start": 94.02,
+      "end": 94.18,
+      "text": "will"
+    },
+    {
+      "start": 94.18,
+      "end": 94.32,
+      "text": "be"
+    },
+    {
+      "start": 94.32,
+      "end": 94.52,
+      "text": "their"
+    },
+    {
+      "start": 94.52,
+      "end": 94.8,
+      "text": "second"
+    },
+    {
+      "start": 94.8,
+      "end": 95.18,
+      "text": "degree"
+    },
+    {
+      "start": 95.18,
+      "end": 95.4,
+      "text": "from"
+    },
+    {
+      "start": 95.4,
+      "end": 95.48,
+      "text": "the"
+    },
+    {
+      "start": 95.48,
+      "end": 95.74,
+      "text": "University"
+    },
+    {
+      "start": 95.74,
+      "end": 95.96,
+      "text": "of"
+    },
+    {
+      "start": 95.96,
+      "end": 96.18,
+      "text": "Michigan"
+    },
+    {
+      "start": 96.18,
+      "end": 96.38,
+      "text": "as"
+    },
+    {
+      "start": 96.38,
+      "end": 96.54,
+      "text": "well"
+    },
+    {
+      "start": 96.54,
+      "end": 96.72,
+      "text": "as"
+    },
+    {
+      "start": 96.72,
+      "end": 96.9,
+      "text": "mine."
+    },
+    {
+      "start": 98.06,
+      "end": 98.5,
+      "text": "And"
+    },
+    {
+      "start": 98.5,
+      "end": 98.94,
+      "text": "a"
+    },
+    {
+      "start": 98.94,
+      "end": 99.38,
+      "text": "special"
+    },
+    {
+      "start": 99.38,
+      "end": 99.8,
+      "text": "heartfelt"
+    },
+    {
+      "start": 99.8,
+      "end": 100.1,
+      "text": "thank"
+    },
+    {
+      "start": 100.1,
+      "end": 100.28,
+      "text": "you"
+    },
+    {
+      "start": 100.28,
+      "end": 100.56,
+      "text": "to"
+    },
+    {
+      "start": 100.56,
+      "end": 100.92,
+      "text": "Dean"
+    },
+    {
+      "start": 100.92,
+      "end": 101.28,
+      "text": "Collins."
+    },
+    {
+      "start": 102.1,
+      "end": 102.3,
+      "text": "It's"
+    },
+    {
+      "start": 102.3,
+      "end": 102.4,
+      "text": "been"
+    },
+    {
+      "start": 102.4,
+      "end": 102.52,
+      "text": "a"
+    },
+    {
+      "start": 102.52,
+      "end": 102.74,
+      "text": "privilege"
+    },
+    {
+      "start": 102.74,
+      "end": 103.08,
+      "text": "to"
+    },
+    {
+      "start": 103.08,
+      "end": 103.2,
+      "text": "be"
+    },
+    {
+      "start": 103.2,
+      "end": 103.32,
+      "text": "a"
+    },
+    {
+      "start": 103.32,
+      "end": 103.46,
+      "text": "part"
+    },
+    {
+      "start": 103.46,
+      "end": 103.64,
+      "text": "of"
+    },
+    {
+      "start": 103.64,
+      "end": 103.78,
+      "text": "the"
+    },
+    {
+      "start": 103.78,
+      "end": 103.94,
+      "text": "Ford"
+    },
+    {
+      "start": 103.94,
+      "end": 104.2,
+      "text": "School"
+    },
+    {
+      "start": 104.2,
+      "end": 104.76,
+      "text": "family"
+    },
+    {
+      "start": 104.76,
+      "end": 105.7,
+      "text": "under"
+    },
+    {
+      "start": 105.7,
+      "end": 105.94,
+      "text": "your"
+    },
+    {
+      "start": 105.94,
+      "end": 106.4,
+      "text": "direction."
+    },
+    {
+      "start": 106.4,
+      "end": 107.24,
+      "text": "And,"
+    },
+    {
+      "start": 107.28,
+      "end": 107.36,
+      "text": "of"
+    },
+    {
+      "start": 107.36,
+      "end": 107.52,
+      "text": "course,"
+    },
+    {
+      "start": 107.6,
+      "end": 107.7,
+      "text": "a"
+    },
+    {
+      "start": 107.7,
+      "end": 107.94,
+      "text": "warm"
+    },
+    {
+      "start": 107.94,
+      "end": 108.6,
+      "text": "spring"
+    },
+    {
+      "start": 108.6,
+      "end": 108.84,
+      "text": "welcome"
+    },
+    {
+      "start": 108.84,
+      "end": 109.1,
+      "text": "to"
+    },
+    {
+      "start": 109.1,
+      "end": 109.24,
+      "text": "all"
+    },
+    {
+      "start": 109.24,
+      "end": 109.4,
+      "text": "of"
+    },
+    {
+      "start": 109.4,
+      "end": 109.6,
+      "text": "you."
+    },
+    {
+      "start": 112.74,
+      "end": 112.98,
+      "text": "To"
+    },
+    {
+      "start": 112.98,
+      "end": 113.1,
+      "text": "the"
+    },
+    {
+      "start": 113.1,
+      "end": 113.48,
+      "text": "families"
+    },
+    {
+      "start": 113.48,
+      "end": 113.78,
+      "text": "and"
+    },
+    {
+      "start": 113.78,
+      "end": 114.14,
+      "text": "especially"
+    },
+    {
+      "start": 114.14,
+      "end": 114.66,
+      "text": "to"
+    },
+    {
+      "start": 114.66,
+      "end": 114.76,
+      "text": "the"
+    },
+    {
+      "start": 114.76,
+      "end": 115.2,
+      "text": "parents,"
+    },
+    {
+      "start": 116.52,
+      "end": 116.82,
+      "text": "thank"
+    },
+    {
+      "start": 116.82,
+      "end": 117.02,
+      "text": "you"
+    },
+    {
+      "start": 117.02,
+      "end": 117.2,
+      "text": "for"
+    },
+    {
+      "start": 117.2,
+      "end": 117.48,
+      "text": "creating"
+    },
+    {
+      "start": 117.48,
+      "end": 117.72,
+      "text": "my"
+    },
+    {
+      "start": 117.72,
+      "end": 117.86,
+      "text": "dear"
+    },
+    {
+      "start": 117.86,
+      "end": 118.24,
+      "text": "friends"
+    },
+    {
+      "start": 118.24,
+      "end": 118.54,
+      "text": "and"
+    },
+    {
+      "start": 118.54,
+      "end": 118.68,
+      "text": "my"
+    },
+    {
+      "start": 118.68,
+      "end": 118.82,
+      "text": "soon"
+    },
+    {
+      "start": 118.82,
+      "end": 118.96,
+      "text": "-to"
+    },
+    {
+      "start": 118.96,
+      "end": 119.08,
+      "text": "-be"
+    },
+    {
+      "start": 119.08,
+      "end": 119.48,
+      "text": "colleagues."
+    },
+    {
+      "start": 123.95,
+      "end": 124.39,
+      "text": "And"
+    },
+    {
+      "start": 124.39,
+      "end": 124.83,
+      "text": "I'm"
+    },
+    {
+      "start": 124.83,
+      "end": 125.07,
+      "text": "deeply"
+    },
+    {
+      "start": 125.07,
+      "end": 125.39,
+      "text": "sorry"
+    },
+    {
+      "start": 125.39,
+      "end": 125.63,
+      "text": "we"
+    },
+    {
+      "start": 125.63,
+      "end": 125.77,
+      "text": "didn't"
+    },
+    {
+      "start": 125.77,
+      "end": 125.91,
+      "text": "go"
+    },
+    {
+      "start": 125.91,
+      "end": 126.03,
+      "text": "to"
+    },
+    {
+      "start": 126.03,
+      "end": 126.19,
+      "text": "law"
+    },
+    {
+      "start": 126.19,
+      "end": 126.43,
+      "text": "school,"
+    },
+    {
+      "start": 126.55,
+      "end": 126.73,
+      "text": "but"
+    },
+    {
+      "start": 126.73,
+      "end": 126.99,
+      "text": "that's"
+    },
+    {
+      "start": 126.99,
+      "end": 127.11,
+      "text": "just"
+    },
+    {
+      "start": 127.11,
+      "end": 127.23,
+      "text": "the"
+    },
+    {
+      "start": 127.23,
+      "end": 127.35,
+      "text": "way"
+    },
+    {
+      "start": 127.35,
+      "end": 127.45,
+      "text": "it"
+    },
+    {
+      "start": 127.45,
+      "end": 127.63,
+      "text": "is."
+    },
+    {
+      "start": 130.39,
+      "end": 130.77,
+      "text": "And"
+    },
+    {
+      "start": 130.77,
+      "end": 131.05,
+      "text": "finally,"
+    },
+    {
+      "start": 131.11,
+      "end": 131.37,
+      "text": "to"
+    },
+    {
+      "start": 131.37,
+      "end": 131.49,
+      "text": "the"
+    },
+    {
+      "start": 131.49,
+      "end": 131.81,
+      "text": "hiring"
+    },
+    {
+      "start": 131.81,
+      "end": 132.37,
+      "text": "managers"
+    },
+    {
+      "start": 132.37,
+      "end": 132.77,
+      "text": "across"
+    },
+    {
+      "start": 132.77,
+      "end": 132.99,
+      "text": "the"
+    },
+    {
+      "start": 132.99,
+      "end": 133.33,
+      "text": "country"
+    },
+    {
+      "start": 133.33,
+      "end": 133.55,
+      "text": "who"
+    },
+    {
+      "start": 133.55,
+      "end": 133.65,
+      "text": "I"
+    },
+    {
+      "start": 133.65,
+      "end": 133.79,
+      "text": "hope"
+    },
+    {
+      "start": 133.79,
+      "end": 133.93,
+      "text": "are"
+    },
+    {
+      "start": 133.93,
+      "end": 134.17,
+      "text": "joining"
+    },
+    {
+      "start": 134.17,
+      "end": 134.35,
+      "text": "us"
+    },
+    {
+      "start": 134.35,
+      "end": 134.57,
+      "text": "via"
+    },
+    {
+      "start": 134.57,
+      "end": 135.03,
+      "text": "livestream."
+    },
+    {
+      "start": 135.03,
+      "end": 135.41,
+      "text": "team."
+    },
+    {
+      "start": 141.74,
+      "end": 142.14,
+      "text": "My"
+    },
+    {
+      "start": 142.14,
+      "end": 142.3,
+      "text": "name"
+    },
+    {
+      "start": 142.3,
+      "end": 142.48,
+      "text": "is"
+    },
+    {
+      "start": 142.48,
+      "end": 142.72,
+      "text": "Bilal"
+    },
+    {
+      "start": 142.72,
+      "end": 143.06,
+      "text": "Beydoun"
+    },
+    {
+      "start": 143.06,
+      "end": 143.24,
+      "text": "and"
+    },
+    {
+      "start": 143.24,
+      "end": 143.36,
+      "text": "I"
+    },
+    {
+      "start": 143.36,
+      "end": 143.46,
+      "text": "could"
+    },
+    {
+      "start": 143.46,
+      "end": 143.66,
+      "text": "start"
+    },
+    {
+      "start": 143.66,
+      "end": 143.84,
+      "text": "on"
+    },
+    {
+      "start": 143.84,
+      "end": 143.98,
+      "text": "June"
+    },
+    {
+      "start": 143.98,
+      "end": 144.78,
+      "text": "1st."
+    },
+    {
+      "start": 150.72,
+      "end": 151.12,
+      "text": "But"
+    },
+    {
+      "start": 151.12,
+      "end": 151.32,
+      "text": "most"
+    },
+    {
+      "start": 151.32,
+      "end": 151.74,
+      "text": "importantly"
+    },
+    {
+      "start": 151.74,
+      "end": 152.0,
+      "text": "the"
+    },
+    {
+      "start": 152.0,
+      "end": 152.16,
+      "text": "reason"
+    },
+    {
+      "start": 152.16,
+      "end": 152.46,
+      "text": "why"
+    },
+    {
+      "start": 152.46,
+      "end": 152.66,
+      "text": "we're"
+    },
+    {
+      "start": 152.66,
+      "end": 152.96,
+      "text": "here,"
+    },
+    {
+      "start": 153.3,
+      "end": 153.44,
+      "text": "the"
+    },
+    {
+      "start": 153.44,
+      "end": 153.62,
+      "text": "Ford"
+    },
+    {
+      "start": 153.62,
+      "end": 153.88,
+      "text": "School"
+    },
+    {
+      "start": 153.88,
+      "end": 154.0,
+      "text": "of"
+    },
+    {
+      "start": 154.0,
+      "end": 154.22,
+      "text": "Public"
+    },
+    {
+      "start": 154.22,
+      "end": 154.68,
+      "text": "Policy,"
+    },
+    {
+      "start": 154.82,
+      "end": 154.92,
+      "text": "class"
+    },
+    {
+      "start": 154.92,
+      "end": 155.12,
+      "text": "of"
+    },
+    {
+      "start": 155.12,
+      "end": 155.8,
+      "text": "2017,"
+    },
+    {
+      "start": 156.46,
+      "end": 156.78,
+      "text": "otherwise"
+    },
+    {
+      "start": 156.78,
+      "end": 157.04,
+      "text": "known"
+    },
+    {
+      "start": 157.04,
+      "end": 157.3,
+      "text": "as"
+    },
+    {
+      "start": 157.3,
+      "end": 157.58,
+      "text": "my"
+    },
+    {
+      "start": 157.58,
+      "end": 157.86,
+      "text": "fellow"
+    },
+    {
+      "start": 157.86,
+      "end": 158.32,
+      "text": "graduates."
+    },
+    {
+      "start": 159.62,
+      "end": 159.8,
+      "text": "It's"
+    },
+    {
+      "start": 159.8,
+      "end": 159.92,
+      "text": "great"
+    },
+    {
+      "start": 159.92,
+      "end": 160.08,
+      "text": "to"
+    },
+    {
+      "start": 160.08,
+      "end": 160.18,
+      "text": "see"
+    },
+    {
+      "start": 160.18,
+      "end": 160.26,
+      "text": "you"
+    },
+    {
+      "start": 160.26,
+      "end": 160.36,
+      "text": "for"
+    },
+    {
+      "start": 160.36,
+      "end": 160.48,
+      "text": "the"
+    },
+    {
+      "start": 160.48,
+      "end": 160.6,
+      "text": "first"
+    },
+    {
+      "start": 160.6,
+      "end": 160.8,
+      "text": "time"
+    },
+    {
+      "start": 160.8,
+      "end": 160.94,
+      "text": "this"
+    },
+    {
+      "start": 160.94,
+      "end": 161.36,
+      "text": "semester."
+    },
+    {
+      "start": 163.56,
+      "end": 163.96,
+      "text": "And"
+    },
+    {
+      "start": 163.96,
+      "end": 164.4,
+      "text": "if"
+    },
+    {
+      "start": 164.4,
+      "end": 164.56,
+      "text": "I'm"
+    },
+    {
+      "start": 164.56,
+      "end": 164.68,
+      "text": "being"
+    },
+    {
+      "start": 164.68,
+      "end": 165.02,
+      "text": "honest,"
+    },
+    {
+      "start": 165.14,
+      "end": 165.34,
+      "text": "you've"
+    },
+    {
+      "start": 165.34,
+      "end": 165.6,
+      "text": "aged."
+    },
+    {
+      "start": 167.7,
+      "end": 168.02,
+      "text": "And"
+    },
+    {
+      "start": 168.02,
+      "end": 168.22,
+      "text": "that's"
+    },
+    {
+      "start": 168.22,
+      "end": 168.4,
+      "text": "saying"
+    },
+    {
+      "start": 168.4,
+      "end": 168.52,
+      "text": "a"
+    },
+    {
+      "start": 168.52,
+      "end": 168.62,
+      "text": "lot"
+    },
+    {
+      "start": 168.62,
+      "end": 168.88,
+      "text": "because"
+    },
+    {
+      "start": 168.88,
+      "end": 169.02,
+      "text": "I"
+    },
+    {
+      "start": 169.02,
+      "end": 169.18,
+      "text": "saw"
+    },
+    {
+      "start": 169.18,
+      "end": 169.32,
+      "text": "you"
+    },
+    {
+      "start": 169.32,
+      "end": 169.42,
+      "text": "the"
+    },
+    {
+      "start": 169.42,
+      "end": 169.54,
+      "text": "week"
+    },
+    {
+      "start": 169.54,
+      "end": 169.8,
+      "text": "after"
+    },
+    {
+      "start": 169.8,
+      "end": 169.94,
+      "text": "the"
+    },
+    {
+      "start": 169.94,
+      "end": 170.26,
+      "text": "election,"
+    },
+    {
+      "start": 170.62,
+      "end": 170.94,
+      "text": "in"
+    },
+    {
+      "start": 170.94,
+      "end": 171.1,
+      "text": "any"
+    },
+    {
+      "start": 171.1,
+      "end": 171.44,
+      "text": "case."
+    },
+    {
+      "start": 175.68,
+      "end": 176.2,
+      "text": "Now"
+    },
+    {
+      "start": 176.2,
+      "end": 176.72,
+      "text": "the"
+    },
+    {
+      "start": 176.72,
+      "end": 177.22,
+      "text": "remaining"
+    },
+    {
+      "start": 177.22,
+      "end": 177.7,
+      "text": "weeks"
+    },
+    {
+      "start": 177.7,
+      "end": 178.24,
+      "text": "of"
+    },
+    {
+      "start": 178.24,
+      "end": 178.66,
+      "text": "last"
+    },
+    {
+      "start": 178.66,
+      "end": 178.98,
+      "text": "November"
+    },
+    {
+      "start": 178.98,
+      "end": 179.26,
+      "text": "were"
+    },
+    {
+      "start": 179.26,
+      "end": 179.58,
+      "text": "trying"
+    },
+    {
+      "start": 179.58,
+      "end": 179.86,
+      "text": "times"
+    },
+    {
+      "start": 179.86,
+      "end": 180.12,
+      "text": "for"
+    },
+    {
+      "start": 180.12,
+      "end": 180.34,
+      "text": "me"
+    },
+    {
+      "start": 180.34,
+      "end": 181.14,
+      "text": "and"
+    },
+    {
+      "start": 181.14,
+      "end": 181.4,
+      "text": "perhaps"
+    },
+    {
+      "start": 181.4,
+      "end": 181.66,
+      "text": "for"
+    },
+    {
+      "start": 181.66,
+      "end": 181.78,
+      "text": "you"
+    },
+    {
+      "start": 181.78,
+      "end": 181.92,
+      "text": "as"
+    },
+    {
+      "start": 181.92,
+      "end": 182.16,
+      "text": "well."
+    },
+    {
+      "start": 182.7,
+      "end": 182.84,
+      "text": "But"
+    },
+    {
+      "start": 182.84,
+      "end": 183.0,
+      "text": "on"
+    },
+    {
+      "start": 183.0,
+      "end": 183.28,
+      "text": "January"
+    },
+    {
+      "start": 183.28,
+      "end": 183.58,
+      "text": "the"
+    },
+    {
+      "start": 183.58,
+      "end": 183.96,
+      "text": "8th"
+    },
+    {
+      "start": 183.96,
+      "end": 184.04,
+      "text": "when"
+    },
+    {
+      "start": 184.04,
+      "end": 184.18,
+      "text": "we"
+    },
+    {
+      "start": 184.18,
+      "end": 184.34,
+      "text": "came"
+    },
+    {
+      "start": 184.34,
+      "end": 184.56,
+      "text": "back"
+    },
+    {
+      "start": 184.56,
+      "end": 184.74,
+      "text": "from"
+    },
+    {
+      "start": 184.74,
+      "end": 184.92,
+      "text": "our"
+    },
+    {
+      "start": 184.92,
+      "end": 185.22,
+      "text": "holiday"
+    },
+    {
+      "start": 185.22,
+      "end": 185.64,
+      "text": "break,"
+    },
+    {
+      "start": 186.4,
+      "end": 186.78,
+      "text": "I"
+    },
+    {
+      "start": 186.78,
+      "end": 186.98,
+      "text": "sat"
+    },
+    {
+      "start": 186.98,
+      "end": 187.14,
+      "text": "in"
+    },
+    {
+      "start": 187.14,
+      "end": 187.38,
+      "text": "class"
+    },
+    {
+      "start": 187.38,
+      "end": 187.6,
+      "text": "and"
+    },
+    {
+      "start": 187.6,
+      "end": 187.82,
+      "text": "before"
+    },
+    {
+      "start": 187.82,
+      "end": 187.96,
+      "text": "the"
+    },
+    {
+      "start": 187.96,
+      "end": 188.18,
+      "text": "lecture"
+    },
+    {
+      "start": 188.18,
+      "end": 188.38,
+      "text": "even"
+    },
+    {
+      "start": 188.38,
+      "end": 188.84,
+      "text": "started,"
+    },
+    {
+      "start": 189.4,
+      "end": 189.6,
+      "text": "the"
+    },
+    {
+      "start": 189.6,
+      "end": 189.88,
+      "text": "professor"
+    },
+    {
+      "start": 189.88,
+      "end": 190.14,
+      "text": "had"
+    },
+    {
+      "start": 190.14,
+      "end": 190.52,
+      "text": "projected"
+    },
+    {
+      "start": 190.52,
+      "end": 190.74,
+      "text": "a"
+    },
+    {
+      "start": 190.74,
+      "end": 190.98,
+      "text": "quote"
+    },
+    {
+      "start": 190.98,
+      "end": 191.26,
+      "text": "onto"
+    },
+    {
+      "start": 191.26,
+      "end": 191.46,
+      "text": "the"
+    },
+    {
+      "start": 191.46,
+      "end": 191.74,
+      "text": "screen"
+    },
+    {
+      "start": 191.74,
+      "end": 191.92,
+      "text": "that"
+    },
+    {
+      "start": 191.92,
+      "end": 192.1,
+      "text": "really"
+    },
+    {
+      "start": 192.1,
+      "end": 192.34,
+      "text": "struck"
+    },
+    {
+      "start": 192.34,
+      "end": 192.6,
+      "text": "me"
+    },
+    {
+      "start": 192.6,
+      "end": 192.88,
+      "text": "and"
+    },
+    {
+      "start": 192.88,
+      "end": 193.12,
+      "text": "here's"
+    },
+    {
+      "start": 193.12,
+      "end": 193.22,
+      "text": "what"
+    },
+    {
+      "start": 193.22,
+      "end": 193.32,
+      "text": "it"
+    },
+    {
+      "start": 193.32,
+      "end": 193.52,
+      "text": "said."
+    },
+    {
+      "start": 194.54,
+      "end": 194.8,
+      "text": "It"
+    },
+    {
+      "start": 194.8,
+      "end": 195.0,
+      "text": "said,"
+    },
+    {
+      "start": 195.2,
+      "end": 195.22,
+      "text": "if"
+    },
+    {
+      "start": 195.22,
+      "end": 195.38,
+      "text": "your"
+    },
+    {
+      "start": 195.38,
+      "end": 195.76,
+      "text": "entire"
+    },
+    {
+      "start": 195.76,
+      "end": 196.36,
+      "text": "understanding"
+    },
+    {
+      "start": 196.36,
+      "end": 196.64,
+      "text": "of"
+    },
+    {
+      "start": 196.64,
+      "end": 196.72,
+      "text": "the"
+    },
+    {
+      "start": 196.72,
+      "end": 196.92,
+      "text": "United"
+    },
+    {
+      "start": 196.92,
+      "end": 197.28,
+      "text": "States"
+    },
+    {
+      "start": 197.28,
+      "end": 197.56,
+      "text": "would"
+    },
+    {
+      "start": 197.56,
+      "end": 197.7,
+      "text": "be"
+    },
+    {
+      "start": 197.7,
+      "end": 198.06,
+      "text": "different"
+    },
+    {
+      "start": 198.06,
+      "end": 198.68,
+      "text": "if"
+    },
+    {
+      "start": 198.68,
+      "end": 199.02,
+      "text": "90"
+    },
+    {
+      "start": 199.02,
+      "end": 199.48,
+      "text": ",000"
+    },
+    {
+      "start": 199.48,
+      "end": 199.68,
+      "text": "people"
+    },
+    {
+      "start": 199.68,
+      "end": 200.0,
+      "text": "voted"
+    },
+    {
+      "start": 200.0,
+      "end": 200.48,
+      "text": "differently,"
+    },
+    {
+      "start": 201.32,
+      "end": 201.62,
+      "text": "then"
+    },
+    {
+      "start": 201.62,
+      "end": 201.74,
+      "text": "you"
+    },
+    {
+      "start": 201.74,
+      "end": 201.9,
+      "text": "have"
+    },
+    {
+      "start": 201.9,
+      "end": 202.06,
+      "text": "the"
+    },
+    {
+      "start": 202.06,
+      "end": 202.46,
+      "text": "opportunity"
+    },
+    {
+      "start": 202.46,
+      "end": 202.82,
+      "text": "to"
+    },
+    {
+      "start": 202.82,
+      "end": 203.28,
+      "text": "reconsider"
+    },
+    {
+      "start": 203.28,
+      "end": 203.62,
+      "text": "your"
+    },
+    {
+      "start": 203.62,
+      "end": 204.1,
+      "text": "understanding"
+    },
+    {
+      "start": 204.1,
+      "end": 204.4,
+      "text": "of"
+    },
+    {
+      "start": 204.4,
+      "end": 204.5,
+      "text": "the"
+    },
+    {
+      "start": 204.5,
+      "end": 204.7,
+      "text": "United"
+    },
+    {
+      "start": 204.7,
+      "end": 205.2,
+      "text": "States."
+    },
+    {
+      "start": 207.08,
+      "end": 207.64,
+      "text": "Prior"
+    },
+    {
+      "start": 207.64,
+      "end": 207.86,
+      "text": "to"
+    },
+    {
+      "start": 207.86,
+      "end": 208.06,
+      "text": "reading"
+    },
+    {
+      "start": 208.06,
+      "end": 208.28,
+      "text": "that,"
+    },
+    {
+      "start": 208.34,
+      "end": 208.4,
+      "text": "I"
+    },
+    {
+      "start": 208.4,
+      "end": 208.58,
+      "text": "never"
+    },
+    {
+      "start": 208.58,
+      "end": 208.82,
+      "text": "really"
+    },
+    {
+      "start": 208.82,
+      "end": 209.06,
+      "text": "thought"
+    },
+    {
+      "start": 209.06,
+      "end": 209.46,
+      "text": "the"
+    },
+    {
+      "start": 209.46,
+      "end": 209.62,
+      "text": "word"
+    },
+    {
+      "start": 209.62,
+      "end": 210.14,
+      "text": "reconsider"
+    },
+    {
+      "start": 210.14,
+      "end": 210.54,
+      "text": "was"
+    },
+    {
+      "start": 210.54,
+      "end": 211.3,
+      "text": "especially"
+    },
+    {
+      "start": 211.3,
+      "end": 211.86,
+      "text": "empowering."
+    },
+    {
+      "start": 212.42,
+      "end": 212.6,
+      "text": "I"
+    },
+    {
+      "start": 212.6,
+      "end": 212.86,
+      "text": "mostly"
+    },
+    {
+      "start": 212.86,
+      "end": 213.1,
+      "text": "used"
+    },
+    {
+      "start": 213.1,
+      "end": 213.28,
+      "text": "it"
+    },
+    {
+      "start": 213.28,
+      "end": 213.4,
+      "text": "to"
+    },
+    {
+      "start": 213.4,
+      "end": 213.62,
+      "text": "email"
+    },
+    {
+      "start": 213.62,
+      "end": 214.0,
+      "text": "professors"
+    },
+    {
+      "start": 214.0,
+      "end": 214.28,
+      "text": "who"
+    },
+    {
+      "start": 214.28,
+      "end": 214.44,
+      "text": "didn't"
+    },
+    {
+      "start": 214.44,
+      "end": 214.7,
+      "text": "accept"
+    },
+    {
+      "start": 214.7,
+      "end": 214.88,
+      "text": "late"
+    },
+    {
+      "start": 214.88,
+      "end": 215.32,
+      "text": "assignments."
+    },
+    {
+      "start": 219.17,
+      "end": 219.75,
+      "text": "But"
+    },
+    {
+      "start": 219.75,
+      "end": 220.33,
+      "text": "there's"
+    },
+    {
+      "start": 220.33,
+      "end": 220.59,
+      "text": "something"
+    },
+    {
+      "start": 220.59,
+      "end": 221.03,
+      "text": "truly"
+    },
+    {
+      "start": 221.03,
+      "end": 221.67,
+      "text": "profound"
+    },
+    {
+      "start": 221.67,
+      "end": 222.09,
+      "text": "and"
+    },
+    {
+      "start": 222.09,
+      "end": 222.55,
+      "text": "bold,"
+    },
+    {
+      "start": 222.73,
+      "end": 222.85,
+      "text": "and"
+    },
+    {
+      "start": 222.85,
+      "end": 223.05,
+      "text": "yes,"
+    },
+    {
+      "start": 223.53,
+      "end": 223.83,
+      "text": "empowering,"
+    },
+    {
+      "start": 224.65,
+      "end": 226.41,
+      "text": "about"
+    },
+    {
+      "start": 226.41,
+      "end": 227.81,
+      "text": "subjecting"
+    },
+    {
+      "start": 227.81,
+      "end": 227.95,
+      "text": "your"
+    },
+    {
+      "start": 227.95,
+      "end": 228.21,
+      "text": "views"
+    },
+    {
+      "start": 228.21,
+      "end": 228.39,
+      "text": "to"
+    },
+    {
+      "start": 228.39,
+      "end": 228.59,
+      "text": "further"
+    },
+    {
+      "start": 228.59,
+      "end": 229.05,
+      "text": "scrutiny"
+    },
+    {
+      "start": 229.05,
+      "end": 229.61,
+      "text": "after"
+    },
+    {
+      "start": 229.61,
+      "end": 230.21,
+      "text": "adopting"
+    },
+    {
+      "start": 230.21,
+      "end": 230.47,
+      "text": "them"
+    },
+    {
+      "start": 230.47,
+      "end": 230.61,
+      "text": "as"
+    },
+    {
+      "start": 230.61,
+      "end": 230.73,
+      "text": "your"
+    },
+    {
+      "start": 230.73,
+      "end": 230.95,
+      "text": "own."
+    },
+    {
+      "start": 232.11,
+      "end": 232.37,
+      "text": "The"
+    },
+    {
+      "start": 232.37,
+      "end": 232.81,
+      "text": "opportunity"
+    },
+    {
+      "start": 232.81,
+      "end": 233.27,
+      "text": "to"
+    },
+    {
+      "start": 233.27,
+      "end": 233.71,
+      "text": "reconsider"
+    },
+    {
+      "start": 233.71,
+      "end": 234.13,
+      "text": "your"
+    },
+    {
+      "start": 234.13,
+      "end": 234.67,
+      "text": "understanding."
+    },
+    {
+      "start": 235.21,
+      "end": 235.69,
+      "text": "For"
+    },
+    {
+      "start": 235.69,
+      "end": 235.85,
+      "text": "me,"
+    },
+    {
+      "start": 235.93,
+      "end": 236.07,
+      "text": "this"
+    },
+    {
+      "start": 236.07,
+      "end": 236.33,
+      "text": "idea"
+    },
+    {
+      "start": 236.33,
+      "end": 236.73,
+      "text": "captures"
+    },
+    {
+      "start": 236.73,
+      "end": 236.93,
+      "text": "the"
+    },
+    {
+      "start": 236.93,
+      "end": 237.21,
+      "text": "essence"
+    },
+    {
+      "start": 237.21,
+      "end": 237.55,
+      "text": "of"
+    },
+    {
+      "start": 237.55,
+      "end": 237.71,
+      "text": "being"
+    },
+    {
+      "start": 237.71,
+      "end": 237.89,
+      "text": "a"
+    },
+    {
+      "start": 237.89,
+      "end": 238.11,
+      "text": "policy"
+    },
+    {
+      "start": 238.11,
+      "end": 238.51,
+      "text": "student,"
+    },
+    {
+      "start": 238.61,
+      "end": 238.95,
+      "text": "especially"
+    },
+    {
+      "start": 238.95,
+      "end": 239.17,
+      "text": "in"
+    },
+    {
+      "start": 239.17,
+      "end": 239.71,
+      "text": "2017."
+    },
+    {
+      "start": 240.49,
+      "end": 240.77,
+      "text": "This"
+    },
+    {
+      "start": 240.77,
+      "end": 240.89,
+      "text": "is"
+    },
+    {
+      "start": 240.89,
+      "end": 241.05,
+      "text": "what"
+    },
+    {
+      "start": 241.05,
+      "end": 241.23,
+      "text": "we're"
+    },
+    {
+      "start": 241.23,
+      "end": 241.41,
+      "text": "trained"
+    },
+    {
+      "start": 241.41,
+      "end": 241.57,
+      "text": "to"
+    },
+    {
+      "start": 241.57,
+      "end": 241.87,
+      "text": "do,"
+    },
+    {
+      "start": 242.07,
+      "end": 242.43,
+      "text": "and"
+    },
+    {
+      "start": 242.43,
+      "end": 242.55,
+      "text": "this"
+    },
+    {
+      "start": 242.55,
+      "end": 242.67,
+      "text": "is"
+    },
+    {
+      "start": 242.67,
+      "end": 242.81,
+      "text": "the"
+    },
+    {
+      "start": 242.81,
+      "end": 243.05,
+      "text": "unique"
+    },
+    {
+      "start": 243.05,
+      "end": 243.41,
+      "text": "power"
+    },
+    {
+      "start": 243.41,
+      "end": 243.73,
+      "text": "we"
+    },
+    {
+      "start": 243.73,
+      "end": 243.91,
+      "text": "now"
+    },
+    {
+      "start": 243.91,
+      "end": 244.21,
+      "text": "hold."
+    },
+    {
+      "start": 245.21,
+      "end": 245.47,
+      "text": "The"
+    },
+    {
+      "start": 245.47,
+      "end": 245.73,
+      "text": "ability"
+    },
+    {
+      "start": 245.73,
+      "end": 246.01,
+      "text": "to"
+    },
+    {
+      "start": 246.01,
+      "end": 246.17,
+      "text": "cut"
+    },
+    {
+      "start": 246.17,
+      "end": 246.37,
+      "text": "through"
+    },
+    {
+      "start": 246.37,
+      "end": 246.75,
+      "text": "popular"
+    },
+    {
+      "start": 246.75,
+      "end": 247.27,
+      "text": "narratives,"
+    },
+    {
+      "start": 247.83,
+      "end": 248.23,
+      "text": "distill"
+    },
+    {
+      "start": 248.23,
+      "end": 248.45,
+      "text": "them"
+    },
+    {
+      "start": 248.45,
+      "end": 248.75,
+      "text": "using"
+    },
+    {
+      "start": 248.75,
+      "end": 249.07,
+      "text": "rigorous"
+    },
+    {
+      "start": 249.07,
+      "end": 249.65,
+      "text": "analysis,"
+    },
+    {
+      "start": 249.97,
+      "end": 250.33,
+      "text": "and"
+    },
+    {
+      "start": 250.33,
+      "end": 250.73,
+      "text": "ultimately"
+    },
+    {
+      "start": 250.73,
+      "end": 251.33,
+      "text": "reshape"
+    },
+    {
+      "start": 251.33,
+      "end": 251.55,
+      "text": "them"
+    },
+    {
+      "start": 251.55,
+      "end": 251.79,
+      "text": "for"
+    },
+    {
+      "start": 251.79,
+      "end": 251.89,
+      "text": "the"
+    },
+    {
+      "start": 251.89,
+      "end": 252.21,
+      "text": "public's"
+    },
+    {
+      "start": 252.21,
+      "end": 252.53,
+      "text": "benefit."
+    },
+    {
+      "start": 253.29,
+      "end": 253.47,
+      "text": "To"
+    },
+    {
+      "start": 253.47,
+      "end": 253.65,
+      "text": "take"
+    },
+    {
+      "start": 253.65,
+      "end": 253.81,
+      "text": "what"
+    },
+    {
+      "start": 253.81,
+      "end": 253.95,
+      "text": "we"
+    },
+    {
+      "start": 253.95,
+      "end": 254.11,
+      "text": "do"
+    },
+    {
+      "start": 254.11,
+      "end": 254.29,
+      "text": "know"
+    },
+    {
+      "start": 254.29,
+      "end": 254.51,
+      "text": "about"
+    },
+    {
+      "start": 254.51,
+      "end": 254.67,
+      "text": "the"
+    },
+    {
+      "start": 254.67,
+      "end": 254.99,
+      "text": "world"
+    },
+    {
+      "start": 254.99,
+      "end": 255.69,
+      "text": "and"
+    },
+    {
+      "start": 255.69,
+      "end": 255.89,
+      "text": "use"
+    },
+    {
+      "start": 255.89,
+      "end": 256.05,
+      "text": "it"
+    },
+    {
+      "start": 256.05,
+      "end": 256.15,
+      "text": "to"
+    },
+    {
+      "start": 256.15,
+      "end": 256.53,
+      "text": "discern"
+    },
+    {
+      "start": 256.53,
+      "end": 256.87,
+      "text": "what"
+    },
+    {
+      "start": 256.87,
+      "end": 257.01,
+      "text": "we"
+    },
+    {
+      "start": 257.01,
+      "end": 257.13,
+      "text": "do"
+    },
+    {
+      "start": 257.13,
+      "end": 257.31,
+      "text": "not"
+    },
+    {
+      "start": 257.31,
+      "end": 257.69,
+      "text": "know,"
+    },
+    {
+      "start": 258.49,
+      "end": 258.75,
+      "text": "to"
+    },
+    {
+      "start": 258.75,
+      "end": 259.27,
+      "text": "constantly,"
+    },
+    {
+      "start": 259.67,
+      "end": 259.91,
+      "text": "even"
+    },
+    {
+      "start": 259.91,
+      "end": 260.07,
+      "text": "if"
+    },
+    {
+      "start": 260.07,
+      "end": 260.75,
+      "text": "begrudgingly,"
+    },
+    {
+      "start": 260.83,
+      "end": 261.05,
+      "text": "be"
+    },
+    {
+      "start": 261.05,
+      "end": 261.31,
+      "text": "willing"
+    },
+    {
+      "start": 261.31,
+      "end": 261.63,
+      "text": "to"
+    },
+    {
+      "start": 261.63,
+      "end": 262.03,
+      "text": "reconsider."
+    },
+    {
+      "start": 263.23,
+      "end": 263.77,
+      "text": "This"
+    },
+    {
+      "start": 263.77,
+      "end": 263.97,
+      "text": "doesn't"
+    },
+    {
+      "start": 263.97,
+      "end": 264.13,
+      "text": "just"
+    },
+    {
+      "start": 264.13,
+      "end": 264.43,
+      "text": "apply"
+    },
+    {
+      "start": 264.43,
+      "end": 264.61,
+      "text": "to"
+    },
+    {
+      "start": 264.61,
+      "end": 264.71,
+      "text": "the"
+    },
+    {
+      "start": 264.71,
+      "end": 264.89,
+      "text": "United"
+    },
+    {
+      "start": 264.89,
+      "end": 265.19,
+      "text": "States"
+    },
+    {
+      "start": 265.19,
+      "end": 265.37,
+      "text": "in"
+    },
+    {
+      "start": 265.37,
+      "end": 265.49,
+      "text": "its"
+    },
+    {
+      "start": 265.49,
+      "end": 265.89,
+      "text": "elections,"
+    },
+    {
+      "start": 266.45,
+      "end": 266.63,
+      "text": "but"
+    },
+    {
+      "start": 266.63,
+      "end": 267.09,
+      "text": "to"
+    },
+    {
+      "start": 267.09,
+      "end": 267.23,
+      "text": "any"
+    },
+    {
+      "start": 267.23,
+      "end": 267.45,
+      "text": "one"
+    },
+    {
+      "start": 267.45,
+      "end": 267.57,
+      "text": "of"
+    },
+    {
+      "start": 267.57,
+      "end": 267.65,
+      "text": "the"
+    },
+    {
+      "start": 267.65,
+      "end": 267.87,
+      "text": "over"
+    },
+    {
+      "start": 267.87,
+      "end": 268.11,
+      "text": "20"
+    },
+    {
+      "start": 268.11,
+      "end": 268.53,
+      "text": "countries"
+    },
+    {
+      "start": 268.53,
+      "end": 268.97,
+      "text": "represented"
+    },
+    {
+      "start": 268.97,
+      "end": 269.23,
+      "text": "in"
+    },
+    {
+      "start": 269.23,
+      "end": 269.33,
+      "text": "the"
+    },
+    {
+      "start": 269.33,
+      "end": 269.47,
+      "text": "Ford"
+    },
+    {
+      "start": 269.47,
+      "end": 269.75,
+      "text": "student"
+    },
+    {
+      "start": 269.75,
+      "end": 270.07,
+      "text": "body"
+    },
+    {
+      "start": 270.07,
+      "end": 270.53,
+      "text": "from"
+    },
+    {
+      "start": 270.53,
+      "end": 270.91,
+      "text": "China"
+    },
+    {
+      "start": 270.91,
+      "end": 271.19,
+      "text": "to"
+    },
+    {
+      "start": 271.19,
+      "end": 271.57,
+      "text": "Georgia"
+    },
+    {
+      "start": 271.57,
+      "end": 272.19,
+      "text": "to"
+    },
+    {
+      "start": 272.19,
+      "end": 272.53,
+      "text": "Chile"
+    },
+    {
+      "start": 273.05,
+      "end": 273.35,
+      "text": "and"
+    },
+    {
+      "start": 273.35,
+      "end": 273.47,
+      "text": "to"
+    },
+    {
+      "start": 273.47,
+      "end": 273.59,
+      "text": "the"
+    },
+    {
+      "start": 273.59,
+      "end": 273.79,
+      "text": "global"
+    },
+    {
+      "start": 273.79,
+      "end": 274.23,
+      "text": "community"
+    },
+    {
+      "start": 274.23,
+      "end": 274.47,
+      "text": "more"
+    },
+    {
+      "start": 274.47,
+      "end": 274.81,
+      "text": "broadly."
+    },
+    {
+      "start": 275.73,
+      "end": 276.13,
+      "text": "Today,"
+    },
+    {
+      "start": 276.27,
+      "end": 276.75,
+      "text": "there's"
+    },
+    {
+      "start": 276.75,
+      "end": 276.89,
+      "text": "no"
+    },
+    {
+      "start": 276.89,
+      "end": 277.23,
+      "text": "shortage"
+    },
+    {
+      "start": 277.23,
+      "end": 277.57,
+      "text": "of"
+    },
+    {
+      "start": 277.57,
+      "end": 277.89,
+      "text": "narratives"
+    },
+    {
+      "start": 277.89,
+      "end": 278.19,
+      "text": "to"
+    },
+    {
+      "start": 278.19,
+      "end": 278.57,
+      "text": "consider"
+    },
+    {
+      "start": 278.57,
+      "end": 279.07,
+      "text": "and"
+    },
+    {
+      "start": 279.07,
+      "end": 279.51,
+      "text": "reconsider."
+    },
+    {
+      "start": 281.53,
+      "end": 281.83,
+      "text": "How"
+    },
+    {
+      "start": 281.83,
+      "end": 281.91,
+      "text": "do"
+    },
+    {
+      "start": 281.91,
+      "end": 282.01,
+      "text": "we"
+    },
+    {
+      "start": 282.01,
+      "end": 282.29,
+      "text": "address"
+    },
+    {
+      "start": 282.29,
+      "end": 282.57,
+      "text": "global"
+    },
+    {
+      "start": 282.57,
+      "end": 282.89,
+      "text": "climate"
+    },
+    {
+      "start": 282.89,
+      "end": 283.29,
+      "text": "change?"
+    },
+    {
+      "start": 283.81,
+      "end": 284.13,
+      "text": "What's"
+    },
+    {
+      "start": 284.13,
+      "end": 284.23,
+      "text": "the"
+    },
+    {
+      "start": 284.23,
+      "end": 284.37,
+      "text": "best"
+    },
+    {
+      "start": 284.37,
+      "end": 284.67,
+      "text": "way"
+    },
+    {
+      "start": 284.67,
+      "end": 284.93,
+      "text": "to"
+    },
+    {
+      "start": 284.93,
+      "end": 285.31,
+      "text": "resettle"
+    },
+    {
+      "start": 285.31,
+      "end": 285.67,
+      "text": "refugee"
+    },
+    {
+      "start": 285.67,
+      "end": 286.43,
+      "text": "populations?"
+    },
+    {
+      "start": 286.43,
+      "end": 287.21,
+      "text": "What"
+    },
+    {
+      "start": 287.21,
+      "end": 287.35,
+      "text": "is"
+    },
+    {
+      "start": 287.35,
+      "end": 287.67,
+      "text": "driving"
+    },
+    {
+      "start": 287.67,
+      "end": 287.89,
+      "text": "the"
+    },
+    {
+      "start": 287.89,
+      "end": 288.19,
+      "text": "political"
+    },
+    {
+      "start": 288.19,
+      "end": 288.71,
+      "text": "polarization"
+    },
+    {
+      "start": 288.71,
+      "end": 289.07,
+      "text": "that"
+    },
+    {
+      "start": 289.07,
+      "end": 289.53,
+      "text": "everybody's"
+    },
+    {
+      "start": 289.53,
+      "end": 289.73,
+      "text": "talking"
+    },
+    {
+      "start": 289.73,
+      "end": 290.05,
+      "text": "about?"
+    },
+    {
+      "start": 290.81,
+      "end": 291.09,
+      "text": "Is"
+    },
+    {
+      "start": 291.09,
+      "end": 291.37,
+      "text": "Ohio"
+    },
+    {
+      "start": 291.37,
+      "end": 291.67,
+      "text": "State"
+    },
+    {
+      "start": 291.67,
+      "end": 292.19,
+      "text": "University"
+    },
+    {
+      "start": 292.19,
+      "end": 292.61,
+      "text": "actually"
+    },
+    {
+      "start": 292.61,
+      "end": 292.99,
+      "text": "accredited?"
+    },
+    {
+      "start": 301.38,
+      "end": 301.48,
+      "text": "I"
+    },
+    {
+      "start": 301.48,
+      "end": 301.56,
+      "text": "don't"
+    },
+    {
+      "start": 301.56,
+      "end": 301.92,
+      "text": "know."
+    },
+    {
+      "start": 303.34,
+      "end": 303.7,
+      "text": "Welcome"
+    },
+    {
+      "start": 303.7,
+      "end": 303.96,
+      "text": "to"
+    },
+    {
+      "start": 303.96,
+      "end": 304.08,
+      "text": "Ann"
+    },
+    {
+      "start": 304.08,
+      "end": 304.3,
+      "text": "Arbor."
+    },
+    {
+      "start": 308.6,
+      "end": 309.08,
+      "text": "I"
+    },
+    {
+      "start": 309.08,
+      "end": 309.56,
+      "text": "didn't"
+    },
+    {
+      "start": 309.56,
+      "end": 309.74,
+      "text": "come"
+    },
+    {
+      "start": 309.74,
+      "end": 309.9,
+      "text": "to"
+    },
+    {
+      "start": 309.9,
+      "end": 310.02,
+      "text": "a"
+    },
+    {
+      "start": 310.02,
+      "end": 310.16,
+      "text": "place"
+    },
+    {
+      "start": 310.16,
+      "end": 310.36,
+      "text": "like"
+    },
+    {
+      "start": 310.36,
+      "end": 310.5,
+      "text": "the"
+    },
+    {
+      "start": 310.5,
+      "end": 310.68,
+      "text": "Ford"
+    },
+    {
+      "start": 310.68,
+      "end": 310.98,
+      "text": "School"
+    },
+    {
+      "start": 310.98,
+      "end": 311.26,
+      "text": "for"
+    },
+    {
+      "start": 311.26,
+      "end": 311.48,
+      "text": "someone"
+    },
+    {
+      "start": 311.48,
+      "end": 311.6,
+      "text": "to"
+    },
+    {
+      "start": 311.6,
+      "end": 311.7,
+      "text": "give"
+    },
+    {
+      "start": 311.7,
+      "end": 311.84,
+      "text": "me"
+    },
+    {
+      "start": 311.84,
+      "end": 311.96,
+      "text": "the"
+    },
+    {
+      "start": 311.96,
+      "end": 312.3,
+      "text": "answers,"
+    },
+    {
+      "start": 312.8,
+      "end": 313.24,
+      "text": "because"
+    },
+    {
+      "start": 313.24,
+      "end": 313.44,
+      "text": "some"
+    },
+    {
+      "start": 313.44,
+      "end": 313.52,
+      "text": "of"
+    },
+    {
+      "start": 313.52,
+      "end": 313.64,
+      "text": "them"
+    },
+    {
+      "start": 313.64,
+      "end": 313.84,
+      "text": "don't"
+    },
+    {
+      "start": 313.84,
+      "end": 314.0,
+      "text": "yet"
+    },
+    {
+      "start": 314.0,
+      "end": 314.4,
+      "text": "exist."
+    },
+    {
+      "start": 315.14,
+      "end": 315.34,
+      "text": "But"
+    },
+    {
+      "start": 315.34,
+      "end": 315.5,
+      "text": "rather"
+    },
+    {
+      "start": 315.5,
+      "end": 315.74,
+      "text": "than"
+    },
+    {
+      "start": 315.74,
+      "end": 315.92,
+      "text": "feel"
+    },
+    {
+      "start": 315.92,
+      "end": 316.34,
+      "text": "helpless"
+    },
+    {
+      "start": 316.34,
+      "end": 317.12,
+      "text": "in"
+    },
+    {
+      "start": 317.12,
+      "end": 317.22,
+      "text": "the"
+    },
+    {
+      "start": 317.22,
+      "end": 317.44,
+      "text": "flurry"
+    },
+    {
+      "start": 317.44,
+      "end": 317.64,
+      "text": "of"
+    },
+    {
+      "start": 317.64,
+      "end": 318.08,
+      "text": "questions,"
+    },
+    {
+      "start": 318.64,
+      "end": 318.9,
+      "text": "I"
+    },
+    {
+      "start": 318.9,
+      "end": 319.04,
+      "text": "now"
+    },
+    {
+      "start": 319.04,
+      "end": 319.2,
+      "text": "feel"
+    },
+    {
+      "start": 319.2,
+      "end": 319.56,
+      "text": "hopeful"
+    },
+    {
+      "start": 319.56,
+      "end": 319.74,
+      "text": "that"
+    },
+    {
+      "start": 319.74,
+      "end": 319.84,
+      "text": "I"
+    },
+    {
+      "start": 319.84,
+      "end": 319.94,
+      "text": "know"
+    },
+    {
+      "start": 319.94,
+      "end": 320.04,
+      "text": "where"
+    },
+    {
+      "start": 320.04,
+      "end": 320.14,
+      "text": "to"
+    },
+    {
+      "start": 320.14,
+      "end": 320.42,
+      "text": "start,"
+    },
+    {
+      "start": 321.1,
+      "end": 321.48,
+      "text": "that"
+    },
+    {
+      "start": 321.48,
+      "end": 321.6,
+      "text": "I"
+    },
+    {
+      "start": 321.6,
+      "end": 321.72,
+      "text": "know"
+    },
+    {
+      "start": 321.72,
+      "end": 321.92,
+      "text": "which"
+    },
+    {
+      "start": 321.92,
+      "end": 322.22,
+      "text": "tool"
+    },
+    {
+      "start": 322.22,
+      "end": 322.44,
+      "text": "to"
+    },
+    {
+      "start": 322.44,
+      "end": 322.88,
+      "text": "use."
+    },
+    {
+      "start": 322.88,
+      "end": 323.56,
+      "text": "And"
+    },
+    {
+      "start": 323.56,
+      "end": 323.7,
+      "text": "for"
+    },
+    {
+      "start": 323.7,
+      "end": 323.9,
+      "text": "some"
+    },
+    {
+      "start": 323.9,
+      "end": 324.04,
+      "text": "of"
+    },
+    {
+      "start": 324.04,
+      "end": 324.18,
+      "text": "us,"
+    },
+    {
+      "start": 324.3,
+      "end": 324.34,
+      "text": "that"
+    },
+    {
+      "start": 324.34,
+      "end": 324.54,
+      "text": "tool"
+    },
+    {
+      "start": 324.54,
+      "end": 324.72,
+      "text": "is"
+    },
+    {
+      "start": 324.72,
+      "end": 325.1,
+      "text": "calculus,"
+    },
+    {
+      "start": 325.18,
+      "end": 325.36,
+      "text": "not"
+    },
+    {
+      "start": 325.36,
+      "end": 325.54,
+      "text": "for"
+    },
+    {
+      "start": 325.54,
+      "end": 325.72,
+      "text": "me."
+    },
+    {
+      "start": 326.14,
+      "end": 326.56,
+      "text": "Sorry."
+    },
+    {
+      "start": 327.56,
+      "end": 327.94,
+      "text": "But"
+    },
+    {
+      "start": 327.94,
+      "end": 328.06,
+      "text": "there"
+    },
+    {
+      "start": 328.06,
+      "end": 328.22,
+      "text": "are"
+    },
+    {
+      "start": 328.22,
+      "end": 328.46,
+      "text": "other"
+    },
+    {
+      "start": 328.46,
+      "end": 328.84,
+      "text": "tools."
+    },
+    {
+      "start": 330.56,
+      "end": 330.98,
+      "text": "For"
+    },
+    {
+      "start": 330.98,
+      "end": 331.16,
+      "text": "those"
+    },
+    {
+      "start": 331.16,
+      "end": 331.26,
+      "text": "of"
+    },
+    {
+      "start": 331.26,
+      "end": 331.36,
+      "text": "you"
+    },
+    {
+      "start": 331.36,
+      "end": 331.48,
+      "text": "who"
+    },
+    {
+      "start": 331.48,
+      "end": 331.6,
+      "text": "aren't"
+    },
+    {
+      "start": 331.6,
+      "end": 331.86,
+      "text": "familiar"
+    },
+    {
+      "start": 331.86,
+      "end": 332.12,
+      "text": "with"
+    },
+    {
+      "start": 332.12,
+      "end": 332.22,
+      "text": "the"
+    },
+    {
+      "start": 332.22,
+      "end": 332.44,
+      "text": "world"
+    },
+    {
+      "start": 332.44,
+      "end": 332.62,
+      "text": "of"
+    },
+    {
+      "start": 332.62,
+      "end": 332.92,
+      "text": "policy"
+    },
+    {
+      "start": 332.92,
+      "end": 333.42,
+      "text": "schools,"
+    },
+    {
+      "start": 333.88,
+      "end": 333.98,
+      "text": "the"
+    },
+    {
+      "start": 333.98,
+      "end": 334.12,
+      "text": "Ford"
+    },
+    {
+      "start": 334.12,
+      "end": 334.34,
+      "text": "School"
+    },
+    {
+      "start": 334.34,
+      "end": 334.54,
+      "text": "is"
+    },
+    {
+      "start": 334.54,
+      "end": 334.86,
+      "text": "truly"
+    },
+    {
+      "start": 334.86,
+      "end": 335.16,
+      "text": "cutting"
+    },
+    {
+      "start": 335.16,
+      "end": 335.4,
+      "text": "edge"
+    },
+    {
+      "start": 335.4,
+      "end": 335.58,
+      "text": "and"
+    },
+    {
+      "start": 335.58,
+      "end": 336.1,
+      "text": "experimental"
+    },
+    {
+      "start": 336.1,
+      "end": 336.84,
+      "text": "when"
+    },
+    {
+      "start": 336.84,
+      "end": 336.94,
+      "text": "it"
+    },
+    {
+      "start": 336.94,
+      "end": 337.06,
+      "text": "comes"
+    },
+    {
+      "start": 337.06,
+      "end": 337.26,
+      "text": "to"
+    },
+    {
+      "start": 337.26,
+      "end": 337.46,
+      "text": "pushing"
+    },
+    {
+      "start": 337.46,
+      "end": 337.66,
+      "text": "its"
+    },
+    {
+      "start": 337.66,
+      "end": 337.94,
+      "text": "students"
+    },
+    {
+      "start": 337.94,
+      "end": 338.18,
+      "text": "to"
+    },
+    {
+      "start": 338.18,
+      "end": 338.42,
+      "text": "challenge"
+    },
+    {
+      "start": 338.42,
+      "end": 338.84,
+      "text": "orthodoxy."
+    },
+    {
+      "start": 339.66,
+      "end": 339.86,
+      "text": "So,"
+    },
+    {
+      "start": 339.86,
+      "end": 340.0,
+      "text": "for"
+    },
+    {
+      "start": 340.0,
+      "end": 340.22,
+      "text": "example,"
+    },
+    {
+      "start": 340.46,
+      "end": 340.56,
+      "text": "some"
+    },
+    {
+      "start": 340.56,
+      "end": 340.7,
+      "text": "of"
+    },
+    {
+      "start": 340.7,
+      "end": 340.8,
+      "text": "you"
+    },
+    {
+      "start": 340.8,
+      "end": 340.94,
+      "text": "might"
+    },
+    {
+      "start": 340.94,
+      "end": 341.12,
+      "text": "not"
+    },
+    {
+      "start": 341.12,
+      "end": 341.32,
+      "text": "know"
+    },
+    {
+      "start": 341.32,
+      "end": 341.52,
+      "text": "that"
+    },
+    {
+      "start": 341.52,
+      "end": 341.64,
+      "text": "the"
+    },
+    {
+      "start": 341.64,
+      "end": 341.82,
+      "text": "Ford"
+    },
+    {
+      "start": 341.82,
+      "end": 341.98,
+      "text": "School"
+    },
+    {
+      "start": 341.98,
+      "end": 342.28,
+      "text": "offers"
+    },
+    {
+      "start": 342.28,
+      "end": 342.46,
+      "text": "a"
+    },
+    {
+      "start": 342.46,
+      "end": 342.74,
+      "text": "full"
+    },
+    {
+      "start": 342.74,
+      "end": 343.26,
+      "text": "14"
+    },
+    {
+      "start": 343.26,
+      "end": 343.5,
+      "text": "-week"
+    },
+    {
+      "start": 343.5,
+      "end": 343.74,
+      "text": "long"
+    },
+    {
+      "start": 343.74,
+      "end": 344.14,
+      "text": "course"
+    },
+    {
+      "start": 344.14,
+      "end": 344.72,
+      "text": "on"
+    },
+    {
+      "start": 344.72,
+      "end": 344.98,
+      "text": "fly"
+    },
+    {
+      "start": 344.98,
+      "end": 345.24,
+      "text": "fishing."
+    },
+    {
+      "start": 346.38,
+      "end": 346.8,
+      "text": "It's"
+    },
+    {
+      "start": 346.8,
+      "end": 346.98,
+      "text": "called"
+    },
+    {
+      "start": 346.98,
+      "end": 347.14,
+      "text": "the"
+    },
+    {
+      "start": 347.14,
+      "end": 347.44,
+      "text": "Politics"
+    },
+    {
+      "start": 347.44,
+      "end": 347.7,
+      "text": "of"
+    },
+    {
+      "start": 347.7,
+      "end": 347.96,
+      "text": "Public"
+    },
+    {
+      "start": 347.96,
+      "end": 348.38,
+      "text": "Policy"
+    },
+    {
+      "start": 348.38,
+      "end": 348.58,
+      "text": "with"
+    },
+    {
+      "start": 348.58,
+      "end": 348.76,
+      "text": "Rick"
+    },
+    {
+      "start": 348.76,
+      "end": 348.96,
+      "text": "Hall."
+    },
+    {
+      "start": 352.18,
+      "end": 352.3,
+      "text": "I"
+    },
+    {
+      "start": 352.3,
+      "end": 352.52,
+      "text": "highly"
+    },
+    {
+      "start": 352.52,
+      "end": 352.86,
+      "text": "recommend"
+    },
+    {
+      "start": 352.86,
+      "end": 353.1,
+      "text": "it."
+    },
+    {
+      "start": 355.28,
+      "end": 356.14,
+      "text": "These"
+    },
+    {
+      "start": 356.14,
+      "end": 356.42,
+      "text": "past"
+    },
+    {
+      "start": 356.42,
+      "end": 356.68,
+      "text": "two"
+    },
+    {
+      "start": 356.68,
+      "end": 357.14,
+      "text": "years"
+    },
+    {
+      "start": 357.14,
+      "end": 358.5,
+      "text": "we"
+    },
+    {
+      "start": 358.5,
+      "end": 358.66,
+      "text": "were"
+    },
+    {
+      "start": 358.66,
+      "end": 358.88,
+      "text": "so"
+    },
+    {
+      "start": 358.88,
+      "end": 359.32,
+      "text": "fortunate"
+    },
+    {
+      "start": 359.32,
+      "end": 359.6,
+      "text": "to"
+    },
+    {
+      "start": 359.6,
+      "end": 359.74,
+      "text": "seize"
+    },
+    {
+      "start": 359.74,
+      "end": 359.9,
+      "text": "the"
+    },
+    {
+      "start": 359.9,
+      "end": 360.32,
+      "text": "opportunity"
+    },
+    {
+      "start": 360.32,
+      "end": 361.06,
+      "text": "to"
+    },
+    {
+      "start": 361.06,
+      "end": 361.38,
+      "text": "retreat"
+    },
+    {
+      "start": 361.38,
+      "end": 361.58,
+      "text": "from"
+    },
+    {
+      "start": 361.58,
+      "end": 361.7,
+      "text": "the"
+    },
+    {
+      "start": 361.7,
+      "end": 362.04,
+      "text": "world"
+    },
+    {
+      "start": 362.04,
+      "end": 362.74,
+      "text": "and"
+    },
+    {
+      "start": 362.74,
+      "end": 363.22,
+      "text": "reconsider"
+    },
+    {
+      "start": 363.22,
+      "end": 363.52,
+      "text": "that"
+    },
+    {
+      "start": 363.52,
+      "end": 363.68,
+      "text": "which"
+    },
+    {
+      "start": 363.68,
+      "end": 363.84,
+      "text": "we"
+    },
+    {
+      "start": 363.84,
+      "end": 364.0,
+      "text": "hold"
+    },
+    {
+      "start": 364.0,
+      "end": 364.34,
+      "text": "true."
+    },
+    {
+      "start": 365.18,
+      "end": 365.42,
+      "text": "But"
+    },
+    {
+      "start": 365.42,
+      "end": 365.56,
+      "text": "not"
+    },
+    {
+      "start": 365.56,
+      "end": 365.94,
+      "text": "everything"
+    },
+    {
+      "start": 365.94,
+      "end": 366.4,
+      "text": "requires"
+    },
+    {
+      "start": 366.4,
+      "end": 366.58,
+      "text": "a"
+    },
+    {
+      "start": 366.58,
+      "end": 366.78,
+      "text": "critical"
+    },
+    {
+      "start": 366.78,
+      "end": 367.12,
+      "text": "second"
+    },
+    {
+      "start": 367.12,
+      "end": 367.32,
+      "text": "or"
+    },
+    {
+      "start": 367.32,
+      "end": 367.48,
+      "text": "third"
+    },
+    {
+      "start": 367.48,
+      "end": 367.78,
+      "text": "look"
+    },
+    {
+      "start": 367.78,
+      "end": 368.66,
+      "text": "and"
+    },
+    {
+      "start": 368.66,
+      "end": 368.86,
+      "text": "not"
+    },
+    {
+      "start": 368.86,
+      "end": 369.04,
+      "text": "all"
+    },
+    {
+      "start": 369.04,
+      "end": 369.16,
+      "text": "that"
+    },
+    {
+      "start": 369.16,
+      "end": 369.28,
+      "text": "is"
+    },
+    {
+      "start": 369.28,
+      "end": 369.94,
+      "text": "reconsidered"
+    },
+    {
+      "start": 369.94,
+      "end": 370.42,
+      "text": "will"
+    },
+    {
+      "start": 370.42,
+      "end": 370.72,
+      "text": "produce"
+    },
+    {
+      "start": 370.72,
+      "end": 371.02,
+      "text": "different"
+    },
+    {
+      "start": 371.02,
+      "end": 371.48,
+      "text": "conclusions."
+    },
+    {
+      "start": 372.58,
+      "end": 372.84,
+      "text": "I"
+    },
+    {
+      "start": 372.84,
+      "end": 373.02,
+      "text": "walked"
+    },
+    {
+      "start": 373.02,
+      "end": 373.26,
+      "text": "onto"
+    },
+    {
+      "start": 373.26,
+      "end": 373.46,
+      "text": "this"
+    },
+    {
+      "start": 373.46,
+      "end": 373.72,
+      "text": "campus"
+    },
+    {
+      "start": 373.72,
+      "end": 374.1,
+      "text": "believing"
+    },
+    {
+      "start": 374.1,
+      "end": 374.34,
+      "text": "that"
+    },
+    {
+      "start": 374.34,
+      "end": 374.64,
+      "text": "immigrants"
+    },
+    {
+      "start": 374.64,
+      "end": 375.38,
+      "text": "like"
+    },
+    {
+      "start": 375.38,
+      "end": 375.56,
+      "text": "my"
+    },
+    {
+      "start": 375.56,
+      "end": 376.02,
+      "text": "parents"
+    },
+    {
+      "start": 376.02,
+      "end": 376.84,
+      "text": "enrich"
+    },
+    {
+      "start": 376.84,
+      "end": 377.2,
+      "text": "and"
+    },
+    {
+      "start": 377.2,
+      "end": 377.54,
+      "text": "elevate"
+    },
+    {
+      "start": 377.54,
+      "end": 377.8,
+      "text": "this"
+    },
+    {
+      "start": 377.8,
+      "end": 378.14,
+      "text": "country"
+    },
+    {
+      "start": 378.14,
+      "end": 378.52,
+      "text": "and"
+    },
+    {
+      "start": 378.52,
+      "end": 378.68,
+      "text": "I'll"
+    },
+    {
+      "start": 378.68,
+      "end": 378.9,
+      "text": "never"
+    },
+    {
+      "start": 378.9,
+      "end": 379.14,
+      "text": "stop"
+    },
+    {
+      "start": 379.14,
+      "end": 379.44,
+      "text": "believing"
+    },
+    {
+      "start": 379.44,
+      "end": 379.86,
+      "text": "that"
+    },
+    {
+      "start": 379.86,
+      "end": 380.4,
+      "text": "regardless"
+    },
+    {
+      "start": 380.4,
+      "end": 380.74,
+      "text": "of"
+    },
+    {
+      "start": 380.74,
+      "end": 380.84,
+      "text": "what"
+    },
+    {
+      "start": 380.84,
+      "end": 381.06,
+      "text": "anyone"
+    },
+    {
+      "start": 381.06,
+      "end": 381.38,
+      "text": "says."
+    },
+    {
+      "start": 397.58,
+      "end": 397.8,
+      "text": "But"
+    },
+    {
+      "start": 397.8,
+      "end": 397.9,
+      "text": "I"
+    },
+    {
+      "start": 397.9,
+      "end": 397.9,
+      "text": "I"
+    },
+    {
+      "start": 397.9,
+      "end": 398.04,
+      "text": "must"
+    },
+    {
+      "start": 398.04,
+      "end": 398.3,
+      "text": "say"
+    },
+    {
+      "start": 398.3,
+      "end": 398.44,
+      "text": "a"
+    },
+    {
+      "start": 398.44,
+      "end": 398.56,
+      "text": "lot"
+    },
+    {
+      "start": 398.56,
+      "end": 398.68,
+      "text": "of"
+    },
+    {
+      "start": 398.68,
+      "end": 398.82,
+      "text": "what"
+    },
+    {
+      "start": 398.82,
+      "end": 398.92,
+      "text": "I"
+    },
+    {
+      "start": 398.92,
+      "end": 399.44,
+      "text": "reconsidered"
+    },
+    {
+      "start": 399.44,
+      "end": 399.58,
+      "text": "in"
+    },
+    {
+      "start": 399.58,
+      "end": 399.82,
+      "text": "graduate"
+    },
+    {
+      "start": 399.82,
+      "end": 400.16,
+      "text": "school"
+    },
+    {
+      "start": 400.16,
+      "end": 400.48,
+      "text": "resulted"
+    },
+    {
+      "start": 400.48,
+      "end": 400.96,
+      "text": "from"
+    },
+    {
+      "start": 400.96,
+      "end": 401.12,
+      "text": "the"
+    },
+    {
+      "start": 401.12,
+      "end": 401.42,
+      "text": "friendships"
+    },
+    {
+      "start": 401.42,
+      "end": 401.7,
+      "text": "I"
+    },
+    {
+      "start": 401.7,
+      "end": 401.92,
+      "text": "forged"
+    },
+    {
+      "start": 401.92,
+      "end": 402.2,
+      "text": "with"
+    },
+    {
+      "start": 402.2,
+      "end": 402.4,
+      "text": "these"
+    },
+    {
+      "start": 402.4,
+      "end": 402.78,
+      "text": "incredible"
+    },
+    {
+      "start": 402.78,
+      "end": 403.2,
+      "text": "people."
+    },
+    {
+      "start": 403.64,
+      "end": 403.92,
+      "text": "Class"
+    },
+    {
+      "start": 403.92,
+      "end": 404.08,
+      "text": "of"
+    },
+    {
+      "start": 404.08,
+      "end": 404.6,
+      "text": "2017,"
+    },
+    {
+      "start": 405.32,
+      "end": 405.5,
+      "text": "you"
+    },
+    {
+      "start": 405.5,
+      "end": 406.22,
+      "text": "represent"
+    },
+    {
+      "start": 406.22,
+      "end": 406.48,
+      "text": "the"
+    },
+    {
+      "start": 406.48,
+      "end": 406.64,
+      "text": "best"
+    },
+    {
+      "start": 406.64,
+      "end": 406.88,
+      "text": "of"
+    },
+    {
+      "start": 406.88,
+      "end": 407.1,
+      "text": "us"
+    },
+    {
+      "start": 407.1,
+      "end": 407.36,
+      "text": "and"
+    },
+    {
+      "start": 407.36,
+      "end": 407.46,
+      "text": "the"
+    },
+    {
+      "start": 407.46,
+      "end": 407.62,
+      "text": "best"
+    },
+    {
+      "start": 407.62,
+      "end": 407.86,
+      "text": "in"
+    },
+    {
+      "start": 407.86,
+      "end": 408.14,
+      "text": "us."
+    },
+    {
+      "start": 409.16,
+      "end": 409.5,
+      "text": "You"
+    },
+    {
+      "start": 409.5,
+      "end": 409.7,
+      "text": "pushed"
+    },
+    {
+      "start": 409.7,
+      "end": 409.92,
+      "text": "me"
+    },
+    {
+      "start": 409.92,
+      "end": 410.06,
+      "text": "and"
+    },
+    {
+      "start": 410.06,
+      "end": 410.32,
+      "text": "challenged"
+    },
+    {
+      "start": 410.32,
+      "end": 410.6,
+      "text": "me"
+    },
+    {
+      "start": 410.6,
+      "end": 410.84,
+      "text": "even"
+    },
+    {
+      "start": 410.84,
+      "end": 411.02,
+      "text": "when"
+    },
+    {
+      "start": 411.02,
+      "end": 411.18,
+      "text": "I"
+    },
+    {
+      "start": 411.18,
+      "end": 411.42,
+      "text": "wasn't"
+    },
+    {
+      "start": 411.42,
+      "end": 411.76,
+      "text": "there,"
+    },
+    {
+      "start": 412.08,
+      "end": 412.38,
+      "text": "which"
+    },
+    {
+      "start": 412.38,
+      "end": 412.5,
+      "text": "was"
+    },
+    {
+      "start": 412.5,
+      "end": 412.76,
+      "text": "fairly"
+    },
+    {
+      "start": 412.76,
+      "end": 413.08,
+      "text": "often."
+    },
+    {
+      "start": 415.62,
+      "end": 415.82,
+      "text": "I"
+    },
+    {
+      "start": 415.82,
+      "end": 415.98,
+      "text": "don't"
+    },
+    {
+      "start": 415.98,
+      "end": 416.16,
+      "text": "need"
+    },
+    {
+      "start": 416.16,
+      "end": 416.3,
+      "text": "to"
+    },
+    {
+      "start": 416.3,
+      "end": 416.48,
+      "text": "tell"
+    },
+    {
+      "start": 416.48,
+      "end": 416.68,
+      "text": "you"
+    },
+    {
+      "start": 416.68,
+      "end": 416.9,
+      "text": "about"
+    },
+    {
+      "start": 416.9,
+      "end": 417.04,
+      "text": "the"
+    },
+    {
+      "start": 417.04,
+      "end": 417.38,
+      "text": "challenges"
+    },
+    {
+      "start": 417.38,
+      "end": 417.62,
+      "text": "all"
+    },
+    {
+      "start": 417.62,
+      "end": 417.86,
+      "text": "around"
+    },
+    {
+      "start": 417.86,
+      "end": 418.48,
+      "text": "us,"
+    },
+    {
+      "start": 419.5,
+      "end": 419.86,
+      "text": "only"
+    },
+    {
+      "start": 419.86,
+      "end": 420.08,
+      "text": "that"
+    },
+    {
+      "start": 420.08,
+      "end": 420.34,
+      "text": "people"
+    },
+    {
+      "start": 420.34,
+      "end": 420.6,
+      "text": "around"
+    },
+    {
+      "start": 420.6,
+      "end": 420.74,
+      "text": "the"
+    },
+    {
+      "start": 420.74,
+      "end": 421.1,
+      "text": "world,"
+    },
+    {
+      "start": 421.42,
+      "end": 421.62,
+      "text": "most"
+    },
+    {
+      "start": 421.62,
+      "end": 421.8,
+      "text": "of"
+    },
+    {
+      "start": 421.8,
+      "end": 421.92,
+      "text": "whom"
+    },
+    {
+      "start": 421.92,
+      "end": 422.12,
+      "text": "you'll"
+    },
+    {
+      "start": 422.12,
+      "end": 422.3,
+      "text": "never"
+    },
+    {
+      "start": 422.3,
+      "end": 422.62,
+      "text": "know,"
+    },
+    {
+      "start": 422.86,
+      "end": 423.06,
+      "text": "are"
+    },
+    {
+      "start": 423.06,
+      "end": 423.34,
+      "text": "relying"
+    },
+    {
+      "start": 423.34,
+      "end": 423.56,
+      "text": "on"
+    },
+    {
+      "start": 423.56,
+      "end": 423.98,
+      "text": "you."
+    },
+    {
+      "start": 424.24,
+      "end": 424.48,
+      "text": "But"
+    },
+    {
+      "start": 424.48,
+      "end": 424.56,
+      "text": "I"
+    },
+    {
+      "start": 424.56,
+      "end": 424.68,
+      "text": "could"
+    },
+    {
+      "start": 424.68,
+      "end": 424.84,
+      "text": "think"
+    },
+    {
+      "start": 424.84,
+      "end": 424.98,
+      "text": "of"
+    },
+    {
+      "start": 424.98,
+      "end": 425.18,
+      "text": "no"
+    },
+    {
+      "start": 425.18,
+      "end": 425.4,
+      "text": "other"
+    },
+    {
+      "start": 425.4,
+      "end": 425.6,
+      "text": "group"
+    },
+    {
+      "start": 425.6,
+      "end": 425.84,
+      "text": "more"
+    },
+    {
+      "start": 425.84,
+      "end": 426.16,
+      "text": "worthy"
+    },
+    {
+      "start": 426.16,
+      "end": 426.38,
+      "text": "of"
+    },
+    {
+      "start": 426.38,
+      "end": 426.5,
+      "text": "that"
+    },
+    {
+      "start": 426.5,
+      "end": 427.08,
+      "text": "responsibility."
+    },
+    {
+      "start": 427.7,
+      "end": 428.02,
+      "text": "Thank"
+    },
+    {
+      "start": 428.02,
+      "end": 428.18,
+      "text": "you"
+    },
+    {
+      "start": 428.18,
+      "end": 428.34,
+      "text": "for"
+    },
+    {
+      "start": 428.34,
+      "end": 428.48,
+      "text": "your"
+    },
+    {
+      "start": 428.48,
+      "end": 428.64,
+      "text": "love"
+    },
+    {
+      "start": 428.64,
+      "end": 428.78,
+      "text": "and"
+    },
+    {
+      "start": 428.78,
+      "end": 429.18,
+      "text": "encouragement,"
+    },
+    {
+      "start": 429.72,
+      "end": 429.82,
+      "text": "and"
+    },
+    {
+      "start": 429.82,
+      "end": 429.94,
+      "text": "Go"
+    },
+    {
+      "start": 429.94,
+      "end": 430.12,
+      "text": "Blue."
+    }
+  ],
+  "sentences": [
+    {
+      "number": 1,
+      "first_word": 0,
+      "last_word": 4,
+      "start": 8.94,
+      "end": 10.5,
+      "text": "Thank you very much, Joe."
+    },
+    {
+      "number": 2,
+      "first_word": 5,
+      "last_word": 19,
+      "start": 13.1,
+      "end": 19.58,
+      "text": "The MPP and MPA class of 2017 elected Bilal Baidun to speak on their behalf."
+    },
+    {
+      "number": 3,
+      "first_word": 20,
+      "last_word": 34,
+      "start": 20.36,
+      "end": 24.3,
+      "text": "Bilal earned a bachelor's degree in history from the University of Michigan with high honors."
+    },
+    {
+      "number": 4,
+      "first_word": 35,
+      "last_word": 77,
+      "start": 25.12,
+      "end": 40.88,
+      "text": "The son of Lebanese immigrants and a first generation college student himself, Bilal has done volunteer work for years to broaden access for others, giving presentations on financial aid and the college admissions process to young people in his hometown of Dearborn, Michigan."
+    },
+    {
+      "number": 5,
+      "first_word": 78,
+      "last_word": 110,
+      "start": 41.5,
+      "end": 54.2,
+      "text": "Here at the Ford School, Bilal was the first recipient of the Gerald R. Ford Presidential Fellowship, a prestigious award established to honor our namesake president and his lifetime of leadership and service."
+    },
+    {
+      "number": 6,
+      "first_word": 111,
+      "last_word": 123,
+      "start": 54.9,
+      "end": 58.96,
+      "text": "Bilal has been a non -profit board fellow and a case competition champion."
+    },
+    {
+      "number": 7,
+      "first_word": 124,
+      "last_word": 148,
+      "start": 59.54,
+      "end": 69.58,
+      "text": "He completed his internship last summer with the Clinton Foundation, producing country reports, economic analyses, and briefing memos in support of the Foundation's global initiatives."
+    },
+    {
+      "number": 8,
+      "first_word": 149,
+      "last_word": 159,
+      "start": 70.22,
+      "end": 72.42,
+      "text": "Bilal, it is a pleasure to welcome you to the podium."
+    },
+    {
+      "number": 9,
+      "first_word": 160,
+      "last_word": 174,
+      "start": 84.66,
+      "end": 88.1,
+      "text": "They picked me to go last because they know how concise my memos are, so."
+    },
+    {
+      "number": 10,
+      "first_word": 175,
+      "last_word": 181,
+      "start": 90.72,
+      "end": 92.86,
+      "text": "I wanna start by congratulating my parents."
+    },
+    {
+      "number": 11,
+      "first_word": 182,
+      "last_word": 196,
+      "start": 93.86,
+      "end": 96.9,
+      "text": "This will be their second degree from the University of Michigan as well as mine."
+    },
+    {
+      "number": 12,
+      "first_word": 197,
+      "last_word": 205,
+      "start": 98.06,
+      "end": 101.28,
+      "text": "And a special heartfelt thank you to Dean Collins."
+    },
+    {
+      "number": 13,
+      "first_word": 206,
+      "last_word": 221,
+      "start": 102.1,
+      "end": 106.4,
+      "text": "It's been a privilege to be a part of the Ford School family under your direction."
+    },
+    {
+      "number": 14,
+      "first_word": 222,
+      "last_word": 232,
+      "start": 106.4,
+      "end": 109.6,
+      "text": "And, of course, a warm spring welcome to all of you."
+    },
+    {
+      "number": 15,
+      "first_word": 233,
+      "last_word": 253,
+      "start": 112.74,
+      "end": 119.48,
+      "text": "To the families and especially to the parents, thank you for creating my dear friends and my soon -to -be colleagues."
+    },
+    {
+      "number": 16,
+      "first_word": 254,
+      "last_word": 270,
+      "start": 123.95,
+      "end": 127.63,
+      "text": "And I'm deeply sorry we didn't go to law school, but that's just the way it is."
+    },
+    {
+      "number": 17,
+      "first_word": 271,
+      "last_word": 287,
+      "start": 130.39,
+      "end": 135.03,
+      "text": "And finally, to the hiring managers across the country who I hope are joining us via livestream."
+    },
+    {
+      "number": 18,
+      "first_word": 288,
+      "last_word": 288,
+      "start": 135.03,
+      "end": 135.41,
+      "text": "team."
+    },
+    {
+      "number": 19,
+      "first_word": 289,
+      "last_word": 300,
+      "start": 141.74,
+      "end": 144.78,
+      "text": "My name is Bilal Beydoun and I could start on June 1st."
+    },
+    {
+      "number": 20,
+      "first_word": 301,
+      "last_word": 323,
+      "start": 150.72,
+      "end": 158.32,
+      "text": "But most importantly the reason why we're here, the Ford School of Public Policy, class of 2017, otherwise known as my fellow graduates."
+    },
+    {
+      "number": 21,
+      "first_word": 324,
+      "last_word": 334,
+      "start": 159.62,
+      "end": 161.36,
+      "text": "It's great to see you for the first time this semester."
+    },
+    {
+      "number": 22,
+      "first_word": 335,
+      "last_word": 341,
+      "start": 163.56,
+      "end": 165.6,
+      "text": "And if I'm being honest, you've aged."
+    },
+    {
+      "number": 23,
+      "first_word": 342,
+      "last_word": 358,
+      "start": 167.7,
+      "end": 171.44,
+      "text": "And that's saying a lot because I saw you the week after the election, in any case."
+    },
+    {
+      "number": 24,
+      "first_word": 359,
+      "last_word": 376,
+      "start": 175.68,
+      "end": 182.16,
+      "text": "Now the remaining weeks of last November were trying times for me and perhaps for you as well."
+    },
+    {
+      "number": 25,
+      "first_word": 377,
+      "last_word": 417,
+      "start": 182.7,
+      "end": 193.52,
+      "text": "But on January the 8th when we came back from our holiday break, I sat in class and before the lecture even started, the professor had projected a quote onto the screen that really struck me and here's what it said."
+    },
+    {
+      "number": 26,
+      "first_word": 418,
+      "last_word": 449,
+      "start": 194.54,
+      "end": 205.2,
+      "text": "It said, if your entire understanding of the United States would be different if 90 ,000 people voted differently, then you have the opportunity to reconsider your understanding of the United States."
+    },
+    {
+      "number": 27,
+      "first_word": 450,
+      "last_word": 463,
+      "start": 207.08,
+      "end": 211.86,
+      "text": "Prior to reading that, I never really thought the word reconsider was especially empowering."
+    },
+    {
+      "number": 28,
+      "first_word": 464,
+      "last_word": 475,
+      "start": 212.42,
+      "end": 215.32,
+      "text": "I mostly used it to email professors who didn't accept late assignments."
+    },
+    {
+      "number": 29,
+      "first_word": 476,
+      "last_word": 498,
+      "start": 219.17,
+      "end": 230.95,
+      "text": "But there's something truly profound and bold, and yes, empowering, about subjecting your views to further scrutiny after adopting them as your own."
+    },
+    {
+      "number": 30,
+      "first_word": 499,
+      "last_word": 504,
+      "start": 232.11,
+      "end": 234.67,
+      "text": "The opportunity to reconsider your understanding."
+    },
+    {
+      "number": 31,
+      "first_word": 505,
+      "last_word": 519,
+      "start": 235.21,
+      "end": 239.71,
+      "text": "For me, this idea captures the essence of being a policy student, especially in 2017."
+    },
+    {
+      "number": 32,
+      "first_word": 520,
+      "last_word": 535,
+      "start": 240.49,
+      "end": 244.21,
+      "text": "This is what we're trained to do, and this is the unique power we now hold."
+    },
+    {
+      "number": 33,
+      "first_word": 536,
+      "last_word": 555,
+      "start": 245.21,
+      "end": 252.53,
+      "text": "The ability to cut through popular narratives, distill them using rigorous analysis, and ultimately reshape them for the public's benefit."
+    },
+    {
+      "number": 34,
+      "first_word": 556,
+      "last_word": 583,
+      "start": 253.29,
+      "end": 262.03,
+      "text": "To take what we do know about the world and use it to discern what we do not know, to constantly, even if begrudgingly, be willing to reconsider."
+    },
+    {
+      "number": 35,
+      "first_word": 584,
+      "last_word": 622,
+      "start": 263.23,
+      "end": 274.81,
+      "text": "This doesn't just apply to the United States in its elections, but to any one of the over 20 countries represented in the Ford student body from China to Georgia to Chile and to the global community more broadly."
+    },
+    {
+      "number": 36,
+      "first_word": 623,
+      "last_word": 632,
+      "start": 275.73,
+      "end": 279.51,
+      "text": "Today, there's no shortage of narratives to consider and reconsider."
+    },
+    {
+      "number": 37,
+      "first_word": 633,
+      "last_word": 639,
+      "start": 281.53,
+      "end": 283.29,
+      "text": "How do we address global climate change?"
+    },
+    {
+      "number": 38,
+      "first_word": 640,
+      "last_word": 647,
+      "start": 283.81,
+      "end": 286.43,
+      "text": "What's the best way to resettle refugee populations?"
+    },
+    {
+      "number": 39,
+      "first_word": 648,
+      "last_word": 657,
+      "start": 286.43,
+      "end": 290.05,
+      "text": "What is driving the political polarization that everybody's talking about?"
+    },
+    {
+      "number": 40,
+      "first_word": 658,
+      "last_word": 663,
+      "start": 290.81,
+      "end": 292.99,
+      "text": "Is Ohio State University actually accredited?"
+    },
+    {
+      "number": 41,
+      "first_word": 664,
+      "last_word": 666,
+      "start": 301.38,
+      "end": 301.92,
+      "text": "I don't know."
+    },
+    {
+      "number": 42,
+      "first_word": 667,
+      "last_word": 670,
+      "start": 303.34,
+      "end": 304.3,
+      "text": "Welcome to Ann Arbor."
+    },
+    {
+      "number": 43,
+      "first_word": 671,
+      "last_word": 694,
+      "start": 308.6,
+      "end": 314.4,
+      "text": "I didn't come to a place like the Ford School for someone to give me the answers, because some of them don't yet exist."
+    },
+    {
+      "number": 44,
+      "first_word": 695,
+      "last_word": 721,
+      "start": 315.14,
+      "end": 322.88,
+      "text": "But rather than feel helpless in the flurry of questions, I now feel hopeful that I know where to start, that I know which tool to use."
+    },
+    {
+      "number": 45,
+      "first_word": 722,
+      "last_word": 733,
+      "start": 322.88,
+      "end": 325.72,
+      "text": "And for some of us, that tool is calculus, not for me."
+    },
+    {
+      "number": 46,
+      "first_word": 734,
+      "last_word": 734,
+      "start": 326.14,
+      "end": 326.56,
+      "text": "Sorry."
+    },
+    {
+      "number": 47,
+      "first_word": 735,
+      "last_word": 739,
+      "start": 327.56,
+      "end": 328.84,
+      "text": "But there are other tools."
+    },
+    {
+      "number": 48,
+      "first_word": 740,
+      "last_word": 771,
+      "start": 330.56,
+      "end": 338.84,
+      "text": "For those of you who aren't familiar with the world of policy schools, the Ford School is truly cutting edge and experimental when it comes to pushing its students to challenge orthodoxy."
+    },
+    {
+      "number": 49,
+      "first_word": 772,
+      "last_word": 794,
+      "start": 339.66,
+      "end": 345.24,
+      "text": "So, for example, some of you might not know that the Ford School offers a full 14 -week long course on fly fishing."
+    },
+    {
+      "number": 50,
+      "first_word": 795,
+      "last_word": 804,
+      "start": 346.38,
+      "end": 348.96,
+      "text": "It's called the Politics of Public Policy with Rick Hall."
+    },
+    {
+      "number": 51,
+      "first_word": 805,
+      "last_word": 808,
+      "start": 352.18,
+      "end": 353.1,
+      "text": "I highly recommend it."
+    },
+    {
+      "number": 52,
+      "first_word": 809,
+      "last_word": 832,
+      "start": 355.28,
+      "end": 364.34,
+      "text": "These past two years we were so fortunate to seize the opportunity to retreat from the world and reconsider that which we hold true."
+    },
+    {
+      "number": 53,
+      "first_word": 833,
+      "last_word": 852,
+      "start": 365.18,
+      "end": 371.48,
+      "text": "But not everything requires a critical second or third look and not all that is reconsidered will produce different conclusions."
+    },
+    {
+      "number": 54,
+      "first_word": 853,
+      "last_word": 879,
+      "start": 372.58,
+      "end": 381.38,
+      "text": "I walked onto this campus believing that immigrants like my parents enrich and elevate this country and I'll never stop believing that regardless of what anyone says."
+    },
+    {
+      "number": 55,
+      "first_word": 880,
+      "last_word": 903,
+      "start": 397.58,
+      "end": 403.2,
+      "text": "But I I must say a lot of what I reconsidered in graduate school resulted from the friendships I forged with these incredible people."
+    },
+    {
+      "number": 56,
+      "first_word": 904,
+      "last_word": 917,
+      "start": 403.64,
+      "end": 408.14,
+      "text": "Class of 2017, you represent the best of us and the best in us."
+    },
+    {
+      "number": 57,
+      "first_word": 918,
+      "last_word": 932,
+      "start": 409.16,
+      "end": 413.08,
+      "text": "You pushed me and challenged me even when I wasn't there, which was fairly often."
+    },
+    {
+      "number": 58,
+      "first_word": 933,
+      "last_word": 960,
+      "start": 415.62,
+      "end": 423.98,
+      "text": "I don't need to tell you about the challenges all around us, only that people around the world, most of whom you'll never know, are relying on you."
+    },
+    {
+      "number": 59,
+      "first_word": 961,
+      "last_word": 973,
+      "start": 424.24,
+      "end": 427.08,
+      "text": "But I could think of no other group more worthy of that responsibility."
+    },
+    {
+      "number": 60,
+      "first_word": 974,
+      "last_word": 983,
+      "start": 427.7,
+      "end": 430.12,
+      "text": "Thank you for your love and encouragement, and Go Blue."
+    }
+  ]
+}
