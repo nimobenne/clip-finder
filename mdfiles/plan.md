@@ -14,7 +14,7 @@ Status lives in the GitHub issues. Do them in this order.
 2. Transcript and moment picking.
 3. Vertical cut and captions.
 4. Score picks against the hand-marked moments and two simple baselines.
-5. README, demo video and publish.
+5. README and publish.
 
 ## Choices
 

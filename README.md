@@ -1,8 +1,7 @@
 # clip-finder
 
 Turn a talking video into captioned vertical clips. Files stay on disk. There are
-no accounts, uploads or posting features. The repository stays private until the
-owner approves publishing.
+no accounts, uploads or posting features.
 
 ```mermaid
 flowchart LR
