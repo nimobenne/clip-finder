@@ -89,7 +89,7 @@ WrapStyle: 0
 ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,64,&H00FFFFFF,&H0000FFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,2,100,100,310,1
+Style: Default,Arial,64,&H00FFFFFF,&H0000FFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,2,100,100,520,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """  # noqa: E501 - ASS format and style records must occupy one line.
@@ -168,10 +168,13 @@ def render(
                 f"[tall][whole]overlay=enable='{shown}'"
             )
         filters += f",ass={name}.ass"
+        # Seeking in some WebM files drops seconds of sound, so read the audio from the beginning.
+        source = str(video.resolve())
         run_ffmpeg([
-            "-ss", str(start), "-i", str(video.resolve()), "-t", str(end - start),
-            "-map", "0:v:0", "-map", "0:a:0", "-vf", filters,
-            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000",
+            "-ss", str(start), "-i", source, "-i", source, "-t", str(end - start),
+            "-map", "0:v:0", "-map", "1:a:0", "-vf", filters,
+            "-af", f"atrim=start={start},asetpts=PTS-{start}/TB,loudnorm=I=-16:TP=-1.5:LRA=11",
+            "-ar", "48000",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", f"{name}.mp4",
         ], cwd=folder)
