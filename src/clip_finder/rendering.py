@@ -9,7 +9,13 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
-from clip_finder.framing import crop_commands, face_centres, follow, shot_starts
+from clip_finder.framing import (
+    crop_commands,
+    face_centres,
+    faceless_shots,
+    follow,
+    shot_starts,
+)
 from clip_finder.sources import file_hash, write_json
 from clip_finder.transcript import Clip, Word
 
@@ -30,6 +36,11 @@ def probe(video: Path) -> dict[str, Any]:
     if result.returncode:
         raise ValueError(f"ffprobe failed: {result.stderr[-1000:]}")
     return json.loads(result.stdout)  # type: ignore[no-any-return]
+
+
+def picture_size(video: Path) -> tuple[int, int]:
+    picture = next(s for s in probe(video)["streams"] if s["codec_type"] == "video")
+    return int(picture["width"]), int(picture["height"])
 
 
 def padded_bounds(clip: Clip, words: list[Word], duration: float) -> tuple[float, float]:
@@ -116,8 +127,7 @@ def render(
         raise ValueError("Clips must span 20-75 seconds")
     info = probe(video)
     duration = float(info["format"]["duration"])
-    picture = next(s for s in info["streams"] if s["codec_type"] == "video")
-    width, height = int(picture["width"]), int(picture["height"])
+    width, height = picture_size(video)
     crop_width = min(width, height * 9 // 16) // 2 * 2
     crop_height = min(height, width * 16 // 9) // 2 * 2
     words = [Word(**word) for word in transcript["words"]]
@@ -133,9 +143,11 @@ def render(
         name = f"clip-{index:02}"
         (folder / f"{name}.ass").write_text(ass_captions(words, start, end), encoding="utf-8")
         moves = ""
+        slides: list[tuple[float, float]] = []
         if x_offset is None:
             shots = shot_starts(video, start, end - start)
             faces = face_centres(video, start, end - start, (width, height))
+            slides = faceless_shots(faces, shots, end - start)
             left, commands = crop_commands(
                 follow(faces, shots, crop_width / width), shots, width, crop_width,
             )
@@ -146,8 +158,16 @@ def render(
             left = max(0, min(width - crop_width, (width - crop_width) // 2 + x_offset))
         filters = (
             f"{moves}crop=w={crop_width}:h={crop_height}:x={left}:y=(ih-oh)/2,"
-            f"scale=1080:1920,setsar=1,ass={name}.ass"
+            "scale=1080:1920,setsar=1"
         )
+        if slides:
+            shown = "+".join(f"gte(t,{a:.3f}-0.005)*lt(t,{b:.3f}-0.005)" for a, b in slides)
+            filters = (
+                f"split[a][b];[a]{filters}[tall];"
+                "[b]scale=1080:-2,pad=1080:1920:0:(oh-ih)/2,setsar=1[whole];"
+                f"[tall][whole]overlay=enable='{shown}'"
+            )
+        filters += f",ass={name}.ass"
         run_ffmpeg([
             "-ss", str(start), "-i", str(video.resolve()), "-t", str(end - start),
             "-map", "0:v:0", "-map", "0:a:0", "-vf", filters,

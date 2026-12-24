@@ -3,8 +3,9 @@ from pathlib import Path
 
 from openai import OpenAIError
 
+from clip_finder.framing import visual_problem
 from clip_finder.picking import pick, validate_saved_picks
-from clip_finder.rendering import render
+from clip_finder.rendering import picture_size, render
 from clip_finder.sources import fetch, read_json
 from clip_finder.transcript import Clip, sentences_from, transcribe
 
@@ -57,6 +58,8 @@ def main() -> None:
             if args.command in ("pick", "make"):
                 result = pick(
                     sentences, transcript["media_sha1"], cap=args.dollar_cap,
+                    look=lambda c, path=path: visual_problem(  # type: ignore[misc]
+                        path, c.start, c.end - c.start, picture_size(path)),
                 )
                 print(f"Saved {len(result['clips'])} picks; run {result['run_id']}")
             if args.command in ("render", "make"):

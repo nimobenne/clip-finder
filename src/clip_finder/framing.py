@@ -52,6 +52,29 @@ def face_centres(
     return samples
 
 
+def visual_problem(
+    video: Path, start: float, duration: float, size: tuple[int, int],
+) -> str | None:
+    """Why this stretch would look weak, or None. The picker itself only reads words."""
+    samples = face_centres(video, start, duration, size)
+    if sum(bool(faces) for faces in samples[:SAMPLE_FPS]) < SAMPLE_FPS / 2:
+        return "no face in the first second"
+    share = sum(bool(faces) for faces in samples) / len(samples)
+    return None if share >= 0.6 else f"a face is visible only {share:.0%} of the time"
+
+
+def faceless_shots(
+    samples: list[list[tuple[float, float]]], shots: list[float], duration: float,
+) -> list[tuple[float, float]]:
+    """Shots with almost no face, such as slides: shown whole instead of cropped."""
+    spans = []
+    for start, end in zip(shots, [*shots[1:], duration], strict=True):
+        rows = [faces for i, faces in enumerate(samples) if start <= i / SAMPLE_FPS < end]
+        if rows and sum(bool(faces) for faces in rows) < 0.2 * len(rows):
+            spans.append((start, end))
+    return spans
+
+
 def follow(
     samples: list[list[tuple[float, float]]], shots: list[float], crop: float,
 ) -> list[tuple[float, float]]:

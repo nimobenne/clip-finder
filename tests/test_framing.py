@@ -1,6 +1,6 @@
 import pytest
 
-from clip_finder.framing import crop_commands, follow
+from clip_finder.framing import crop_commands, faceless_shots, follow
 
 
 def test_each_shot_starts_on_its_own_largest_face_and_slides_use_the_centre():
@@ -12,6 +12,11 @@ def test_each_shot_starts_on_its_own_largest_face_and_slides_use_the_centre():
     assert first == [0.8] * len(first)
     assert second == [0.3] * len(second)
     assert path[-1] == (4.0, 0.5)
+
+
+def test_only_faceless_shots_are_shown_whole():
+    samples = [[(0.5, 0.1)]] * 8 + [[]] * 8
+    assert faceless_shots(samples, [0.0, 2.0], 4.0) == [(2.0, 4.0)]
 
 
 def test_small_moves_hold_still_and_large_moves_glide():
