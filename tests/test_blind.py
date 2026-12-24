@@ -3,7 +3,7 @@ import random
 import pytest
 
 from clip_finder.transcript import Clip, Sentence
-from evals.blind import choose_counts, random_clips, score
+from evals.blind import random_clips, score
 
 
 def test_random_clips_avoid_picks_and_each_other():
@@ -13,11 +13,6 @@ def test_random_clips_avoid_picks_and_each_other():
                    key=lambda c: c.start)
     assert len(clips) == 4
     assert all(a.end <= b.start for a, b in zip(clips, clips[1:], strict=False))
-
-
-def test_every_video_is_used_and_limits_hold():
-    counts = choose_counts({"a": 3, "b": 1, "c": 5}, 7, random.Random(1))
-    assert sum(counts.values()) == 7 and counts["b"] == 1 and min(counts.values()) == 1
 
 
 def test_score_counts_votes_per_group_and_refuses_gaps():

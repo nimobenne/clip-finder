@@ -21,6 +21,16 @@ SOURCES = [
     ("children-divorce", "The impact of divorce on children Tamara D. Afifi at TEDxUCSB.webm"),
     ("music-education", "TEDxSydney - Richard Gill - The Value of Music Education.webm"),
     ("theatre", "What is theatre capable of Simon Stone at TEDxSydney.webm"),
+    ("baydoun", ".@fordschool - 2017 Commencement - Bilal Baydoun.webm"),
+    ("maher", "Bill Maher @ Berkeley 2014 Winter Commencement.webm"),
+    ("marsalis", "Wynton Marsalis' 2013 UVM Commencement Speech.webm"),
+    ("daniels", "President Mitch Daniels\u2019 Spring 2021 Commencement Speech.webm"),
+    ("kannan", "UC Berkeley Medalist Radhika Kannan Speaks at Commencement.webm"),
+    ("carter", "President Jimmy Carter Interview September 2019.webm"),
+    ("riley", "Boots Riley- Resistance and Organizing - Part 1 of 2.webm"),
+    ("space-crew", "One-Year Crew Talks About Start of -YearInSpace.webm"),
+    ("residente", "A Conversation with Residente - Bernie Sanders.webm"),
+    ("butty", "VOA'S E2A 60th Anniversary- Reflections from Daybreak Africa Host James Butty.webm"),
 ]
 
 
@@ -53,7 +63,8 @@ def main() -> None:
         attribution = clean(metadata.get("Attribution", {}).get("value", author))
         parts = urlsplit(info["url"])
         record = {
-            "id": video_id, "split": "dev" if index < 3 else "test", "title": title,
+            "id": video_id, "title": title,
+            "split": "dev" if index < 3 else "test" if index < 10 else "test2",
             "page_url": info["descriptionurl"], "author": author, "licence": licence,
             "licence_url": (metadata.get("LicenseUrl", {}).get("value")
                             or info["descriptionurl"] + "#Licensing"),

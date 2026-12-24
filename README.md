@@ -122,7 +122,7 @@ What the notes showed:
 - Weak openings and late endings came up in both groups.
 
 Finding picks for all seven videos cost under $0.01. The answer key, votes and notes are
-in `data/blind/`. `uv run python -m evals.blind score` prints the main column.
+in `data/blind/test/`. `uv run python -m evals.blind score --split test` prints the main column.
 
 ## Video credits
 
