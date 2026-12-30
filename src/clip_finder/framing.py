@@ -9,6 +9,7 @@ SAMPLE_FPS = 4
 SAMPLE_WIDTH = 960
 DEAD_ZONE = 0.15  # Share of the crop width the face may drift before the crop follows.
 SPEED = 0.6  # Largest crop movement per second, in crop widths.
+CROWD = 5  # Faces that make an audience; the development videos show 3 at most otherwise.
 
 
 def shot_starts(video: Path, start: float, duration: float) -> list[float]:
@@ -56,11 +57,13 @@ def visual_problem(
     video: Path, start: float, duration: float, size: tuple[int, int],
 ) -> str | None:
     """Why this stretch would look weak, or None. The picker itself only reads words."""
-    samples = face_centres(video, start, duration, size)
-    if sum(bool(faces) for faces in samples[:SAMPLE_FPS]) < SAMPLE_FPS / 2:
-        return "no face in the first second"
-    share = sum(bool(faces) for faces in samples) / len(samples)
-    return None if share >= 0.6 else f"a face is visible only {share:.0%} of the time"
+    # shortcut: a speaker with 4 or more people in view counts as a crowd; compare face sizes
+    # if stages full of guests get dropped.
+    speaker = [0 < len(faces) < CROWD for faces in face_centres(video, start, duration, size)]
+    if sum(speaker[:SAMPLE_FPS]) < SAMPLE_FPS / 2:
+        return "no face, or only a crowd, in the first second"
+    share = sum(speaker) / len(speaker)
+    return None if share >= 0.6 else f"a face, not a crowd, is visible only {share:.0%} of the time"
 
 
 def faceless_shots(

@@ -41,6 +41,7 @@ def build(split: str, seed: int) -> None:
     rng = random.Random(seed)
     videos = [v for v in read_json(Path("data/videos.json")) if v["split"] == split]
     rows: list[dict[str, Any]] = []
+    picking: list[dict[str, Any]] = []
     for video in videos:
         name = video["id"]
         if not Path(f"data/picks/{video['sha1']}.json").is_file():
@@ -50,6 +51,8 @@ def build(split: str, seed: int) -> None:
         sentences = sentences_from(transcript)
         stored = read_json(Path(f"data/picks/{video['sha1']}.json"))
         picks = validate_saved_picks(stored, sentences, video["sha1"])
+        run = read_json(Path(f"data/runs/{stored['run_id']}.json"))
+        picking.append({"video": name, **{k: run[k] for k in ("model", "effort", "cost_usd")}})
         chosen = [("model", picks[0]), ("random", random_clips(sentences, picks, 1, rng)[0])]
         rng.shuffle(chosen)
         folder = render(Path("media") / (name + video["extension"]), transcript,
@@ -59,7 +62,8 @@ def build(split: str, seed: int) -> None:
                   "file": (folder / f"clip-{i:02}.mp4").as_posix()}
                  for i, (group, c) in enumerate(chosen, 1)]
     rng.shuffle(rows)
-    write_json(key, {"seed": seed, "clips": [{"number": i, **r} for i, r in enumerate(rows, 1)]})
+    write_json(key, {"seed": seed, "picking": picking,
+                     "clips": [{"number": i, **r} for i, r in enumerate(rows, 1)]})
     print(f"Rendered {len(rows)} clips; the key is in {key}")
 
 

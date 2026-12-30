@@ -28,25 +28,25 @@ def catalog(tmp_path, sha1):
     return path
 
 
-def test_fetch_checks_hash_and_records_download(tmp_path, monkeypatch):
+def test_fetch_checks_hash_and_leaves_the_catalogue_alone(tmp_path, monkeypatch):
     payload = b"video"
     path = catalog(tmp_path, hashlib.sha1(payload).hexdigest())
     monkeypatch.setattr("clip_finder.sources.open_url", lambda url: io.BytesIO(payload))
+    before = path.read_bytes()
     result = fetch(path, "sample", tmp_path / "media", delay=0)
     assert result == [tmp_path / "media" / "sample.webm"]
-    record = json.loads(path.read_text())[0]["download"]
-    assert record["status"] == "verified"
-    assert record["sha1"] == hashlib.sha1(payload).hexdigest()
-    assert record["completed_at"].endswith("+00:00")
+    assert result[0].read_bytes() == payload
+    assert path.read_bytes() == before
 
 
 def test_fetch_bad_hash_never_promotes_partial(tmp_path, monkeypatch):
     path = catalog(tmp_path, "0" * 40)
     monkeypatch.setattr("clip_finder.sources.open_url", lambda url: io.BytesIO(b"video"))
+    before = path.read_bytes()
     with pytest.raises(ValueError, match="SHA-1"):
         fetch(path, "sample", tmp_path / "media", delay=0)
     assert not (tmp_path / "media" / "sample.webm").exists()
-    assert json.loads(path.read_text())[0]["download"]["status"] == "failed"
+    assert path.read_bytes() == before
 
 
 def test_fetch_refuses_unknown_id(tmp_path):

@@ -82,34 +82,16 @@ def fetch(catalog: Path, video_id: str, media: Path, delay: float = 10) -> list[
             raise ValueError("Media would exceed the 4 GB limit")
         if index:
             time.sleep(delay)
-        video["download"] = {
-            "status": "started", "started_at": datetime.now(UTC).isoformat(),
-            "path": str(target), "url": video["download_url"],
-        }
-        write_json(catalog, videos)
-        try:
-            with open_url(video["download_url"]) as response, partial.open("xb") as output:
-                downloaded = 0
-                while chunk := response.read(1024 * 1024):
-                    downloaded += len(chunk)
-                    if downloaded > video["size"] or used + downloaded > MAX_MEDIA_BYTES:
-                        raise ValueError("Download exceeds its recorded size or the 4 GB limit")
-                    output.write(chunk)
-            actual = file_hash(partial)
-            if actual != video["sha1"] or downloaded != video["size"]:
-                raise ValueError(f"SHA-1 or size mismatch: {video['id']}")
-            partial.replace(target)
-            video["download"].update(
-                status="verified", completed_at=datetime.now(UTC).isoformat(),
-                sha1=actual, bytes=downloaded,
-            )
-        except Exception as error:
-            video["download"].update(
-                status="failed", completed_at=datetime.now(UTC).isoformat(), error=str(error),
-            )
-            raise
-        finally:
-            write_json(catalog, videos)
+        with open_url(video["download_url"]) as response, partial.open("xb") as output:
+            downloaded = 0
+            while chunk := response.read(1024 * 1024):
+                downloaded += len(chunk)
+                if downloaded > video["size"] or used + downloaded > MAX_MEDIA_BYTES:
+                    raise ValueError("Download exceeds its recorded size or the 4 GB limit")
+                output.write(chunk)
+        if file_hash(partial) != video["sha1"] or downloaded != video["size"]:
+            raise ValueError(f"SHA-1 or size mismatch: {video['id']}")
+        partial.replace(target)
         paths.append(target)
         print(f"Verified {target} ({video['size']:,} bytes)", flush=True)
     return paths

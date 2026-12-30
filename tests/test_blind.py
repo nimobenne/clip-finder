@@ -1,9 +1,39 @@
+import json
 import random
+from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
-from clip_finder.transcript import Clip, Sentence
-from evals.blind import random_clips, score
+from clip_finder.picking import pick
+from clip_finder.sources import read_json, write_json
+from clip_finder.transcript import Clip, Sentence, sentences_from
+from evals.blind import build, random_clips, score
+
+
+def test_build_saves_the_settings_and_cost_of_each_pick(tmp_path, monkeypatch):
+    digest = "a" * 40
+    transcript = {"words": [{"start": i * 10, "end": i * 10 + 10, "text": f"Sentence{i + 1}."}
+                            for i in range(15)]}
+    reply = {"clips": [{"start_sentence": 1, "end_sentence": 3, "title": "Fake", "reason": "Fake",
+                        "hook": "Sentence1", "turn": "Sentence2", "payoff": "Sentence3",
+                        "score": 5}]}
+    usage = SimpleNamespace(input_tokens=1000, output_tokens=2000,
+                            input_tokens_details=SimpleNamespace(cached_tokens=0))
+    client = SimpleNamespace(responses=SimpleNamespace(create=lambda **kwargs: SimpleNamespace(
+        status="completed", output_text=json.dumps(reply), usage=usage)))
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("CLIP_FINDER_EFFORT", "high")
+    monkeypatch.setattr("evals.blind.render", lambda *args, **kwargs: Path("out/fake"))
+    write_json(Path("data/videos.json"), [
+        {"id": "fake", "split": "new", "sha1": digest, "extension": ".webm"}])
+    write_json(Path(f"data/transcripts/{digest}.small.en.json"), transcript)
+    pick(sentences_from(transcript), digest, client=client)
+    build("new", 1)
+    key = read_json(Path("data/blind/new/key.json"))
+    assert key["picking"] == [{"video": "fake", "model": "gpt-6-luna", "effort": "high",
+                               "cost_usd": pytest.approx(0.0011)}]
+    assert len(key["clips"]) == 2
 
 
 def test_random_clips_avoid_picks_and_each_other():

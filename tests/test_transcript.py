@@ -1,7 +1,7 @@
 
 import pytest
 
-from clip_finder.transcript import Sentence, Word, split_sentences, transcribe
+from clip_finder.transcript import Sentence, Word, check_english, split_sentences, transcribe
 
 
 def test_sentence_numbers_keep_word_boundaries_and_abbreviations():
@@ -36,6 +36,72 @@ def test_transcript_cache_keys_include_hash_and_model(tmp_path, monkeypatch):
     video.write_bytes(b"b")
     assert transcribe(video, "tiny.en", tmp_path / "transcripts") != first
     assert len(calls) == 2
+
+
+@pytest.mark.parametrize(("second_window", "speech", "rejected"), [
+    (("es", 0.9), True, True), (("es", 0.6), True, False),
+    (("nn", 0.9), False, False), (("en", 0.9), True, False),
+])
+def test_clear_second_language_is_rejected_with_its_time(
+    monkeypatch, tmp_path, second_window, speech, rejected,
+):
+    video = tmp_path / "fake.webm"
+    video.write_bytes(b"fake")
+    class FakeWhisperModel:
+        def __init__(self, model, **kwargs):
+            pass
+
+        def detect_language(self, window):
+            return (*(second_window if window[0] else ("en", 0.99)), [])
+
+    monkeypatch.setattr("faster_whisper.WhisperModel", FakeWhisperModel)
+    monkeypatch.setattr("faster_whisper.audio.decode_audio",
+                        lambda path: [0] * 15 * 16000 + [1] * 5 * 16000)
+    monkeypatch.setattr("faster_whisper.vad.get_speech_timestamps",
+                        lambda window: speech or not window[0])
+    if rejected:
+        with pytest.raises(ValueError, match=r"another language \(es\) around 0:15"):
+            check_english(video, tmp_path / "passed")
+    else:
+        check_english(video, tmp_path / "passed")
+
+
+def test_only_a_finished_language_check_is_remembered(monkeypatch, tmp_path):
+    video = tmp_path / "fake.webm"
+    video.write_bytes(b"a")
+    heard = []
+    answers = []
+
+    class FakeWhisperModel:
+        def __init__(self, model, **kwargs):
+            pass
+
+        def detect_language(self, window):
+            heard.append(1)
+            answer = answers.pop(0)
+            if isinstance(answer, BaseException):
+                raise answer
+            return answer, 0.99, []
+
+    monkeypatch.setattr("faster_whisper.WhisperModel", FakeWhisperModel)
+    monkeypatch.setattr("faster_whisper.audio.decode_audio", lambda path: [0] * 30 * 16000)
+    monkeypatch.setattr("faster_whisper.vad.get_speech_timestamps", lambda window: True)
+
+    def windows_heard(*replies):
+        heard.clear()
+        answers[:] = replies
+        try:
+            check_english(video, tmp_path / "passed")
+        except (ValueError, KeyboardInterrupt):
+            pass
+        return len(heard)
+
+    assert windows_heard("en", "es") == 2
+    assert windows_heard("en", KeyboardInterrupt()) == 2
+    assert windows_heard("en", "en") == 2  # Neither bad run was remembered.
+    assert windows_heard() == 0
+    video.write_bytes(b"b")
+    assert windows_heard("en", "en") == 2
 
 
 def test_bad_word_times_rejected():

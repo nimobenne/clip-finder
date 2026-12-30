@@ -31,7 +31,7 @@ uv run clip-finder fetch wozniak
 
 `fetch all` downloads the fixed 20-video set under `media/`. It checks SHA-1 and
 size, waits between downloads, honours server retry instructions, and refuses to
-exceed 4 GB. The catalogue records download times and hashes. If a download leaves
+exceed 4 GB. Downloading never changes the catalogue. If a download leaves
 a `.part` file, inspect it and remove it before retrying. No media is committed.
 
 ## Transcribe
@@ -42,7 +42,10 @@ uv run clip-finder transcribe all
 
 Transcription runs one video at a time on CPU with int8 and `small.en`. The first
 run downloads the public Whisper model. Use `--whisper-model tiny.en` for a faster,
-less accurate pass. Each cache name contains the video hash and Whisper model.
+less accurate pass. Before the first run on a single video, a small multilingual model listens
+for a second language and stops with an error if it is sure it hears one. A pass is
+remembered in `.cache/english/` until the file changes. `transcribe all` skips this check, so
+the fixed set stays as published. Each cache name contains the video hash and Whisper model.
 Small word transcripts with their source credits live in `data/transcripts/`.
 They retain the video's licence and are not covered by the code's MIT licence.
 
@@ -66,12 +69,12 @@ uv run clip-finder render wozniak
 Paths such as `media/wozniak.webm` work anywhere a video ID is accepted. Each pick
 contains a title, reason and start/end sentence numbers. Code maps those numbers
 to word times. It keeps up to 5 clips, each 20-50 seconds, without overlap. Clips that
-show no face in the first second, or too rarely, are dropped. A bad
-reply gets one corrective retry. A second bad reply fails before any new picks
-or clips are written. All generation attempts save tokens, estimated dollars,
-latency and status under `data/runs/`.
+show no face in the first second, or too rarely, are dropped. A picture with five or more
+faces counts as audience, not as a face. A bad reply gets one corrective retry. A second
+bad reply fails before any new picks or clips are written. All generation attempts save
+tokens, estimated dollars, latency and status under `data/runs/`.
 
-`CLIP_FINDER_MODEL` defaults to `gpt-6-luna` and `CLIP_FINDER_EFFORT` to `low`. The
+`CLIP_FINDER_MODEL` defaults to `gpt-6-luna` and `CLIP_FINDER_EFFORT` to `medium`. The
 known rate is $0.10 per million input tokens and $0.50 per million output tokens,
 including reasoning, for prompts up to 272,000 tokens. Before each request the CLI
 reserves the highest possible cost, counting every byte as a token. It refuses
@@ -127,11 +130,13 @@ What broke and what changed:
   seeking in that WebM file skipped audio. Both were rendered again with the same moments.
 - **After test 2:** captions sat too low and covered subtitles already in the picture. They
   are now higher. The voted clips had the old position.
-- **Still open:** one model pick showed only the audience, not the speaker. One liked model
-  pick needed more context. In one video with Spanish speech, the captions skip that part.
+  One model pick showed only the audience; the picker now drops clips like that. In one video
+  with Spanish speech, the captions skip that part; such videos are now refused.
+- **Still open:** one liked model pick needed more context.
 
-Finding picks for the seven videos in test 1 cost under $0.01. Answer keys, votes and notes
-are in `data/blind/`. `uv run python -m evals.blind score --split test2` prints the second
+Finding picks for the seven videos in test 1 cost under $0.01. That was the first picker, when
+the default effort was `low`; the current one thinks longer and can cost more. Answer keys,
+votes and notes are in `data/blind/`. `uv run python -m evals.blind score --split test2` prints the second
 result; use `--split test` for the first.
 
 ## Video credits
@@ -170,9 +175,13 @@ shared adaptation. CC BY-SA sources, if added, keep their share-alike terms.
 
 ## Limits
 
-- English speech only. Speech in another language is skipped or garbled. Whisper can mishear words, repeat phrases and place a
-  sentence boundary badly. Captions and punctuation need human review.
+- English speech only. A video with a clear stretch of another language is refused. The check
+  listens in 15-second windows, so a short phrase can pass and then gets missing or wrong
+  captions. It was tried on five videos, one of them bilingual. Whisper can mishear words,
+  repeat phrases and place a sentence boundary badly. Captions and punctuation need human review.
 - The crop follows a face, which may be someone in the audience instead of the speaker.
+  Audience shots are spotted by counting faces, so a few listeners filmed up close can pass,
+  and a speaker on a stage full of guests can be dropped.
   Inspect the saved frames.
 - Caption groups follow word timestamps. They are not manually corrected or
   word-by-word animated.

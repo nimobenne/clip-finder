@@ -1,6 +1,8 @@
+from pathlib import Path
+
 import pytest
 
-from clip_finder.framing import crop_commands, faceless_shots, follow
+from clip_finder.framing import crop_commands, faceless_shots, follow, visual_problem
 
 
 def test_each_shot_starts_on_its_own_largest_face_and_slides_use_the_centre():
@@ -12,6 +14,19 @@ def test_each_shot_starts_on_its_own_largest_face_and_slides_use_the_centre():
     assert first == [0.8] * len(first)
     assert second == [0.3] * len(second)
     assert path[-1] == (4.0, 0.5)
+
+
+@pytest.mark.parametrize(("seconds", "problem"), [
+    ([30] * 20, "first second"), ([1] * 5 + [12] * 15, "only 25%"),
+    ([1] * 14 + [12] * 6, None), ([3] * 20, None), ([0] * 20, "first second"),
+])
+def test_audience_stretches_are_a_problem_but_short_cutaways_are_not(
+    monkeypatch, seconds, problem,
+):
+    samples = [[(0.5, 0.01)] * count for count in seconds for _ in range(4)]
+    monkeypatch.setattr("clip_finder.framing.face_centres", lambda *args: samples)
+    found = visual_problem(Path("fake.webm"), 0, 20, (1920, 1080))
+    assert found is None if problem is None else problem in found
 
 
 def test_only_faceless_shots_are_shown_whole():

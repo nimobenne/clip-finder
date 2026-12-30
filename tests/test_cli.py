@@ -13,6 +13,7 @@ def test_api_configuration_failure_is_a_clear_cli_error(tmp_path, monkeypatch, c
     transcript = tmp_path / "fake-transcript.json"
     write_json(transcript, {"media_sha1": "a" * 40,
                             "words": [{"start": 0, "end": 30, "text": "Fake test sentence."}]})
+    monkeypatch.setattr("clip_finder.cli.check_english", lambda path: None)
     monkeypatch.setattr("clip_finder.cli.transcribe", lambda *args: transcript)
 
     def fake_missing_key(*args, **kwargs):

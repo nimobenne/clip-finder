@@ -7,7 +7,7 @@ from clip_finder.framing import visual_problem
 from clip_finder.picking import pick, validate_saved_picks
 from clip_finder.rendering import picture_size, render
 from clip_finder.sources import fetch, read_json
-from clip_finder.transcript import Clip, sentences_from, transcribe
+from clip_finder.transcript import Clip, check_english, sentences_from, transcribe
 
 
 def video_path(value: str) -> Path:
@@ -51,6 +51,9 @@ def main() -> None:
                   if args.command == "transcribe" and args.video == "all" else [args.video])
         for value in values:
             path = video_path(value)
+            # "all" is the fixed test set, kept as published. It includes one bilingual video.
+            if args.video != "all":
+                check_english(path)
             transcript_path = transcribe(path, args.whisper_model)
             print(f"Transcript: {transcript_path}", flush=True)
             transcript = read_json(transcript_path)

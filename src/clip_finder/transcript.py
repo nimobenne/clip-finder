@@ -9,6 +9,9 @@ from typing import Any
 
 from clip_finder.sources import file_hash, read_json, write_json
 
+LANGUAGE_WINDOW = 15  # Seconds of sound per language check.
+LANGUAGE_CERTAINTY = 0.8
+
 
 @dataclass(frozen=True)
 class Word:
@@ -60,6 +63,37 @@ def split_sentences(words: list[Word]) -> list[Sentence]:
 def sentences_from(data: dict[str, Any]) -> list[Sentence]:
     words = [Word(**word) for word in data["words"]]
     return split_sentences(words)
+
+
+def check_english(video: Path, passed: Path = Path(".cache/english")) -> None:
+    """Stop on a second language: the English-only model skips or garbles that speech."""
+    # The settings are in the name, so changing them checks every video again.
+    marker = passed / f"{file_hash(video)}-{LANGUAGE_WINDOW}-{LANGUAGE_CERTAINTY}"
+    if marker.exists():
+        return
+    from faster_whisper import WhisperModel
+    from faster_whisper.audio import decode_audio
+    from faster_whisper.vad import get_speech_timestamps
+
+    engine = WhisperModel(
+        "tiny", device="cpu", compute_type="int8", cpu_threads=4, num_workers=1,
+        download_root=".cache/whisper", use_auth_token=False,
+    )
+    audio = decode_audio(str(video))
+    # shortcut: a phrase much shorter than a window can pass; use shorter windows if that matters.
+    for second in range(0, math.ceil(len(audio) / 16000), LANGUAGE_WINDOW):
+        window = audio[second * 16000:(second + LANGUAGE_WINDOW) * 16000]
+        if not get_speech_timestamps(window):
+            continue  # Noise and music get a random language.
+        language, probability, _ = engine.detect_language(window)
+        if language != "en" and probability >= LANGUAGE_CERTAINTY:
+            raise ValueError(
+                f"{video.name} has speech in another language ({language}) around "
+                f"{second // 60}:{second % 60:02}. Only English videos are supported: "
+                "that speech would get missing or wrong captions"
+            )
+    passed.mkdir(parents=True, exist_ok=True)
+    marker.touch()
 
 
 def transcribe(
