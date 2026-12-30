@@ -23,10 +23,21 @@ def test_each_shot_starts_on_its_own_largest_face_and_slides_use_the_centre():
 def test_audience_stretches_are_a_problem_but_short_cutaways_are_not(
     monkeypatch, seconds, problem,
 ):
-    samples = [[(0.5, 0.01)] * count for count in seconds for _ in range(4)]
+    # The first face is the biggest, and the others sit above it.
+    samples = [[(0.5, 0.02, 0.8), *[(0.5, 0.01, 0.4)] * (count - 1)][:count]
+               for count in seconds for _ in range(4)]
     monkeypatch.setattr("clip_finder.framing.face_centres", lambda *args: samples)
     found = visual_problem(Path("fake.webm"), 0, 20, (1920, 1080))
     assert found is None if problem is None else problem in found
+
+
+def test_a_speaker_standing_above_seated_guests_is_not_a_crowd(monkeypatch):
+    guests = [(x / 10, 0.01, 0.5) for x in range(6)]
+    stage, audience = [(0.5, 0.02, 0.2), *guests], [(0.5, 0.02, 0.8), *guests]
+    for faces, passes in ((stage, True), (audience, False)):
+        monkeypatch.setattr("clip_finder.framing.face_centres",
+                            lambda *args, faces=faces: [faces] * 80)
+        assert (visual_problem(Path("fake.webm"), 0, 20, (1920, 1080)) is None) == passes
 
 
 def test_only_faceless_shots_are_shown_whole():

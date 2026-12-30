@@ -14,6 +14,7 @@ SOURCES = [
     ("nasa-earth", "NASA Interview Opportunity- Ready for Takeoff - Trailblazing Satellite Will "
      "Kick Off New Era Of Earth Observations (SVS14844 - Karen St Germain).webm"),
     ("space-architect", "TEDxHouston 2011 - Constance Adams - Space Architect.webm"),
+    ("carthage", "Paul Ryan Carthage College Commencement Address 2016.webm"),
     ("climate", "Climate change is simple David Roberts at TEDxTheEvergreenStateCollege.webm"),
     ("free-software", "Free software, free society Richard Stallman at TEDxGeneva 2014.webm"),
     ("happiness", "Happiness is all in your mind Gen Kelsang Nyema at TEDxGreenville 2014.webm"),
@@ -64,7 +65,7 @@ def main() -> None:
         parts = urlsplit(info["url"])
         record = {
             "id": video_id, "title": title,
-            "split": "dev" if index < 3 else "test" if index < 10 else "test2",
+            "split": "dev" if index < 4 else "test" if index < 11 else "test2",
             "page_url": info["descriptionurl"], "author": author, "licence": licence,
             "licence_url": (metadata.get("LicenseUrl", {}).get("value")
                             or info["descriptionurl"] + "#Licensing"),

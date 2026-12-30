@@ -8,7 +8,7 @@ from clip_finder.transcript import sentences_from
 
 def test_dataset_has_licensed_sources_and_a_fixed_split():
     videos = read_json(Path("data/videos.json"))
-    assert Counter(v["split"] for v in videos) == {"dev": 3, "test": 7, "test2": 10}
+    assert Counter(v["split"] for v in videos) == {"dev": 4, "test": 7, "test2": 10}
     assert len({v["id"] for v in videos}) == len(videos)
     assert sum(v["size"] for v in videos) < 4_000_000_000
     for video in videos:

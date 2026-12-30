@@ -1,7 +1,7 @@
 # Video and annotation data
 
 `tools/curate.py` reads the Commons API and writes `videos.json` with verified licences,
-hashes, attribution and the fixed 3 dev / 7 test split. `clip-finder fetch` reads this
+hashes, attribution and the fixed 4 dev / 7 test split. `clip-finder fetch` reads this
 catalogue and downloads to `media/`. It never changes the catalogue.
 
 Transcription writes word timings under `transcripts/`. Blind test keys, votes

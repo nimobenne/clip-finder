@@ -9,7 +9,8 @@ SAMPLE_FPS = 4
 SAMPLE_WIDTH = 960
 DEAD_ZONE = 0.15  # Share of the crop width the face may drift before the crop follows.
 SPEED = 0.6  # Largest crop movement per second, in crop widths.
-CROWD = 5  # Faces that make an audience; the development videos show 3 at most otherwise.
+CROWD = 5  # Faces that make an audience, unless a speaker stands out above them.
+Faces = list[tuple[float, float, float]]  # Centre x from 0 to 1, area, centre y from 0 to 1.
 
 
 def shot_starts(video: Path, start: float, duration: float) -> list[float]:
@@ -27,8 +28,8 @@ def shot_starts(video: Path, start: float, duration: float) -> list[float]:
 
 def face_centres(
     video: Path, start: float, duration: float, size: tuple[int, int],
-) -> list[list[tuple[float, float]]]:
-    """Per sample: every face as (centre x from 0 to 1, area)."""
+) -> list[Faces]:
+    """Every face in each sample."""
     import cv2
     import numpy as np
 
@@ -36,7 +37,7 @@ def face_centres(
     height = round(size[1] * width / size[0] / 2) * 2
     model = files("clip_finder") / "models" / "face_detection_yunet_2023mar.onnx"
     detector = cv2.FaceDetectorYN.create(str(model), "", (width, height), 0.7)
-    samples: list[list[tuple[float, float]]] = []
+    samples: list[Faces] = []
     with subprocess.Popen([
         "ffmpeg", "-loglevel", "error", "-nostdin", "-ss", str(start), "-i", str(video),
         "-t", str(duration), "-an", "-vf", f"fps={SAMPLE_FPS},scale={width}:{height}",
@@ -46,20 +47,27 @@ def face_centres(
         while len(raw := process.stdout.read(width * height * 3)) == width * height * 3:
             image = np.frombuffer(raw, np.uint8).reshape(height, width, 3)
             _, faces = detector.detect(image)
-            samples.append([(float((f[0] + f[2] / 2) / width), float(f[2] * f[3]))
+            samples.append([(float((f[0] + f[2] / 2) / width), float(f[2] * f[3]),
+                             float((f[1] + f[3] / 2) / height))
                             for f in (faces if faces is not None else [])])
     if process.returncode:
         raise ValueError("Reading frames for face detection failed")
     return samples
 
 
+def shows_speaker(faces: Faces) -> bool:
+    if len(faces) < CROWD:
+        return bool(faces)
+    # A speaker standing before seated guests has the biggest face and the highest one. In an
+    # audience the biggest faces are the nearest, at the bottom.
+    return max(faces, key=lambda f: f[1]) == min(faces, key=lambda f: f[2])
+
+
 def visual_problem(
     video: Path, start: float, duration: float, size: tuple[int, int],
 ) -> str | None:
     """Why this stretch would look weak, or None. The picker itself only reads words."""
-    # shortcut: a speaker with 4 or more people in view counts as a crowd; compare face sizes
-    # if stages full of guests get dropped.
-    speaker = [0 < len(faces) < CROWD for faces in face_centres(video, start, duration, size)]
+    speaker = [shows_speaker(faces) for faces in face_centres(video, start, duration, size)]
     if sum(speaker[:SAMPLE_FPS]) < SAMPLE_FPS / 2:
         return "no face, or only a crowd, in the first second"
     share = sum(speaker) / len(speaker)
@@ -67,7 +75,7 @@ def visual_problem(
 
 
 def faceless_shots(
-    samples: list[list[tuple[float, float]]], shots: list[float], duration: float,
+    samples: list[Faces], shots: list[float], duration: float,
 ) -> list[tuple[float, float]]:
     """Shots with almost no face, such as slides: shown whole instead of cropped."""
     spans = []
@@ -79,7 +87,7 @@ def faceless_shots(
 
 
 def follow(
-    samples: list[list[tuple[float, float]]], shots: list[float], crop: float,
+    samples: list[Faces], shots: list[float], crop: float,
 ) -> list[tuple[float, float]]:
     """Crop centres as (time, x). `crop` is the crop width as a share of the frame width."""
     path: list[tuple[float, float]] = []

@@ -29,7 +29,7 @@ uv run clip-finder --help
 uv run clip-finder fetch wozniak
 ```
 
-`fetch all` downloads the fixed 20-video set under `media/`. It checks SHA-1 and
+`fetch all` downloads the fixed 21-video set under `media/`. It checks SHA-1 and
 size, waits between downloads, honours server retry instructions, and refuses to
 exceed 4 GB. Downloading never changes the catalogue. If a download leaves
 a `.part` file, inspect it and remove it before retrying. No media is committed.
@@ -70,7 +70,8 @@ Paths such as `media/wozniak.webm` work anywhere a video ID is accepted. Each pi
 contains a title, reason and start/end sentence numbers. Code maps those numbers
 to word times. It keeps up to 5 clips, each 20-50 seconds, without overlap. Clips that
 show no face in the first second, or too rarely, are dropped. A picture with five or more
-faces counts as audience, not as a face. A bad reply gets one corrective retry. A second
+faces counts as audience, not as a face, unless the biggest face is also the highest, like a
+speaker standing before seated guests. A bad reply gets one corrective retry. A second
 bad reply fails before any new picks or clips are written. All generation attempts save
 tokens, estimated dollars, latency and status under `data/runs/`.
 
@@ -141,7 +142,7 @@ result; use `--split test` for the first.
 
 ## Video credits
 
-The fixed split has three development videos, seven videos for test 1 and ten for test 2. Commons API
+The fixed split has four development videos, seven videos for test 1 and ten for test 2. Commons API
 licence checks, full attribution, durations, source hashes and download URLs live
 in [data/videos.json](data/videos.json). `uv run python tools/curate.py` refreshes
 that metadata. Each video can be fetched with `uv run clip-finder fetch <ID>`.
@@ -151,6 +152,7 @@ that metadata. Each video can be fetched with `uv run clip-finder fetch <ID>`.
 | `wozniak` | dev | [Interview with Steve Wozniak](https://commons.wikimedia.org/wiki/File:Interview_with_Steve_Wozniak.webm) | ConversationEDU | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `nasa-earth` | dev | [NASA Interview Opportunity- Ready for Takeoff - Trailblazing Satellite Will Kick Off New Era Of Earth Observations (SVS14844 - Karen St Germain)](https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Ready_for_Takeoff_-_Trailblazing_Satellite_Will_Kick_Off_New_Era_Of_Earth_Observations_(SVS14844_-_Karen_St_Germain).webm) | NASA's Scientific Visualization Studio - eMITS/Michelle Handleman, NASA/GSFC/Angel Kumari, Telophase/Maria-Jose Vinas Garcia, eMITS/Gloriana Wills, ADNET Systems, Inc./Noelia Gonzalez Moreira, ADNET Systems, Inc./Aaron E. Lepsch | [Public domain](https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Ready_for_Takeoff_-_Trailblazing_Satellite_Will_Kick_Off_New_Era_Of_Earth_Observations_(SVS14844_-_Karen_St_Germain).webm#Licensing) |
 | `space-architect` | dev | [TEDxHouston 2011 - Constance Adams - Space Architect](https://commons.wikimedia.org/wiki/File:TEDxHouston_2011_-_Constance_Adams_-_Space_Architect.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `carthage` | dev | [Paul Ryan Carthage College Commencement Address 2016](https://commons.wikimedia.org/wiki/File:Paul_Ryan_Carthage_College_Commencement_Address_2016.webm) | carthagecollege | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `climate` | test | [Climate change is simple David Roberts at TEDxTheEvergreenStateCollege](https://commons.wikimedia.org/wiki/File:Climate_change_is_simple_David_Roberts_at_TEDxTheEvergreenStateCollege.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `free-software` | test | [Free software, free society Richard Stallman at TEDxGeneva 2014](https://commons.wikimedia.org/wiki/File:Free_software,_free_society_Richard_Stallman_at_TEDxGeneva_2014.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `happiness` | test | [Happiness is all in your mind Gen Kelsang Nyema at TEDxGreenville 2014](https://commons.wikimedia.org/wiki/File:Happiness_is_all_in_your_mind_Gen_Kelsang_Nyema_at_TEDxGreenville_2014.webm) | TEDx Talks | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
@@ -180,14 +182,18 @@ shared adaptation. CC BY-SA sources, if added, keep their share-alike terms.
   captions. It was tried on five videos, one of them bilingual. Whisper can mishear words,
   repeat phrases and place a sentence boundary badly. Captions and punctuation need human review.
 - The crop follows a face, which may be someone in the audience instead of the speaker.
-  Audience shots are spotted by counting faces, so a few listeners filmed up close can pass,
-  and a speaker on a stage full of guests can be dropped.
-  Inspect the saved frames.
+  A few listeners filmed up close can pass as a speaker, because fewer than five faces never
+  count as audience. So can a crowd whose nearest person is also the highest in the picture.
+- A speaker with four or more other faces in view is still dropped when a guest's face is higher
+  or looks bigger, or when the speaker is filmed from the side or behind. In the development
+  videos, the rule accepted 32 of 36 sampled pictures of a speaker before seated guests and none
+  of 63 audience pictures, but only 1 of 92 of a speaker filmed from the side with the audience
+  behind. Inspect the saved frames.
 - Caption groups follow word timestamps. They are not manually corrected or
   word-by-word animated.
 - Loudness uses one ffmpeg normalisation pass, so measured output can differ
   slightly from the target.
-- Twenty videos are a small, talk-heavy sample. Results do not establish quality on
+- Twenty-one videos are a small, talk-heavy sample. Results do not establish quality on
   podcasts, noisy audio, other languages or unfamiliar topics.
 - Licence metadata comes from Commons. This project does not claim ownership of
   videos, transcripts or the people shown.
