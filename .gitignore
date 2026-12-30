@@ -12,3 +12,8 @@ out/
 data/picks/
 data/marks/
 data/runs/
+
+# local working notes
+/CLAUDE.md
+/AGENTS.md
+/.claude/
