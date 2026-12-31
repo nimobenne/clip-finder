@@ -36,6 +36,34 @@ def test_build_saves_the_settings_and_cost_of_each_pick(tmp_path, monkeypatch):
     assert len(key["clips"]) == 2
 
 
+def test_build_lists_every_run_of_the_split(tmp_path, monkeypatch):
+    used, none = "a" * 40, "b" * 40
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("evals.blind.render", lambda *args, **kwargs: Path("out/fake"))
+    write_json(Path("data/videos.json"), [
+        {"id": "used", "split": "new", "sha1": used, "extension": ".webm"},
+        {"id": "none", "split": "new", "sha1": none, "extension": ".webm"},
+        {"id": "other", "split": "old", "sha1": "c" * 40, "extension": ".webm"}])
+    words = [{"start": i * 10, "end": i * 10 + 10, "text": f"Sentence{i + 1}."} for i in range(15)]
+    write_json(Path(f"data/transcripts/{used}.small.en.json"), {"words": words})
+    write_json(Path(f"data/picks/{used}.json"), {"run_id": "r1"})
+    monkeypatch.setattr("evals.blind.validate_saved_picks",
+                        lambda *args: [Clip(1, 3, 0, 30, "", "")])
+    for run_id, digest, status, cost in [
+            ("r1", used, "succeeded", 0.01), ("r2", used, "failed", 0.02),
+            ("r3", none, "failed", None), ("r4", none, "started", 0.0),
+            ("r5", "c" * 40, "succeeded", 0.5)]:
+        write_json(Path(f"data/runs/{run_id}.json"), {
+            "media_sha1": digest, "status": status, "model": "m", "effort": "low",
+            "cost_usd": cost})
+    build("new", 1)
+    key = read_json(Path("data/blind/new/key.json"))
+    assert [(r["run_id"], r["video"], r["status"], r["cost_usd"]) for r in key["runs"]] == [
+        ("r1", "used", "succeeded", 0.01), ("r2", "used", "failed", 0.02),
+        ("r3", "none", "failed", "unknown"), ("r4", "none", "started", "unknown")]
+    assert key["runs"][0]["model"] == "m" and key["runs"][0]["effort"] == "low"
+
+
 def test_missing_cost_is_saved_as_unknown_not_zero(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     write_json(Path("data/runs/old.json"), {"model": "gpt-6-luna", "cost_usd": None})

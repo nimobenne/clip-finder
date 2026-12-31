@@ -41,6 +41,23 @@ def run_settings(run_id: str) -> dict[str, Any]:
             for k in ("model", "effort", "cost_usd")}
 
 
+def split_runs(videos: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Every run on these videos, used or not. No total: one unknown cost would make it wrong."""
+    names = {v["sha1"]: v["id"] for v in videos}
+    rows = []
+    for path in sorted(Path("data/runs").glob("*.json")):
+        run = read_json(path)
+        if run.get("media_sha1") not in names:
+            continue
+        status = run.get("status") or "unknown"
+        row = {"run_id": path.stem, "video": names[run["media_sha1"]], "status": status,
+               **run_settings(path.stem)}
+        if status == "started":  # Never finished: a sent request may be missing from its cost.
+            row["cost_usd"] = "unknown"
+        rows.append(row)
+    return rows
+
+
 def build(split: str, seed: int) -> None:
     """One best model pick and one random clip per video, so no speaker decides the score."""
     key = FOLDER / split / "key.json"
@@ -69,7 +86,7 @@ def build(split: str, seed: int) -> None:
                   "file": (folder / f"clip-{i:02}.mp4").as_posix()}
                  for i, (group, c) in enumerate(chosen, 1)]
     rng.shuffle(rows)
-    write_json(key, {"seed": seed, "picking": picking,
+    write_json(key, {"seed": seed, "picking": picking, "runs": split_runs(videos),
                      "clips": [{"number": i, **r} for i, r in enumerate(rows, 1)]})
     print(f"Rendered {len(rows)} clips; the key is in {key}")
 
