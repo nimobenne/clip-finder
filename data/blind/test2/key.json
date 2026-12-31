@@ -1,5 +1,149 @@
 {
   "seed": 20261223,
+  "picking": [
+    {
+      "video": "baydoun",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.001475425
+    },
+    {
+      "video": "maher",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.0029914250000000002
+    },
+    {
+      "video": "marsalis",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.00137155
+    },
+    {
+      "video": "daniels",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.0036148
+    },
+    {
+      "video": "kannan",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.001685925
+    },
+    {
+      "video": "carter",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.00307455
+    },
+    {
+      "video": "riley",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.002126175
+    },
+    {
+      "video": "space-crew",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.0010934249999999999
+    },
+    {
+      "video": "residente",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.00221805
+    },
+    {
+      "video": "butty",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.001270425
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "37ed2b757c934302acb579d1a5ca39b8",
+      "video": "baydoun",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.001475425
+    },
+    {
+      "run_id": "504fc783d11c4bc5bc43c1bd5e85bb8f",
+      "video": "maher",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.0029914250000000002
+    },
+    {
+      "run_id": "5723e213f78b4adaa29161a36ca1bd37",
+      "video": "carter",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.00307455
+    },
+    {
+      "run_id": "69a482fcf80b4e74bec1bcfe8d3e44b6",
+      "video": "marsalis",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.00137155
+    },
+    {
+      "run_id": "8ce03027968b496ba69ff75afce448f0",
+      "video": "riley",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.002126175
+    },
+    {
+      "run_id": "b09caae2872b49fbba0685d0490b5f70",
+      "video": "space-crew",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.0010934249999999999
+    },
+    {
+      "run_id": "be96e8dbd0a14bf8bb8acf33925f5300",
+      "video": "kannan",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.001685925
+    },
+    {
+      "run_id": "d29e520f869348078b477d056163d38f",
+      "video": "daniels",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.0036148
+    },
+    {
+      "run_id": "dc7a973409ef43ff9e1a784db891610f",
+      "video": "residente",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.00221805
+    },
+    {
+      "run_id": "dca8f3db20e246d6ad0ffeea30c70560",
+      "video": "butty",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cost_usd": 0.001270425
+    }
+  ],
   "clips": [
     {
       "number": 1,

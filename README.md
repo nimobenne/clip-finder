@@ -135,10 +135,11 @@ What broke and what changed:
   with Spanish speech, the captions skip that part; such videos are now refused.
 - **Still open:** one liked model pick needed more context.
 
-Finding picks for the seven videos in test 1 cost under $0.01. That was the first picker, when
-the default effort was `low`; the current one thinks longer and can cost more. Answer keys,
-votes and notes are in `data/blind/`. `uv run python -m evals.blind score --split test2` prints the second
-result; use `--split test` for the first.
+Both tests used `gpt-6-luna`. Finding picks cost $0.007 for the seven videos in test 1, at `low`
+effort, and $0.021 for the ten in test 2, at `medium`. Answer keys, with the model, effort and
+cost per video, are in `data/blind/`, next to the votes and notes.
+`uv run python -m evals.blind score --split test2` prints the second result; use `--split test`
+for the first.
 
 ## Video credits
 

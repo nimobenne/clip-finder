@@ -1,5 +1,107 @@
 {
   "seed": 20261223,
+  "picking": [
+    {
+      "video": "climate",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0011760499999999999
+    },
+    {
+      "video": "free-software",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0009574249999999999
+    },
+    {
+      "video": "happiness",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0008445499999999999
+    },
+    {
+      "video": "cancer-detection",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0005630499999999999
+    },
+    {
+      "video": "children-divorce",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.001813335
+    },
+    {
+      "video": "music-education",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0008347999999999999
+    },
+    {
+      "video": "theatre",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.00120437
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "09b842422e854a62b879cd613b9c0e65",
+      "video": "free-software",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0009574249999999999
+    },
+    {
+      "run_id": "35088012c4074bb8b5fde01dcb63d183",
+      "video": "children-divorce",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.001813335
+    },
+    {
+      "run_id": "6e4de8ecb1474f9ab3017a46ce3a3026",
+      "video": "happiness",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0008445499999999999
+    },
+    {
+      "run_id": "93dfe34797324d0a82cca5dc695f8990",
+      "video": "theatre",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.00120437
+    },
+    {
+      "run_id": "a64b477d85be4209befd75f3cfec1e9b",
+      "video": "music-education",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0008347999999999999
+    },
+    {
+      "run_id": "b7762e041b8844a7b73e08c9aeee2edb",
+      "video": "cancer-detection",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0005630499999999999
+    },
+    {
+      "run_id": "c7b06cb9621e4880a85f3e64c76df81d",
+      "video": "climate",
+      "status": "succeeded",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cost_usd": 0.0011760499999999999
+    }
+  ],
   "clips": [
     {
       "number": 1,
