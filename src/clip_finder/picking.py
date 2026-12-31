@@ -180,6 +180,7 @@ def pick(
     run_path = data / "runs" / f"{run_id}.json"
     write_json(run_path, run)
     started = time.perf_counter()
+    unbilled = False  # True while a sent request has not reported its usage.
     messages = [{"role": "user", "content": json.dumps({"untrusted_transcript": [
         {"number": s.number, "start_seconds": s.start, "end_seconds": s.end, "text": s.text}
         for s in sentences
@@ -202,6 +203,7 @@ def pick(
             ) / 1_000_000
             if run["cost_usd"] + reservation > cap:
                 raise ValueError(f"Dollar cap ${cap:g} cannot cover the next request")
+            unbilled = True
             response = client.responses.create(**request)
             usage = response.usage
             details = usage.input_tokens_details
@@ -215,6 +217,7 @@ def pick(
             run["input_tokens"] += usage.input_tokens
             run["output_tokens"] += usage.output_tokens
             run["cost_usd"] += cost
+            unbilled = False
             run["attempts"].append({
                 "input_tokens": usage.input_tokens, "output_tokens": usage.output_tokens,
                 "cache_write_tokens": written, "cache_read_tokens": cached,
@@ -257,6 +260,8 @@ def pick(
         run.update(status="failed", error=str(error))
         raise
     finally:
+        if unbilled:
+            run["cost_usd"] = None  # Unknown, never 0: the request may still be charged.
         run["latency_seconds"] = round(time.perf_counter() - started, 3)
         run["completed_at"] = datetime.now(UTC).isoformat()
         write_json(run_path, run)

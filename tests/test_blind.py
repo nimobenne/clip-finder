@@ -8,7 +8,7 @@ import pytest
 from clip_finder.picking import pick
 from clip_finder.sources import read_json, write_json
 from clip_finder.transcript import Clip, Sentence, sentences_from
-from evals.blind import build, random_clips, score
+from evals.blind import build, random_clips, run_settings, score
 
 
 def test_build_saves_the_settings_and_cost_of_each_pick(tmp_path, monkeypatch):
@@ -34,6 +34,25 @@ def test_build_saves_the_settings_and_cost_of_each_pick(tmp_path, monkeypatch):
     assert key["picking"] == [{"video": "fake", "model": "gpt-6-luna", "effort": "high",
                                "cost_usd": pytest.approx(0.0011)}]
     assert len(key["clips"]) == 2
+
+
+def test_missing_cost_is_saved_as_unknown_not_zero(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    write_json(Path("data/runs/old.json"), {"model": "gpt-6-luna", "cost_usd": None})
+    assert run_settings("old") == {"model": "gpt-6-luna", "effort": "unknown",
+                                   "cost_usd": "unknown"}
+    assert set(run_settings("gone").values()) == {"unknown"}
+
+
+def test_a_request_with_no_reply_has_unknown_cost(tmp_path):
+    def fail(**kwargs):
+        raise TimeoutError("no reply")
+
+    client = SimpleNamespace(responses=SimpleNamespace(create=fail))
+    with pytest.raises(TimeoutError):
+        pick([Sentence(1, 0, 0, 0.0, 30.0, "Text.")], "a" * 40, data=tmp_path, client=client)
+    [run] = (tmp_path / "runs").iterdir()
+    assert read_json(run)["cost_usd"] is None
 
 
 def test_random_clips_avoid_picks_and_each_other():

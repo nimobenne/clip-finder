@@ -33,6 +33,14 @@ def random_clips(
     return chosen
 
 
+def run_settings(run_id: str) -> dict[str, Any]:
+    """What the pick used. Anything its run record does not hold is "unknown", never 0."""
+    path = Path(f"data/runs/{run_id}.json")
+    run = read_json(path) if path.is_file() else {}
+    return {k: "unknown" if run.get(k) is None else run[k]
+            for k in ("model", "effort", "cost_usd")}
+
+
 def build(split: str, seed: int) -> None:
     """One best model pick and one random clip per video, so no speaker decides the score."""
     key = FOLDER / split / "key.json"
@@ -51,8 +59,7 @@ def build(split: str, seed: int) -> None:
         sentences = sentences_from(transcript)
         stored = read_json(Path(f"data/picks/{video['sha1']}.json"))
         picks = validate_saved_picks(stored, sentences, video["sha1"])
-        run = read_json(Path(f"data/runs/{stored['run_id']}.json"))
-        picking.append({"video": name, **{k: run[k] for k in ("model", "effort", "cost_usd")}})
+        picking.append({"video": name, **run_settings(stored["run_id"])})
         chosen = [("model", picks[0]), ("random", random_clips(sentences, picks, 1, rng)[0])]
         rng.shuffle(chosen)
         folder = render(Path("media") / (name + video["extension"]), transcript,
