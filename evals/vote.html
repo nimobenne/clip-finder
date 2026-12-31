@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clip vote</title>
+<style>
+  body { margin: 0; font: 18px/1.4 system-ui, sans-serif; background: #14161a; color: #f4f4f2; }
+  main { max-width: 420px; margin: 0 auto; padding: 12px 16px; display: grid; gap: 12px; }
+  h1, p { margin: 0; font-size: 18px; }
+  video { width: 100%; height: calc(100dvh - 250px); min-height: 240px; background: #000; }
+  .row { display: flex; gap: 12px; }
+  button { flex: 1; min-height: 52px; font: inherit; border: 2px solid #f4f4f2; border-radius: 8px;
+    background: transparent; color: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { background: #f4f4f2; color: #14161a; }
+  button:focus-visible { outline: 3px solid #6cb6ff; outline-offset: 2px; }
+  button:disabled { opacity: .45; cursor: default; }
+  [hidden] { display: none; }
+</style>
+<main>
+  <h1 id="title" aria-live="polite"></h1>
+  <video id="clip" controls playsinline preload="metadata"></video>
+  <p>Would you post this clip?</p>
+  <div class="row">
+    <button id="no" type="button">No</button>
+    <button id="yes" type="button">Yes</button>
+  </div>
+  <div class="row">
+    <button id="back" type="button">Back</button>
+    <button id="next" type="button">Next</button>
+    <button id="save" type="button" hidden>Save votes</button>
+  </div>
+</main>
+<script>
+  const split = __SPLIT__, count = __COUNT__, store = `clip-vote-${split}`;
+  const el = id => document.getElementById(id);
+  let votes = {}, at = 1;
+  try { votes = JSON.parse(localStorage.getItem(store)) || {}; } catch { /* Votes last until the page closes. */ }
+  while (at < count && at in votes) at++;
+
+  function show() {
+    el('title').textContent = `Clip ${at} of ${count}`;
+    const file = `${String(at).padStart(2, '0')}.mp4`;
+    if (el('clip').getAttribute('src') !== file) el('clip').src = file;
+    el('yes').setAttribute('aria-pressed', votes[at] === true);
+    el('no').setAttribute('aria-pressed', votes[at] === false);
+    el('back').disabled = at === 1;
+    el('next').disabled = !(at in votes);
+    el('next').hidden = at === count;
+    el('save').hidden = at !== count;
+    el('save').disabled = Object.keys(votes).length !== count;
+  }
+  function vote(answer) {
+    votes[at] = answer;
+    try { localStorage.setItem(store, JSON.stringify(votes)); } catch { /* Same as above. */ }
+    show();
+  }
+  el('yes').onclick = () => vote(true);
+  el('no').onclick = () => vote(false);
+  el('back').onclick = () => { at--; show(); };
+  el('next').onclick = () => { at++; show(); };
+  el('save').onclick = () => {
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(votes, null, 2)], { type: 'application/json' }));
+    link.download = `votes-${split}.json`;
+    link.click();
+  };
+  show();
+</script>
+</html>

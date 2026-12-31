@@ -8,7 +8,15 @@ import pytest
 from clip_finder.picking import pick
 from clip_finder.sources import read_json, write_json
 from clip_finder.transcript import Clip, Sentence, sentences_from
-from evals.blind import build, random_clips, run_settings, score
+from evals.blind import (
+    build,
+    make_page,
+    random_clips,
+    rule_clip,
+    run_settings,
+    score,
+    score_all,
+)
 
 
 def test_build_saves_the_settings_and_cost_of_each_pick(tmp_path, monkeypatch):
@@ -98,3 +106,43 @@ def test_score_counts_votes_per_group_and_refuses_gaps():
         "model": {"would_post": 1, "clips": 1}, "random": {"would_post": 0, "clips": 1}}
     with pytest.raises(ValueError, match="vote"):
         score(key, {"1": True})
+
+
+def test_rules_prefer_a_strong_opening_and_respect_the_picture_check():
+    texts = ["So this is it.", "You make 3 mistakes.", "Then it ends.", "Plain words here.",
+             "More plain words.", "The end."]
+    sentences = [Sentence(i + 1, i, i, i * 12.0, i * 12.0 + 12, t) for i, t in enumerate(texts)]
+    assert rule_clip(sentences, lambda clip: None).start_sentence == 2
+    assert rule_clip(sentences, lambda clip: "no face" if clip.start_sentence == 2 else None
+                     ).start_sentence != 2
+    with pytest.raises(ValueError, match="picture"):
+        rule_clip(sentences, lambda clip: "no face")
+
+
+def test_several_voters_are_scored_by_majority():
+    key = [{"number": n, "group": "model" if n <= 3 else "rules"} for n in range(1, 7)]
+    yes = {str(n): n <= 3 for n in range(1, 7)}
+    result = score_all(key, [yes, yes, dict.fromkeys(yes, False)])
+    assert result["majority"]["model"]["would_post"] == 3
+    assert result["majority"]["rules"]["would_post"] == 0
+    assert result["chance_by_luck"] == 0.05
+    with pytest.raises(ValueError, match="odd"):
+        score_all(key, [yes, yes])
+
+
+@pytest.mark.parametrize(("split", "chance"), [("test", 0.328), ("test2", 0.085)])
+def test_published_results_can_be_reproduced(split, chance):
+    folder = Path("data/blind") / split
+    result = score_all(read_json(folder / "key.json")["clips"], [read_json(folder / "votes.json")])
+    assert result["chance_by_luck"] == chance
+
+
+def test_voting_page_does_not_reveal_the_groups(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    Path("secret-video.mp4").write_bytes(b"clip")
+    write_json(Path("data/blind/new/key.json"), {"clips": [
+        {"number": 1, "group": "model", "video": "secret-video", "file": "secret-video.mp4"}]})
+    page = make_page("new")
+    assert (page.parent / "01.mp4").read_bytes() == b"clip"
+    text = page.read_text(encoding="utf-8")
+    assert "model" not in text and "secret-video" not in text and "__" not in text
